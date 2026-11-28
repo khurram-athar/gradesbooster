@@ -52732,6 +52732,7 @@ const curriculum: DayContent[] = [
         "summary": "Students explore different types of media -- books, TV shows, and advertisements -- and begin to think about how each one shares a message.",
         "resourceLabel": "YouTube: Media Literacy: Comparing Books, TV, and Advertisements",
         "resourceUrl": "https://www.youtube.com/results?search_query=Media%20Literacy%3A%20Comparing%20Books%2C%20TV%2C%20and%20Advertisements%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=57eplWWMbmA",
         "topic": "Media Literacy",
         "quiz": [
           {

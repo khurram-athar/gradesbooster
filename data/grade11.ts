@@ -1818,7 +1818,7 @@ const curriculum: DayContent[] = [
         "summary": "Students prove and apply basic trigonometric identities (Pythagorean, quotient, reciprocal) and use them to simplify expressions.",
         "resourceLabel": "YouTube: Trigonometric Identities",
         "resourceUrl": "https://www.youtube.com/results?search_query=Trigonometric%20Identities%20grade%2011%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=m1OitPmkydY",
+        "videoUrl": "https://www.youtube.com/watch?v=YYKGkYkKeMM",
         "quiz": [
           {
             "q": "The Pythagorean identity is ___.",
@@ -42719,6 +42719,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn the meaning of a logarithm and practice converting between exponential form and logarithmic form to evaluate simple logarithmic expressions.",
         "resourceLabel": "YouTube: Functions: Introduction to Logarithms — Converting Between Exponential and Logarithmic Form",
         "resourceUrl": "https://www.youtube.com/results?search_query=Functions%3A%20Introduction%20to%20Logarithms%20%E2%80%94%20Converting%20Between%20Exponential%20and%20Logarithmic%20Form%20grade%2011%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=ntBWrcbAhaY",
         "topic": "Functions: Exponential & Logarithmic",
         "quiz": [
           {

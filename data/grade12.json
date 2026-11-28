@@ -4360,7 +4360,7 @@
         "summary": "Students apply implicit differentiation to curves defined implicitly, and differentiate inverse trigonometric and general inverse functions.",
         "resourceLabel": "Khan Academy Calculus",
         "resourceUrl": "https://www.youtube.com/watch?v=mSVrqKZDRF4",
-        "videoUrl": "https://www.youtube.com/watch?v=Xq0YEXPwi4Y",
+        "videoUrl": "https://www.youtube.com/watch?v=fnVMT08u6fU",
         "quiz": [
           {
             "q": "Implicit differentiation is needed when ___.",
@@ -6477,7 +6477,7 @@
         "summary": "Students examine prose style at the level of the sentence — rhythm, syntax, diction — and revise their own writing for greater clarity, precision, and voice.",
         "resourceLabel": "TED-Ed: Literature",
         "resourceUrl": "https://www.youtube.com/watch?v=kLJE8IYIQEM",
-        "videoUrl": "https://www.youtube.com/watch?v=N70D6xP0aQo",
+        "videoUrl": "https://www.youtube.com/watch?v=pHdzv1NfZRM",
         "quiz": [
           {
             "q": "Prose style at the sentence level includes ___.",
@@ -23401,7 +23401,7 @@
         "summary": "Grade 12 English strand: a found poem is created by taking existing non-poetic text, such as a legal notice or advertisement, and reshaping it through selective omission and line breaks into a poem, recontextualizing its meaning.",
         "resourceLabel": "YouTube: Literature: The Found Poem — Repurposing Existing Text",
         "resourceUrl": "https://www.youtube.com/results?search_query=Literature%3A%20The%20Found%20Poem%20%E2%80%94%20Repurposing%20Existing%20Text%20grade%2012%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=GuZlMBtVwdM",
+        "videoUrl": "https://www.youtube.com/watch?v=xIXoofiUZxU",
         "quiz": [
           {
             "q": "What is a found poem created from?",
@@ -26367,7 +26367,7 @@
             "answer": 2
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=8NLzuURxFwY"
+        "videoUrl": "https://www.youtube.com/watch?v=TQSvfrSJucI"
       }
     ]
   },
@@ -42545,9 +42545,10 @@
       {
         "subject": "AdvancedFunctions",
         "title": "Exact Values of Trigonometric Ratios Using Compound Angle Formulas",
-        "summary": "Students apply the compound angle (sum and difference) formulas to calculate exact trigonometric values for angles such as 15°, 75°, and 105° by expressing them as sums or differences of special angles (30°, 45°, 60°).",
         "resourceLabel": "YouTube: Exact Values of Trigonometric Ratios Using Compound Angle Formulas",
         "resourceUrl": "https://www.youtube.com/results?search_query=Exact%20Values%20of%20Trigonometric%20Ratios%20Using%20Compound%20Angle%20Formulas%20grade%2012%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=UuG5F0QHQW8",
+        "summary": "Students apply the compound angle (sum and difference) formulas to calculate exact trigonometric values for angles such as 15°, 75°, and 105° by expressing them as sums or differences of special angles (30°, 45°, 60°).",
         "topic": "Functions: Trigonometric",
         "quiz": [
           {

@@ -2377,7 +2377,7 @@ const curriculum: DayContent[] = [
         "summary": "Mixed review of ecosystems, atomic theory, electricity, and Earth science.",
         "resourceLabel": "YouTube: Final Review: Science Skills",
         "resourceUrl": "https://www.youtube.com/results?search_query=Final%20Review%3A%20Science%20Skills%20grade%209%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=5v9F8Ns2cxY",
+        "videoUrl": "https://www.youtube.com/watch?v=Xp_cW_KKDg8",
         "quiz": [
           {
             "q": "Biodiversity refers to...",
@@ -42895,6 +42895,7 @@ const curriculum: DayContent[] = [
         "summary": "Students calculate the circumference and area of circles and apply these formulas to composite shapes made up of circles, semicircles, and rectangles.",
         "resourceLabel": "YouTube: Circle Geometry: Circumference, Area, and Composite Shapes",
         "resourceUrl": "https://www.youtube.com/results?search_query=Circle%20Geometry%3A%20Circumference%2C%20Area%2C%20and%20Composite%20Shapes%20grade%209%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=XcBHb3zPJxg",
         "topic": "Measurement: Perimeter & Area",
         "quiz": [
           {
@@ -42955,6 +42956,7 @@ const curriculum: DayContent[] = [
         "summary": "Students explore how keystone species have an outsized effect on ecosystem structure, and how removing one can trigger a trophic cascade that ripples through the food web.",
         "resourceLabel": "YouTube: Keystone Species and Trophic Cascades",
         "resourceUrl": "https://www.youtube.com/results?search_query=Keystone%20Species%20and%20Trophic%20Cascades%20grade%209%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=EoIwD6aiMWo",
         "topic": "Ecosystems & Environment",
         "quiz": [
           {

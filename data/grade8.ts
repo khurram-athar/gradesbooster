@@ -42781,6 +42781,7 @@ const curriculum: DayContent[] = [
         "summary": "Students calculate the area of composite (irregular) 2D shapes by decomposing them into rectangles, triangles, and other simple shapes and adding or subtracting their areas.",
         "resourceLabel": "YouTube: Area of Composite 2D Shapes",
         "resourceUrl": "https://www.youtube.com/results?search_query=Area%20of%20Composite%202D%20Shapes%20grade%208%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=z4Lat1uOQI4",
         "topic": "Measurement: Perimeter & Area",
         "quiz": [
           {
@@ -42915,6 +42916,7 @@ const curriculum: DayContent[] = [
         "summary": "Students apply the historical thinking concept of cause and consequence to analyze the political, economic, and military pressures that pushed the British North American colonies toward Confederation.",
         "resourceLabel": "YouTube: Historical Thinking: Cause and Consequence in Confederation",
         "resourceUrl": "https://www.youtube.com/results?search_query=Historical%20Thinking%3A%20Cause%20and%20Consequence%20in%20Confederation%20grade%208%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=EMkM-nC_NPA",
         "topic": "Historical Thinking Concepts",
         "quiz": [
           {

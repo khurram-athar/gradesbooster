@@ -42991,6 +42991,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn how Quebec underwent rapid social, political, and economic change during the 1960s Quiet Revolution, including the modernization of education and healthcare and the growth of Quebec nationalism.",
         "resourceLabel": "YouTube: The Quiet Revolution in Quebec",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20Quiet%20Revolution%20in%20Quebec%20grade%206%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=ByHTA8ZKr0o",
         "topic": "Canadian History: Early 20th Century",
         "quiz": [
           {

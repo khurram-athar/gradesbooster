@@ -25773,7 +25773,7 @@
           }
         ],
         "topic": "Writing",
-        "videoUrl": "https://www.youtube.com/watch?v=g3v6raB0FYI"
+        "videoUrl": "https://www.youtube.com/watch?v=7_0jz6hXi6c"
       },
       {
         "subject": "Math",
@@ -27473,7 +27473,7 @@
           },
           {
             "label": "Writing: The Feature Article",
-            "url": "https://www.youtube.com/watch?v=g3v6raB0FYI"
+            "url": "https://www.youtube.com/watch?v=dvYM4GIbYKg"
           },
           {
             "label": "Reading: Analyzing Allegory and Fable",
@@ -42611,9 +42611,10 @@
       {
         "subject": "Math",
         "title": "Applications: Maximizing Revenue and Profit",
-        "summary": "Students apply quadratic functions to solve business optimization problems, such as maximizing revenue or profit given a demand relationship.",
         "resourceLabel": "YouTube: Applications: Maximizing Revenue and Profit",
         "resourceUrl": "https://www.youtube.com/results?search_query=Applications%3A%20Maximizing%20Revenue%20and%20Profit%20grade%2010%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=Uc-7Whw7fFI",
+        "summary": "Students apply quadratic functions to solve business optimization problems, such as maximizing revenue or profit given a demand relationship.",
         "topic": "Quadratic Relations",
         "quiz": [
           {

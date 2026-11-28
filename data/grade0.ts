@@ -15847,7 +15847,7 @@ const curriculum: DayContent[] = [
         "summary": "Students practise counting on from a given number instead of always starting at one, such as starting at 5 and counting 6, 7, 8.",
         "resourceLabel": "YouTube: Counting On: Starting from a Number",
         "resourceUrl": "https://www.youtube.com/results?search_query=Counting%20On%3A%20Starting%20from%20a%20Number%20kindergarten%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=ScW_Svb4mPU",
+        "videoUrl": "https://www.youtube.com/watch?v=5pX36D4vTrk",
         "quiz": [
           {
             "q": "If you start counting on from 6, what number comes next?",
@@ -36313,7 +36313,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: The Five Senses: How We Explore the World",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20Five%20Senses%3A%20How%20We%20Explore%20the%20World%20kindergarten%20educational",
         "topic": "Human Body & Health",
-        "videoUrl": "https://www.youtube.com/watch?v=DF5ys_3uuuU",
+        "videoUrl": "https://www.youtube.com/watch?v=QQFn3nosydw",
         "quiz": [
           {
             "q": "Which body part do you use to see?",
@@ -47851,6 +47851,7 @@ const curriculum: DayContent[] = [
         "summary": "Kids practice matching each capital letter to its lowercase partner, like B to b and T to t.",
         "resourceLabel": "YouTube: Uppercase and Lowercase: Matching Letter Pairs",
         "resourceUrl": "https://www.youtube.com/results?search_query=Uppercase%20and%20Lowercase%3A%20Matching%20Letter%20Pairs%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=JY3Fl8u_Gyo",
         "topic": "Phonics & Word Recognition",
         "quiz": [
           {
@@ -47911,6 +47912,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn to identify the smallest repeating part, or 'core,' of a pattern, an important skill for understanding and extending patterns.",
         "resourceLabel": "YouTube: Patterns: Finding the Core",
         "resourceUrl": "https://www.youtube.com/results?search_query=Patterns%3A%20Finding%20the%20Core%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=1WJcYwSu0-U",
         "topic": "Patterning",
         "quiz": [
           {
@@ -48061,6 +48063,7 @@ const curriculum: DayContent[] = [
         "summary": "Introduces the benefits of planting trees, including providing clean air, shade, and homes for animals, as a way to care for the environment.",
         "resourceLabel": "YouTube: Planting Trees: Helping Our Earth Grow",
         "resourceUrl": "https://www.youtube.com/results?search_query=Planting%20Trees%3A%20Helping%20Our%20Earth%20Grow%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=Y_imRuJxyEA",
         "topic": "Environment & Sustainability (Social Studies)",
         "quiz": [
           {

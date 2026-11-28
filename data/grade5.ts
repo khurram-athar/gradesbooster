@@ -43846,6 +43846,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn about the Quiet Revolution, a period of rapid social, political, and economic change in Quebec during the 1960s that reshaped the province's identity and its relationship with the rest of Canada.",
         "resourceLabel": "YouTube: The Quiet Revolution in Quebec",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20Quiet%20Revolution%20in%20Quebec%20grade%205%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=wAIsS44e9fk",
         "topic": "History: 20th Century Canada",
         "quiz": [
           {

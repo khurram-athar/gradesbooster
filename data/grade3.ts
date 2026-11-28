@@ -7766,7 +7766,7 @@ const curriculum: DayContent[] = [
         "summary": "Ontario Grade 3 Reading strand: strong readers make connections between a text and themselves (text-to-self), other texts (text-to-text), or the wider world (text-to-world) to deepen understanding.",
         "resourceLabel": "TVO Learn: Grade 3 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-3-language",
-        "videoUrl": "https://www.youtube.com/watch?v=jl8yEmdocvU",
+        "videoUrl": "https://www.youtube.com/watch?v=SHsdQvsN8ag",
         "quiz": [
           {
             "q": "A text-to-self connection means the reader ___.",
@@ -9266,7 +9266,7 @@ const curriculum: DayContent[] = [
         "summary": "Ontario Grade 3 Reading strand: a fact is a statement that can be proven true or false, while an opinion is a personal belief or feeling that cannot be proven.",
         "resourceLabel": "TVO Learn: Grade 3 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-3-language",
-        "videoUrl": "https://www.youtube.com/watch?v=Z5b--ZuGUQg",
+        "videoUrl": "https://www.youtube.com/watch?v=DwdDClWP6i4",
         "quiz": [
           {
             "q": "A fact is a statement that ___.",
@@ -45589,6 +45589,7 @@ const curriculum: DayContent[] = [
         "summary": "Kindergarten Language strand: when the letter r follows the letter u, it makes the ur sound, as in fur, turn, and burn.",
         "resourceLabel": "YouTube: R-Controlled Vowels: ur Words",
         "resourceUrl": "https://www.youtube.com/results?search_query=R-Controlled%20Vowels%3A%20ur%20Words%20grade%203%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=Fs2LQjamFqg",
         "quiz": [
           {
             "q": "Which word has the ur sound?",
@@ -45741,6 +45742,7 @@ const curriculum: DayContent[] = [
         "summary": "Students sort structures from bird nests to storage sheds to bridges by their main purpose, learning that a structure's design depends on the job it needs to do.",
         "resourceLabel": "YouTube: Science: The Purpose of Structures — Shelter, Storage, and Support",
         "resourceUrl": "https://www.youtube.com/results?search_query=Science%3A%20The%20Purpose%20of%20Structures%20%E2%80%94%20Shelter%2C%20Storage%2C%20and%20Support%20grade%203%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=vIP-lF-E7l0",
         "topic": "Structures, Materials & Engineering",
         "quiz": [
           {

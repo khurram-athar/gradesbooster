@@ -44341,6 +44341,7 @@ const curriculum: DayContent[] = [
         "summary": "Students use fraction strips and area models to discover that different fractions, like 1/2 and 2/4, can represent the same amount, and practice generating equivalent fractions.",
         "resourceLabel": "YouTube: Equivalent Fractions Using Fraction Models",
         "resourceUrl": "https://www.youtube.com/results?search_query=Equivalent%20Fractions%20Using%20Fraction%20Models%20grade%204%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=SQ-L67OK6Mg",
         "topic": "Fractions",
         "quiz": [
           {
@@ -44401,6 +44402,7 @@ const curriculum: DayContent[] = [
         "summary": "Students trace the life cycle of a flowering plant through its stages -- seed, germination, seedling, mature plant, flower, and new seeds -- and compare how this cycle repeats generation after generation.",
         "resourceLabel": "YouTube: Life Cycle of a Plant: From Seed to Seed",
         "resourceUrl": "https://www.youtube.com/results?search_query=Life%20Cycle%20of%20a%20Plant%3A%20From%20Seed%20to%20Seed%20grade%204%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=2SBVz4MgeIE",
         "topic": "Life Cycles & Growth",
         "quiz": [
           {
@@ -44461,6 +44463,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn what a watershed is and explore how Canada's major rivers collect and carry water across the landscape, shaping where communities settle and how ecosystems function.",
         "resourceLabel": "YouTube: Social Studies: How Rivers and Watersheds Shape Canada's Landscape",
         "resourceUrl": "https://www.youtube.com/results?search_query=Social%20Studies%3A%20How%20Rivers%20and%20Watersheds%20Shape%20Canada%27s%20Landscape%20grade%204%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=27pZIWZpZPk",
         "topic": "Canadian Geography & Environment",
         "quiz": [
           {
