@@ -53081,6 +53081,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn to recognize whether an action is happening now (present), already happened (past), or will happen later (future).",
         "resourceLabel": "YouTube: Verb Tenses: Past, Present, and Future",
         "resourceUrl": "https://www.youtube.com/results?search_query=Verb%20Tenses%3A%20Past%2C%20Present%2C%20and%20Future%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=4Rm9l6y3-WY",
         "topic": "Grammar: Parts of Speech",
         "quiz": [
           {
@@ -53141,6 +53142,7 @@ const curriculum: DayContent[] = [
         "summary": "Students sort a collection of 2D shapes into groups based on whether their sides are straight, curved, or a mix of both, deepening their understanding of shape attributes.",
         "resourceLabel": "YouTube: Sorting Shapes by Straight and Curved Sides",
         "resourceUrl": "https://www.youtube.com/results?search_query=Sorting%20Shapes%20by%20Straight%20and%20Curved%20Sides%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=fHh2eRubD2Y",
         "topic": "2D/3D Geometry & Shapes",
         "quiz": [
           {
@@ -53201,6 +53203,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Science strand: foxes are small, clever mammals with pointed ears and bushy tails that hunt small animals in forests and fields, often at dawn and dusk.",
         "resourceLabel": "YouTube: Foxes: Clever Hunters of the Forest",
         "resourceUrl": "https://www.youtube.com/results?search_query=Foxes%3A%20Clever%20Hunters%20of%20the%20Forest%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=bD0mresKnTY",
         "quiz": [
           {
             "q": "What kind of tail does a fox have?",
@@ -53283,6 +53286,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Social Studies strand: Labour Day is a September holiday that celebrates the hard work of people in all kinds of jobs and marks the end of summer before school begins.",
         "resourceLabel": "YouTube: Labour Day: Celebrating Workers",
         "resourceUrl": "https://www.youtube.com/results?search_query=Labour%20Day%3A%20Celebrating%20Workers%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=Q_u-OnYKu0E",
         "quiz": [
           {
             "q": "What does Labour Day celebrate?",

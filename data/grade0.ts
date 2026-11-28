@@ -48130,6 +48130,7 @@ const curriculum: DayContent[] = [
         "summary": "Kids build vocabulary for describing what they see, hear, smell, taste, and touch using sensory words.",
         "resourceLabel": "YouTube: Sensory Words: Seeing, Hearing, and Feeling",
         "resourceUrl": "https://www.youtube.com/results?search_query=Sensory%20Words%3A%20Seeing%2C%20Hearing%2C%20and%20Feeling%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=KVymeq5NSTI",
         "topic": "Vocabulary",
         "quiz": [
           {
@@ -48190,6 +48191,7 @@ const curriculum: DayContent[] = [
         "summary": "Children apply what they've learned about patterns by designing and building their own repeating pattern using colors, shapes, or objects.",
         "resourceLabel": "YouTube: Patterns: Creating Your Own",
         "resourceUrl": "https://www.youtube.com/results?search_query=Patterns%3A%20Creating%20Your%20Own%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=jMsTvH6gTGk",
         "topic": "Patterning",
         "quiz": [
           {
@@ -48250,6 +48252,7 @@ const curriculum: DayContent[] = [
         "summary": "Kindergarten Science strand: a sea turtle hatches from an egg buried in warm sand, crawls to the ocean as a hatchling, and grows into a large swimming adult over many years.",
         "resourceLabel": "YouTube: Life Cycle of a Sea Turtle",
         "resourceUrl": "https://www.youtube.com/results?search_query=Life%20Cycle%20of%20a%20Sea%20Turtle%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=Q1ujnnIOoE4",
         "quiz": [
           {
             "q": "Where does a sea turtle begin its life?",
@@ -48333,6 +48336,7 @@ const curriculum: DayContent[] = [
         "summary": "Introduces the idea of a community garden, where neighbours share space to grow fruits, vegetables, and flowers together.",
         "resourceLabel": "YouTube: Our Community Garden: Growing Food Together",
         "resourceUrl": "https://www.youtube.com/results?search_query=Our%20Community%20Garden%3A%20Growing%20Food%20Together%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=-BbYypPa4PQ",
         "topic": "Money, Jobs & Economy (Basic)",
         "quiz": [
           {

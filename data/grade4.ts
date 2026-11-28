@@ -44530,6 +44530,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 4 Language strand: relative adverbs, including where, when, and why, introduce a clause that describes a noun by giving information about a place, time, or reason.",
         "resourceLabel": "TVO Learn: Grade 4 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-4-language",
+        "videoUrl": "https://www.youtube.com/watch?v=1qfiQvYKEtI",
         "quiz": [
           {
             "q": "Which relative adverb describes a place?",
@@ -44590,6 +44591,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 4 Math strand: quadrilaterals can be classified by their parallel sides, including parallelograms with two pairs of parallel sides, trapezoids with exactly one pair of parallel sides, and quadrilaterals with no parallel sides at all.",
         "resourceLabel": "TVO Learn: Grade 4 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-4-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=-eNYWsjxsQQ",
         "quiz": [
           {
             "q": "What defines a parallelogram?",
@@ -44650,6 +44652,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn the difference between mass, the amount of matter in an object, and weight, the pull of gravity on that object, and practice using a balance scale to measure and compare the mass of everyday objects.",
         "resourceLabel": "YouTube: Mass vs Weight: Measuring Matter",
         "resourceUrl": "https://www.youtube.com/results?search_query=Mass%20vs%20Weight%3A%20Measuring%20Matter%20grade%204%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=ivAD44nh0D0",
         "topic": "Matter & Materials",
         "quiz": [
           {
@@ -44710,6 +44713,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 4 Social Studies strand: conductors of the Underground Railroad were brave individuals, such as Harriet Tubman, who guided freedom seekers along secret routes and through safe houses toward freedom in Canada.",
         "resourceLabel": "TVO Learn: Grade 4 Social Studies",
         "resourceUrl": "https://tvolearn.com/pages/grade-4-social-studies",
+        "videoUrl": "https://www.youtube.com/watch?v=CZnJoQmKfCs",
         "quiz": [
           {
             "q": "What was the role of a conductor on the Underground Railroad?",

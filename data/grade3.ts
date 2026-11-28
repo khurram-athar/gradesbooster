@@ -45961,6 +45961,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 3 Math strand: the symbols greater than, less than, and equal to are used to compare two numbers and show their relationship.",
         "resourceLabel": "TVO Learn: Grade 3 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-3-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=3qisu9NF1_0",
         "quiz": [
           {
             "q": "What does the greater than symbol mean?",
@@ -46021,6 +46022,7 @@ const curriculum: DayContent[] = [
         "summary": "Students look at everyday actions like opening a drawer or kicking a ball and classify each one as a push, a pull, or both, building a foundation for understanding force.",
         "resourceLabel": "YouTube: Science: Push or Pull? Identifying Forces in Everyday Life",
         "resourceUrl": "https://www.youtube.com/results?search_query=Science%3A%20Push%20or%20Pull%3F%20Identifying%20Forces%20in%20Everyday%20Life%20grade%203%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=ZLDUrPaLQWE",
         "topic": "Forces & Motion",
         "quiz": [
           {

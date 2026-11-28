@@ -47846,10 +47846,10 @@
       {
         "subject": "Language",
         "title": "Uppercase and Lowercase: Matching Letter Pairs",
+        "summary": "Kids practice matching each capital letter to its lowercase partner, like B to b and T to t.",
         "resourceLabel": "YouTube: Uppercase and Lowercase: Matching Letter Pairs",
         "resourceUrl": "https://www.youtube.com/results?search_query=Uppercase%20and%20Lowercase%3A%20Matching%20Letter%20Pairs%20kindergarten%20educational",
         "videoUrl": "https://www.youtube.com/watch?v=JY3Fl8u_Gyo",
-        "summary": "Kids practice matching each capital letter to its lowercase partner, like B to b and T to t.",
         "topic": "Phonics & Word Recognition",
         "quiz": [
           {
@@ -47907,10 +47907,10 @@
       {
         "subject": "Math",
         "title": "Patterns: Finding the Core",
+        "summary": "Students learn to identify the smallest repeating part, or 'core,' of a pattern, an important skill for understanding and extending patterns.",
         "resourceLabel": "YouTube: Patterns: Finding the Core",
         "resourceUrl": "https://www.youtube.com/results?search_query=Patterns%3A%20Finding%20the%20Core%20kindergarten%20educational",
         "videoUrl": "https://www.youtube.com/watch?v=1WJcYwSu0-U",
-        "summary": "Students learn to identify the smallest repeating part, or 'core,' of a pattern, an important skill for understanding and extending patterns.",
         "topic": "Patterning",
         "quiz": [
           {
@@ -48058,10 +48058,10 @@
       {
         "subject": "SocialStudies",
         "title": "Planting Trees: Helping Our Earth Grow",
+        "summary": "Introduces the benefits of planting trees, including providing clean air, shade, and homes for animals, as a way to care for the environment.",
         "resourceLabel": "YouTube: Planting Trees: Helping Our Earth Grow",
         "resourceUrl": "https://www.youtube.com/results?search_query=Planting%20Trees%3A%20Helping%20Our%20Earth%20Grow%20kindergarten%20educational",
         "videoUrl": "https://www.youtube.com/watch?v=Y_imRuJxyEA",
-        "summary": "Introduces the benefits of planting trees, including providing clean air, shade, and homes for animals, as a way to care for the environment.",
         "topic": "Environment & Sustainability (Social Studies)",
         "quiz": [
           {
@@ -48128,6 +48128,7 @@
         "summary": "Kids build vocabulary for describing what they see, hear, smell, taste, and touch using sensory words.",
         "resourceLabel": "YouTube: Sensory Words: Seeing, Hearing, and Feeling",
         "resourceUrl": "https://www.youtube.com/results?search_query=Sensory%20Words%3A%20Seeing%2C%20Hearing%2C%20and%20Feeling%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=KVymeq5NSTI",
         "topic": "Vocabulary",
         "quiz": [
           {
@@ -48188,6 +48189,7 @@
         "summary": "Children apply what they've learned about patterns by designing and building their own repeating pattern using colors, shapes, or objects.",
         "resourceLabel": "YouTube: Patterns: Creating Your Own",
         "resourceUrl": "https://www.youtube.com/results?search_query=Patterns%3A%20Creating%20Your%20Own%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=jMsTvH6gTGk",
         "topic": "Patterning",
         "quiz": [
           {
@@ -48248,6 +48250,7 @@
         "summary": "Kindergarten Science strand: a sea turtle hatches from an egg buried in warm sand, crawls to the ocean as a hatchling, and grows into a large swimming adult over many years.",
         "resourceLabel": "YouTube: Life Cycle of a Sea Turtle",
         "resourceUrl": "https://www.youtube.com/results?search_query=Life%20Cycle%20of%20a%20Sea%20Turtle%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=Q1ujnnIOoE4",
         "quiz": [
           {
             "q": "Where does a sea turtle begin its life?",
@@ -48331,6 +48334,7 @@
         "summary": "Introduces the idea of a community garden, where neighbours share space to grow fruits, vegetables, and flowers together.",
         "resourceLabel": "YouTube: Our Community Garden: Growing Food Together",
         "resourceUrl": "https://www.youtube.com/results?search_query=Our%20Community%20Garden%3A%20Growing%20Food%20Together%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=-BbYypPa4PQ",
         "topic": "Money, Jobs & Economy (Basic)",
         "quiz": [
           {

@@ -43841,10 +43841,10 @@
       {
         "subject": "SocialStudies",
         "title": "The Quiet Revolution in Quebec",
+        "summary": "Students learn about the Quiet Revolution, a period of rapid social, political, and economic change in Quebec during the 1960s that reshaped the province's identity and its relationship with the rest of Canada.",
         "resourceLabel": "YouTube: The Quiet Revolution in Quebec",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20Quiet%20Revolution%20in%20Quebec%20grade%205%20educational",
         "videoUrl": "https://www.youtube.com/watch?v=wAIsS44e9fk",
-        "summary": "Students learn about the Quiet Revolution, a period of rapid social, political, and economic change in Quebec during the 1960s that reshaped the province's identity and its relationship with the rest of Canada.",
         "topic": "History: 20th Century Canada",
         "quiz": [
           {
@@ -43911,6 +43911,7 @@
         "summary": "Grade 5 Language strand: a reflexive pronoun refers back to the subject of a sentence, such as himself or themselves, while an indefinite pronoun refers to an unspecified person or thing, such as everyone or nothing.",
         "resourceLabel": "TVO Learn: Grade 5 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-5-language",
+        "videoUrl": "https://www.youtube.com/watch?v=e6V5FuDkMG4",
         "quiz": [
           {
             "q": "What does a reflexive pronoun do?",
@@ -43971,6 +43972,7 @@
         "summary": "Grade 5 Math strand: a shape has line symmetry when a line can divide it into two matching mirror-image halves, and that line is called a line of symmetry.",
         "resourceLabel": "TVO Learn: Grade 5 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-5-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=J_EdfhdIr5A",
         "quiz": [
           {
             "q": "What is a line of symmetry?",

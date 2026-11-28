@@ -44336,10 +44336,10 @@
       {
         "subject": "Math",
         "title": "Equivalent Fractions Using Fraction Models",
+        "summary": "Students use fraction strips and area models to discover that different fractions, like 1/2 and 2/4, can represent the same amount, and practice generating equivalent fractions.",
         "resourceLabel": "YouTube: Equivalent Fractions Using Fraction Models",
         "resourceUrl": "https://www.youtube.com/results?search_query=Equivalent%20Fractions%20Using%20Fraction%20Models%20grade%204%20educational",
         "videoUrl": "https://www.youtube.com/watch?v=SQ-L67OK6Mg",
-        "summary": "Students use fraction strips and area models to discover that different fractions, like 1/2 and 2/4, can represent the same amount, and practice generating equivalent fractions.",
         "topic": "Fractions",
         "quiz": [
           {
@@ -44397,10 +44397,10 @@
       {
         "subject": "Science",
         "title": "Life Cycle of a Plant: From Seed to Seed",
+        "summary": "Students trace the life cycle of a flowering plant through its stages -- seed, germination, seedling, mature plant, flower, and new seeds -- and compare how this cycle repeats generation after generation.",
         "resourceLabel": "YouTube: Life Cycle of a Plant: From Seed to Seed",
         "resourceUrl": "https://www.youtube.com/results?search_query=Life%20Cycle%20of%20a%20Plant%3A%20From%20Seed%20to%20Seed%20grade%204%20educational",
         "videoUrl": "https://www.youtube.com/watch?v=2SBVz4MgeIE",
-        "summary": "Students trace the life cycle of a flowering plant through its stages -- seed, germination, seedling, mature plant, flower, and new seeds -- and compare how this cycle repeats generation after generation.",
         "topic": "Life Cycles & Growth",
         "quiz": [
           {
@@ -44458,10 +44458,10 @@
       {
         "subject": "SocialStudies",
         "title": "Social Studies: How Rivers and Watersheds Shape Canada's Landscape",
+        "summary": "Students learn what a watershed is and explore how Canada's major rivers collect and carry water across the landscape, shaping where communities settle and how ecosystems function.",
         "resourceLabel": "YouTube: Social Studies: How Rivers and Watersheds Shape Canada's Landscape",
         "resourceUrl": "https://www.youtube.com/results?search_query=Social%20Studies%3A%20How%20Rivers%20and%20Watersheds%20Shape%20Canada%27s%20Landscape%20grade%204%20educational",
         "videoUrl": "https://www.youtube.com/watch?v=27pZIWZpZPk",
-        "summary": "Students learn what a watershed is and explore how Canada's major rivers collect and carry water across the landscape, shaping where communities settle and how ecosystems function.",
         "topic": "Canadian Geography & Environment",
         "quiz": [
           {
@@ -44528,6 +44528,7 @@
         "summary": "Grade 4 Language strand: relative adverbs, including where, when, and why, introduce a clause that describes a noun by giving information about a place, time, or reason.",
         "resourceLabel": "TVO Learn: Grade 4 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-4-language",
+        "videoUrl": "https://www.youtube.com/watch?v=1qfiQvYKEtI",
         "quiz": [
           {
             "q": "Which relative adverb describes a place?",
@@ -44588,6 +44589,7 @@
         "summary": "Grade 4 Math strand: quadrilaterals can be classified by their parallel sides, including parallelograms with two pairs of parallel sides, trapezoids with exactly one pair of parallel sides, and quadrilaterals with no parallel sides at all.",
         "resourceLabel": "TVO Learn: Grade 4 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-4-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=-eNYWsjxsQQ",
         "quiz": [
           {
             "q": "What defines a parallelogram?",
@@ -44648,6 +44650,7 @@
         "summary": "Students learn the difference between mass, the amount of matter in an object, and weight, the pull of gravity on that object, and practice using a balance scale to measure and compare the mass of everyday objects.",
         "resourceLabel": "YouTube: Mass vs Weight: Measuring Matter",
         "resourceUrl": "https://www.youtube.com/results?search_query=Mass%20vs%20Weight%3A%20Measuring%20Matter%20grade%204%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=ivAD44nh0D0",
         "topic": "Matter & Materials",
         "quiz": [
           {
@@ -44708,6 +44711,7 @@
         "summary": "Grade 4 Social Studies strand: conductors of the Underground Railroad were brave individuals, such as Harriet Tubman, who guided freedom seekers along secret routes and through safe houses toward freedom in Canada.",
         "resourceLabel": "TVO Learn: Grade 4 Social Studies",
         "resourceUrl": "https://tvolearn.com/pages/grade-4-social-studies",
+        "videoUrl": "https://www.youtube.com/watch?v=CZnJoQmKfCs",
         "quiz": [
           {
             "q": "What was the role of a conductor on the Underground Railroad?",

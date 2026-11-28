@@ -43913,6 +43913,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 5 Language strand: a reflexive pronoun refers back to the subject of a sentence, such as himself or themselves, while an indefinite pronoun refers to an unspecified person or thing, such as everyone or nothing.",
         "resourceLabel": "TVO Learn: Grade 5 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-5-language",
+        "videoUrl": "https://www.youtube.com/watch?v=e6V5FuDkMG4",
         "quiz": [
           {
             "q": "What does a reflexive pronoun do?",
@@ -43973,6 +43974,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 5 Math strand: a shape has line symmetry when a line can divide it into two matching mirror-image halves, and that line is called a line of symmetry.",
         "resourceLabel": "TVO Learn: Grade 5 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-5-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=J_EdfhdIr5A",
         "quiz": [
           {
             "q": "What is a line of symmetry?",
