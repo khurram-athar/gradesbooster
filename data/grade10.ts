@@ -10039,7 +10039,7 @@ const curriculum: DayContent[] = [
         "summary": "Students use the slope and length (distance) formulas to verify whether a triangle formed by given coordinates is right-angled or isosceles.",
         "resourceLabel": "YouTube: Verifying Triangle Properties Using Slope and Length",
         "resourceUrl": "https://www.youtube.com/results?search_query=Verifying%20Triangle%20Properties%20Using%20Slope%20and%20Length%20grade%2010%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=vk_bcc4lkzI",
+        "videoUrl": "https://www.youtube.com/watch?v=0nKeskxF84I",
         "quiz": [
           {
             "q": "Triangle ABC has vertices A(0,0), B(4,0), C(4,3). What is the length of side BC?",
@@ -13443,7 +13443,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 History strand: the 1956 Suez Crisis was a major international conflict during which Canadian diplomat Lester Pearson helped establish the first large-scale United Nations peacekeeping force, later earning him the Nobel Peace Prize.",
         "resourceLabel": "TVO Learn: Grade 10 History",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-history",
-        "videoUrl": "https://www.youtube.com/watch?v=SDm4qX0UGe0",
+        "videoUrl": "https://www.youtube.com/watch?v=xICnObSHU0M",
         "quiz": [
           {
             "q": "The Suez Crisis took place in which year?",
@@ -13951,7 +13951,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 History strand: Canada legalized same-sex marriage nationwide in 2005 through the Civil Marriage Act, making it one of the first countries in the world to do so, following a series of provincial court rulings.",
         "resourceLabel": "TVO Learn: Grade 10 History",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-history",
-        "videoUrl": "https://www.youtube.com/watch?v=6xQS2QYyXxE",
+        "videoUrl": "https://www.youtube.com/watch?v=tU37gIjqass",
         "quiz": [
           {
             "q": "Canada legalized same-sex marriage nationwide in which year?",
@@ -34654,7 +34654,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 Science strand: wetlands are transitional ecosystems where land is saturated with water for significant periods, supporting high biodiversity while providing critical services such as filtering pollutants, controlling floods, and storing carbon.",
         "resourceLabel": "TVO Learn: Grade 10 Science",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-science",
-        "videoUrl": "https://www.youtube.com/watch?v=lMlT4oKZ_Os",
+        "videoUrl": "https://www.youtube.com/watch?v=Jcbmc_A7vy0",
         "quiz": [
           {
             "q": "What defines a wetland ecosystem?",
@@ -42831,6 +42831,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 English strand: reported speech, also called indirect quotation, restates what someone said without using their exact words or quotation marks, typically shifting verb tense and pronouns to fit the perspective of the person reporting the statement.",
         "resourceLabel": "TVO Learn: Grade 10 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-english",
+        "videoUrl": "https://www.youtube.com/watch?v=ZGdt9apUpqg",
         "quiz": [
           {
             "q": "What does reported speech do?",
@@ -42891,6 +42892,7 @@ const curriculum: DayContent[] = [
         "summary": "Students use quadratic relations to solve optimization problems involving area and perimeter, such as maximizing the area of a rectangular enclosure with a fixed amount of fencing.",
         "resourceLabel": "YouTube: Applications: Area and Perimeter Optimization",
         "resourceUrl": "https://www.youtube.com/results?search_query=Applications%3A%20Area%20and%20Perimeter%20Optimization%20grade%2010%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=ipBoVSMVzp0",
         "topic": "Quadratic Relations",
         "quiz": [
           {
@@ -42951,6 +42953,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 Science strand: a rainbow forms when sunlight enters raindrops and is refracted, internally reflected, and dispersed into its component colours, with each colour bending at a slightly different angle due to its distinct wavelength.",
         "resourceLabel": "TVO Learn: Grade 10 Science",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-science",
+        "videoUrl": "https://www.youtube.com/watch?v=Vm9bTfOGk4Q",
         "quiz": [
           {
             "q": "What natural event causes light to disperse into a rainbow?",
@@ -43011,6 +43014,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 History strand: the 1957 federal election ended twenty-two years of unbroken Liberal government when John Diefenbakers Progressive Conservatives won a minority government, a surprise result that reflected voter fatigue with long Liberal rule and controversies such as the Pipeline Debate.",
         "resourceLabel": "TVO Learn: Grade 10 History",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-history",
+        "videoUrl": "https://www.youtube.com/watch?v=p0ZQI7RsMPY",
         "quiz": [
           {
             "q": "What did the 1957 federal election end?",

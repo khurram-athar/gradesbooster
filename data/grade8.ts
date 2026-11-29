@@ -29307,7 +29307,7 @@ const curriculum: DayContent[] = [
             "answer": 0
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=x177UZwjesg"
+        "videoUrl": "https://www.youtube.com/watch?v=dNQTOfO1mtk"
       }
     ]
   },
@@ -42983,6 +42983,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 8 Language strand: a prepositional phrase begins with a preposition, such as in, on, or under, and ends with a noun or pronoun called the object of the preposition, functioning as an adjective or an adverb within a sentence.",
         "resourceLabel": "TVO Learn: Grade 8 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-8-language",
+        "videoUrl": "https://www.youtube.com/watch?v=7dOBMUESkqk",
         "quiz": [
           {
             "q": "What does a prepositional phrase begin with?",
@@ -43043,6 +43044,13 @@ const curriculum: DayContent[] = [
         "summary": "Students apply the Pythagorean theorem to find a missing leg length when the hypotenuse and one leg are known, and solve real-world application problems.",
         "resourceLabel": "YouTube: The Pythagorean Theorem: Applications and Finding a Leg",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20Pythagorean%20Theorem%3A%20Applications%20and%20Finding%20a%20Leg%20grade%208%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=AeFBj8NtEnA",
+        "videoUrls": [
+          {
+            "label": "Word Problem Application",
+            "url": "https://www.youtube.com/watch?v=Rl-qDnDDkZc"
+          }
+        ],
         "topic": "Geometry",
         "quiz": [
           {
@@ -43103,6 +43111,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 8 Science strand: sunscreen protects skin using chemical compounds that either absorb ultraviolet radiation and convert it into harmless heat or physically reflect and scatter UV rays away from the skin.",
         "resourceLabel": "TVO Learn: Grade 8 Science and Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-8-science-and-technology",
+        "videoUrl": "https://www.youtube.com/watch?v=ZSJITdsTze0",
         "quiz": [
           {
             "q": "What does sunscreen protect the skin from?",

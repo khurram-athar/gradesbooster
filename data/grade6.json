@@ -42986,10 +42986,10 @@
       {
         "subject": "SocialStudies",
         "title": "The Quiet Revolution in Quebec",
+        "summary": "Students learn how Quebec underwent rapid social, political, and economic change during the 1960s Quiet Revolution, including the modernization of education and healthcare and the growth of Quebec nationalism.",
         "resourceLabel": "YouTube: The Quiet Revolution in Quebec",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20Quiet%20Revolution%20in%20Quebec%20grade%206%20educational",
         "videoUrl": "https://www.youtube.com/watch?v=ByHTA8ZKr0o",
-        "summary": "Students learn how Quebec underwent rapid social, political, and economic change during the 1960s Quiet Revolution, including the modernization of education and healthcare and the growth of Quebec nationalism.",
         "topic": "Canadian History: Early 20th Century",
         "quiz": [
           {
@@ -43056,6 +43056,7 @@
         "summary": "Grade 6 Language strand: a split infinitive occurs when a word, often an adverb, is placed between to and the base verb, as in to quickly run, and while once considered incorrect, split infinitives are now widely accepted in modern English usage.",
         "resourceLabel": "TVO Learn: Grade 6 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-6-language",
+        "videoUrl": "https://www.youtube.com/watch?v=ZiKzr_QF8ls",
         "quiz": [
           {
             "q": "What is a split infinitive?",
@@ -43116,6 +43117,7 @@
         "summary": "Grade 6 Math strand: the binary number system uses only two digits, 0 and 1, and each place value represents a power of two, forming the foundation of how digital devices store and process information.",
         "resourceLabel": "TVO Learn: Grade 6 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-6-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=b7pOcU1xMks",
         "quiz": [
           {
             "q": "What two digits are used in the binary number system?",
@@ -43176,6 +43178,7 @@
         "summary": "Grade 6 Science strand: a hydrogen fuel cell combines hydrogen and oxygen to produce electricity, with water as the only byproduct, offering a clean alternative to burning fossil fuels for power.",
         "resourceLabel": "TVO Learn: Grade 6 Science and Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-6-science-and-technology",
+        "videoUrl": "https://www.youtube.com/watch?v=1F8nNQLWlNc",
         "quiz": [
           {
             "q": "What two gases does a hydrogen fuel cell combine to produce electricity?",
@@ -43236,6 +43239,7 @@
         "summary": "Students learn how Canada marked its 100th birthday in 1967 with nationwide centennial celebrations and the world's fair Expo 67 in Montreal, exploring how the events helped shape a stronger sense of Canadian identity.",
         "resourceLabel": "YouTube: Canada's Centennial and Expo 67",
         "resourceUrl": "https://www.youtube.com/results?search_query=Canada%27s%20Centennial%20and%20Expo%2067%20grade%206%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=DEly-bm5eU0",
         "topic": "Canadian Identity & Symbols",
         "quiz": [
           {

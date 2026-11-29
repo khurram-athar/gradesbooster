@@ -43082,6 +43082,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Language strand: misinformation is false or inaccurate information spread regardless of intent to deceive, and media-literate readers verify claims by checking original sources, cross-referencing multiple outlets, and looking for evidence before sharing content further.",
         "resourceLabel": "TVO Learn: Grade 9 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-english",
+        "videoUrl": "https://www.youtube.com/watch?v=Fm0MpfKIs5w",
         "quiz": [
           {
             "q": "What is misinformation?",
@@ -43142,6 +43143,7 @@ const curriculum: DayContent[] = [
         "summary": "Students translate real-world word descriptions into algebraic expressions and equations, an essential skill for setting up and solving applied problems.",
         "resourceLabel": "YouTube: Introduction to Algebraic Modelling: Translating Words into Expressions",
         "resourceUrl": "https://www.youtube.com/results?search_query=Introduction%20to%20Algebraic%20Modelling%3A%20Translating%20Words%20into%20Expressions%20grade%209%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=KmuWR_LriQU",
         "topic": "Algebra: Expressions",
         "quiz": [
           {
@@ -43202,6 +43204,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn how ecological footprint measures human resource consumption and identify practical strategies for reducing their footprint and living more sustainably.",
         "resourceLabel": "YouTube: Ecological Footprint and Sustainable Living",
         "resourceUrl": "https://www.youtube.com/results?search_query=Ecological%20Footprint%20and%20Sustainable%20Living%20grade%209%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=FpncPvHpYok",
         "topic": "Ecosystems & Environment",
         "quiz": [
           {
@@ -43262,6 +43265,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Social Studies (Geography) strand: many national borders in Africa were drawn by European colonial powers with limited regard for existing ethnic, linguistic, or cultural boundaries, and the resulting mismatch between political borders and cultural groups continues to influence regional conflict and cooperation today.",
         "resourceLabel": "TVO Learn: Grade 9 Geography",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-geography",
+        "videoUrl": "https://www.youtube.com/watch?v=KNxPdkSGFPM",
         "quiz": [
           {
             "q": "How were many national borders in Africa originally established?",

@@ -2189,7 +2189,7 @@ const curriculum: DayContent[] = [
         "summary": "Students examine reversible reactions, dynamic equilibrium, equilibrium constant expressions (Keq), and Le Chatelier's principle for predicting shifts.",
         "resourceLabel": "YouTube: Chemical Equilibrium: Le Chatelier's Principle",
         "resourceUrl": "https://www.youtube.com/results?search_query=Chemical%20Equilibrium%3A%20Le%20Chatelier%27s%20Principle%20grade%2011%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=bNcTt3l3Q8k",
+        "videoUrl": "https://www.youtube.com/watch?v=XmgRRmxS3is",
         "quiz": [
           {
             "q": "Dynamic equilibrium means ___.",
@@ -3935,7 +3935,7 @@ const curriculum: DayContent[] = [
         "summary": "Students examine factors affecting reaction rate — concentration, temperature, surface area, catalysts — and collision theory.",
         "resourceLabel": "YouTube: Chemical Kinetics: Rates of Reaction",
         "resourceUrl": "https://www.youtube.com/results?search_query=Chemical%20Kinetics%3A%20Rates%20of%20Reaction%20grade%2011%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=BqNDbU41JMU",
+        "videoUrl": "https://www.youtube.com/watch?v=JK7yPzO9POU",
         "quiz": [
           {
             "q": "Collision theory states that a reaction occurs when ___.",
@@ -4184,7 +4184,7 @@ const curriculum: DayContent[] = [
         "summary": "Students examine addition and condensation polymers, their properties, applications, and environmental impact.",
         "resourceLabel": "YouTube: Organic Chemistry: Polymers and Materials",
         "resourceUrl": "https://www.youtube.com/results?search_query=Organic%20Chemistry%3A%20Polymers%20and%20Materials%20grade%2011%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=JknzbSVBuYM",
+        "videoUrl": "https://www.youtube.com/watch?v=6wrTwGQDjHs",
         "quiz": [
           {
             "q": "An addition polymer forms by ___.",
@@ -32486,7 +32486,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Chemistry strand: composting relies on microbial decomposition reactions that break down complex organic molecules such as cellulose and proteins into simpler compounds, releasing carbon dioxide, water, and heat while forming nutrient-rich humus.",
         "resourceLabel": "TVO Learn: Grade 11 Chemistry",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-chemistry",
-        "videoUrl": "https://www.youtube.com/watch?v=nhvL9pOuxvQ",
+        "videoUrl": "https://www.youtube.com/watch?v=ongK1CByG44",
         "quiz": [
           {
             "q": "What process drives the breakdown of organic material during composting?",
@@ -34768,7 +34768,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Chemistry strand: dissolving a solute such as road salt in water lowers the freezing point of the resulting solution, a colligative property called freezing point depression, allowing icy roads treated with salt to remain liquid at temperatures below waters normal freezing point.",
         "resourceLabel": "TVO Learn: Grade 11 Chemistry",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-chemistry",
-        "videoUrl": "https://www.youtube.com/watch?v=oVfGIds8FWE",
+        "videoUrl": "https://www.youtube.com/watch?v=JkhWV2uaHaA",
         "quiz": [
           {
             "q": "What is freezing point depression?",
@@ -42920,6 +42920,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 English strand: free verse abandons a fixed meter and a regular rhyme scheme in favour of rhythms shaped by natural speech patterns, line breaks, and the internal logic of the poems images, giving a poet flexible control over pacing and emphasis without the constraints of a traditional form.",
         "resourceLabel": "TVO Learn: Grade 11 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-english",
+        "videoUrl": "https://www.youtube.com/watch?v=13cW2vXOMxU",
         "quiz": [
           {
             "q": "What does free verse abandon compared to traditional poetic forms?",
@@ -42980,6 +42981,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Functions strand: the derivative of the natural exponential function equals the function itself, while the derivative of the natural logarithm of x equals one divided by x, and these two results extend differentiation beyond polynomial functions into functions that model growth, decay, and many real-world processes.",
         "resourceLabel": "TVO Learn: Grade 11 Functions",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-functions",
+        "videoUrl": "https://www.youtube.com/watch?v=zjKMkbcbtHY",
         "quiz": [
           {
             "q": "What is notable about the derivative of the natural exponential function?",
@@ -43040,6 +43042,7 @@ const curriculum: DayContent[] = [
         "summary": "Students trace the sequence of hemostasis, from vascular spasm and platelet plug formation through the clotting cascade that converts fibrinogen into a stabilizing fibrin mesh.",
         "resourceLabel": "YouTube: Biology: Hemostasis and the Blood Clotting Cascade",
         "resourceUrl": "https://www.youtube.com/results?search_query=Biology%3A%20Hemostasis%20and%20the%20Blood%20Clotting%20Cascade%20grade%2011%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=ZcoEajlESiI",
         "topic": "Human Body Systems",
         "quiz": [
           {
@@ -43100,6 +43103,13 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Chemistry strand: a Lewis structure represents the arrangement of valence electrons around bonded atoms using dots for lone pairs and lines for shared bonds, and calculating the formal charge on each atom helps chemists judge which of several possible Lewis structures is the most reasonable representation of a molecule.",
         "resourceLabel": "TVO Learn: Grade 11 Chemistry",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-chemistry",
+        "videoUrl": "https://www.youtube.com/watch?v=NFZtjSeT3XE",
+        "videoUrls": [
+          {
+            "label": "Formal Charge",
+            "url": "https://www.youtube.com/watch?v=C2l-76VP8s0"
+          }
+        ],
         "quiz": [
           {
             "q": "What does a Lewis structure represent?",

@@ -3806,7 +3806,7 @@
         "summary": "Students extend 2D vector concepts to 3D — Cartesian coordinates, vector operations, magnitude, dot product, and angle between vectors.",
         "resourceLabel": "Khan Academy",
         "resourceUrl": "https://www.youtube.com/watch?v=k7RM-ot2NWY",
-        "videoUrl": "https://www.youtube.com/watch?v=Fg5-h8s1pxE",
+        "videoUrl": "https://www.youtube.com/watch?v=XK8iPlmKpWA",
         "quiz": [
           {
             "q": "A vector in 3D is written as ___.",
@@ -15611,7 +15611,7 @@
         "summary": "Grade 12 Advanced Functions strand: an oblique (slant) asymptote occurs when the degree of a rational function’s numerator exceeds the degree of its denominator by exactly one, and polynomial division reveals the linear function the curve approaches.",
         "resourceLabel": "TVO Learn: Grade 12 Advanced Functions",
         "resourceUrl": "https://tvolearn.com/pages/grade-12-advanced-functions",
-        "videoUrl": "https://www.youtube.com/watch?v=ymU0bCf8M3U",
+        "videoUrl": "https://www.youtube.com/watch?v=aYRquz4FsKk",
         "quiz": [
           {
             "q": "An oblique asymptote occurs when the degree of a rational function’s numerator exceeds the degree of its denominator by exactly ___.",
@@ -19719,7 +19719,7 @@
         "summary": "Grade 10 Functions strand (extension): solving a logarithmic equation often involves using logarithm properties to combine terms, then rewriting the equation in exponential form to isolate the unknown variable.",
         "resourceLabel": "YouTube: Solving Logarithmic Equations",
         "resourceUrl": "https://www.youtube.com/results?search_query=Solving%20Logarithmic%20Equations%20grade%2012%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=fnhFneOz6n8",
+        "videoUrl": "https://www.youtube.com/watch?v=HFO6E2eylo8",
         "quiz": [
           {
             "q": "Solving a logarithmic equation often involves rewriting it in ___.",
@@ -20693,7 +20693,7 @@
         "resourceLabel": "YouTube: Solving Trigonometric Equations Over a Restricted Domain",
         "resourceUrl": "https://www.youtube.com/results?search_query=Solving%20Trigonometric%20Equations%20Over%20a%20Restricted%20Domain%20grade%2012%20educational",
         "topic": "Trigonometry",
-        "videoUrl": "https://www.youtube.com/watch?v=wvH1OvKEc4E",
+        "videoUrl": "https://www.youtube.com/watch?v=g1Z8yLprDco",
         "quiz": [
           {
             "q": "Solve sinθ = 1/2 for θ ∈ [0°, 360°).",
@@ -42545,10 +42545,10 @@
       {
         "subject": "AdvancedFunctions",
         "title": "Exact Values of Trigonometric Ratios Using Compound Angle Formulas",
+        "summary": "Students apply the compound angle (sum and difference) formulas to calculate exact trigonometric values for angles such as 15°, 75°, and 105° by expressing them as sums or differences of special angles (30°, 45°, 60°).",
         "resourceLabel": "YouTube: Exact Values of Trigonometric Ratios Using Compound Angle Formulas",
         "resourceUrl": "https://www.youtube.com/results?search_query=Exact%20Values%20of%20Trigonometric%20Ratios%20Using%20Compound%20Angle%20Formulas%20grade%2012%20educational",
         "videoUrl": "https://www.youtube.com/watch?v=UuG5F0QHQW8",
-        "summary": "Students apply the compound angle (sum and difference) formulas to calculate exact trigonometric values for angles such as 15°, 75°, and 105° by expressing them as sums or differences of special angles (30°, 45°, 60°).",
         "topic": "Functions: Trigonometric",
         "quiz": [
           {
@@ -42749,6 +42749,13 @@
         "summary": "Grade 12 English strand: the saga is a medieval Icelandic prose narrative form that recounts the lives, feuds, and voyages of legendary or historical families and heroes in a spare, matter-of-fact style, blending genealogy, law, and dramatic incident into a distinctive narrative tradition that predates the modern novel by centuries.",
         "resourceLabel": "TVO Learn: Grade 12 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-12-english",
+        "videoUrl": "https://www.youtube.com/watch?v=O8DL-LcKAnU",
+        "videoUrls": [
+          {
+            "label": "Example: Njals Saga Summary",
+            "url": "https://www.youtube.com/watch?v=fqv2LG3LWSI"
+          }
+        ],
         "quiz": [
           {
             "q": "What kind of subject matter does a typical Icelandic saga recount?",
@@ -42809,6 +42816,7 @@
         "summary": "Grade 12 Advanced Functions strand: Simpsons paradox occurs when a trend that appears in several separate groups of data reverses or disappears when the groups are combined into a single aggregated data set, showing that conclusions drawn from aggregated data can be misleading without examining the underlying subgroups.",
         "resourceLabel": "TVO Learn: Grade 12 Advanced Functions",
         "resourceUrl": "https://tvolearn.com/pages/grade-12-advanced-functions",
+        "videoUrl": "https://www.youtube.com/watch?v=ebEkn-BiW5k",
         "quiz": [
           {
             "q": "What happens in Simpsons paradox to a trend observed within separate groups of data?",
@@ -42869,6 +42877,7 @@
         "summary": "Convert the vector equation of a 3D line into parametric (x, y, z in terms of t) form, and use parametric equations to find points on the line or missing coordinates.",
         "resourceLabel": "YouTube: Vectors: Parametric Equations of a Line in Three Dimensions",
         "resourceUrl": "https://www.youtube.com/results?search_query=Vectors%3A%20Parametric%20Equations%20of%20a%20Line%20in%20Three%20Dimensions%20grade%2012%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=PyPp4QvQY3Q",
         "quiz": [
           {
             "q": "Write the parametric equations of the line through point (1, 2, −3) with direction vector (4, −1, 5).",
@@ -42929,6 +42938,7 @@
         "summary": "This lesson analyzes the forces acting on an object moving in a vertical circle, focusing on how tension in the string changes at the top versus the bottom of the loop. Students derive the centripetal force equations at each point, accounting for gravity's changing role, and calculate the minimum speed required to maintain contact with the track at the top. Numerical problems reinforce applying Newton's second law to circular motion.",
         "resourceLabel": "YouTube: Circular Motion in a Vertical Circle: Tension at Top and Bottom",
         "resourceUrl": "https://www.youtube.com/results?search_query=Circular%20Motion%20in%20a%20Vertical%20Circle%3A%20Tension%20at%20Top%20and%20Bottom%20grade%2012%20physics%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=K9zIjUeI32k",
         "quiz": [
           {
             "q": "For an object moving in a vertical circle, at the bottom of the loop, the net force providing centripetal acceleration equals:",
