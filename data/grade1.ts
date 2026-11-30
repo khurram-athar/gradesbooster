@@ -39989,7 +39989,7 @@ const curriculum: DayContent[] = [
           }
         ],
         "topic": "Animals & Wildlife (Basic)",
-        "videoUrl": "https://www.youtube.com/watch?v=zwtHA1F5UVw"
+        "videoUrl": "https://www.youtube.com/watch?v=ta154f5Rp5Y"
       },
       {
         "subject": "SocialStudies",
@@ -53374,6 +53374,7 @@ const curriculum: DayContent[] = [
         "summary": "Students practice using the question words who, what, when, where, and why to find important information in a story or passage.",
         "resourceLabel": "YouTube: The Five W Questions: Who, What, When, Where, Why",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20Five%20W%20Questions%3A%20Who%2C%20What%2C%20When%2C%20Where%2C%20Why%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=knB2_A25LKg",
         "topic": "Reading Comprehension & Strategies",
         "quiz": [
           {
@@ -53494,6 +53495,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Science strand: squirrels are small mammals with bushy tails that climb trees and gather and bury nuts and seeds in the fall to eat during the winter.",
         "resourceLabel": "YouTube: Squirrels: Gathering Food for Winter",
         "resourceUrl": "https://www.youtube.com/results?search_query=Squirrels%3A%20Gathering%20Food%20for%20Winter%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=6ckDOcVvz-k",
         "quiz": [
           {
             "q": "What do squirrels gather in the fall?",
@@ -53576,6 +53578,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Social Studies strand: a dentist is a community helper who checks, cleans, and cares for our teeth to help keep our smiles healthy.",
         "resourceLabel": "YouTube: Our Dentist: Caring for Our Teeth",
         "resourceUrl": "https://www.youtube.com/results?search_query=Our%20Dentist%3A%20Caring%20for%20Our%20Teeth%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=_cc2UBcANiw",
         "quiz": [
           {
             "q": "What does a dentist help take care of?",

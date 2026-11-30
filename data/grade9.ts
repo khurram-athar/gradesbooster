@@ -43332,6 +43332,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Language strand: tense consistency means maintaining the same verb tense throughout a sentence or passage unless a genuine change in time requires a shift, since unnecessary tense shifts can confuse a reader about when events are occurring.",
         "resourceLabel": "TVO Learn: Grade 9 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-english",
+        "videoUrl": "https://www.youtube.com/watch?v=34WWQ9jBCPA",
         "quiz": [
           {
             "q": "What does tense consistency require of a writer?",
@@ -43392,6 +43393,7 @@ const curriculum: DayContent[] = [
         "summary": "Students simplify algebraic expressions by identifying and combining like terms, including expressions with multiple variables and exponents.",
         "resourceLabel": "YouTube: Simplifying Algebraic Expressions: Collecting Like Terms",
         "resourceUrl": "https://www.youtube.com/results?search_query=Simplifying%20Algebraic%20Expressions%3A%20Collecting%20Like%20Terms%20grade%209%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=55ReuTDfPKE",
         "topic": "Algebra: Expressions",
         "quiz": [
           {
@@ -43452,6 +43454,7 @@ const curriculum: DayContent[] = [
         "summary": "Students explain how greenhouse gases trap heat in the atmosphere, distinguish the natural greenhouse effect from human-enhanced climate change, and examine its impacts.",
         "resourceLabel": "YouTube: The Greenhouse Effect and Climate Change",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20Greenhouse%20Effect%20and%20Climate%20Change%20grade%209%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=YpfxiDktSoI",
         "topic": "Weather, Climate & Atmosphere",
         "quiz": [
           {
@@ -43512,6 +43515,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Social Studies (Geography) strand: a transboundary river flows through or along the border of more than one country, and disputes can arise when upstream nations build dams or divert water in ways that reduce the flow available to downstream countries.",
         "resourceLabel": "TVO Learn: Grade 9 Geography",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-geography",
+        "videoUrl": "https://www.youtube.com/watch?v=optdJYFATBw",
         "quiz": [
           {
             "q": "What is a transboundary river?",

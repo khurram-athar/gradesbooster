@@ -44900,6 +44900,7 @@ const curriculum: DayContent[] = [
         "summary": "Students build a simple electromagnet by wrapping wire around a nail and connecting it to a battery, discovering how an electric current flowing through a coiled wire can create a temporary magnetic field.",
         "resourceLabel": "YouTube: Electromagnets: How Electricity Creates Magnetism",
         "resourceUrl": "https://www.youtube.com/results?search_query=Electromagnets%3A%20How%20Electricity%20Creates%20Magnetism%20grade%204%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=SOi9jW5XlaQ",
         "topic": "Electricity & Magnetism",
         "quiz": [
           {

@@ -3447,7 +3447,7 @@ const curriculum: DayContent[] = [
         "summary": "Students examine key events: Quiet Revolution, Official Languages Act, Charter of Rights, Constitution Act 1982, and Canada's evolving identity.",
         "resourceLabel": "YouTube: Canada in the Modern World: 1950s–1980s",
         "resourceUrl": "https://www.youtube.com/results?search_query=Canada%20in%20the%20Modern%20World%3A%201950s%E2%80%931980s%20grade%208%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=7wAefyeXrY0",
+        "videoUrl": "https://www.youtube.com/watch?v=6mOoovnguNs",
         "quiz": [
           {
             "q": "The Quiet Revolution in Quebec (1960s) was ___.",
@@ -5224,7 +5224,7 @@ const curriculum: DayContent[] = [
         "summary": "Students synthesise their understanding of Canadian history from New France to the present, identifying themes of identity, power, rights, and responsibility.",
         "resourceLabel": "YouTube: Review: Canadian History Grade 8",
         "resourceUrl": "https://www.youtube.com/results?search_query=Review%3A%20Canadian%20History%20Grade%208%20grade%208%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=MtbL8HZ4hGM",
+        "videoUrl": "https://www.youtube.com/watch?v=fpOEDfRWYj8",
         "quiz": [
           {
             "q": "Which theme connects New France, Confederation, and modern Canada most directly?",
@@ -20477,7 +20477,7 @@ const curriculum: DayContent[] = [
             "answer": 0
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=lnoqlCV__z4"
+        "videoUrl": "https://www.youtube.com/watch?v=ylS_Uff2oMM"
       }
     ]
   },
@@ -23575,7 +23575,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 8 Math strand: the Fibonacci sequence is a pattern where each number is the sum of the two numbers before it, and as the sequence grows, the ratio between consecutive terms approaches the golden ratio.",
         "resourceLabel": "YouTube: The Fibonacci Sequence and the Golden Ratio",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20Fibonacci%20Sequence%20and%20the%20Golden%20Ratio%20grade%208%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=mVO2dcuR7P0",
+        "videoUrl": "https://www.youtube.com/watch?v=2tv6Ej6JVho",
         "quiz": [
           {
             "q": "In the Fibonacci sequence, how is each new number formed?",
@@ -30326,7 +30326,7 @@ const curriculum: DayContent[] = [
           }
         ],
         "topic": "Money, Jobs & Economy (Basic)",
-        "videoUrl": "https://www.youtube.com/watch?v=_OwUDVXD5wc"
+        "videoUrl": "https://www.youtube.com/watch?v=3DQKra1JNJM"
       }
     ]
   },
@@ -38678,11 +38678,11 @@ const curriculum: DayContent[] = [
             "answer": 1
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=MtbL8HZ4hGM",
+        "videoUrl": "https://www.youtube.com/watch?v=fpOEDfRWYj8",
         "videoUrls": [
           {
             "label": "History",
-            "url": "https://www.youtube.com/watch?v=MtbL8HZ4hGM"
+            "url": "https://www.youtube.com/watch?v=fpOEDfRWYj8"
           },
           {
             "label": "Exploration",
@@ -41947,7 +41947,7 @@ const curriculum: DayContent[] = [
           },
           {
             "label": "Canadian History",
-            "url": "https://www.youtube.com/watch?v=MtbL8HZ4hGM"
+            "url": "https://www.youtube.com/watch?v=fpOEDfRWYj8"
           }
         ]
       }
@@ -43297,6 +43297,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 8 Math strand: a triangular number is the sum of consecutive whole numbers starting from one, such as 1, 3, 6, and 10, and can be visualized as dots arranged in the shape of an equilateral triangle.",
         "resourceLabel": "TVO Learn: Grade 8 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-8-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=I3t385Oqv58",
         "quiz": [
           {
             "q": "What is a triangular number?",
@@ -43357,6 +43358,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 8 Science strand: a roller coaster relies on the conversion between gravitational potential energy at the top of a hill and kinetic energy as it descends, with the total mechanical energy remaining approximately constant throughout the ride.",
         "resourceLabel": "TVO Learn: Grade 8 Science and Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-8-science-and-technology",
+        "videoUrl": "https://www.youtube.com/watch?v=jSyz_U79iQ0",
         "quiz": [
           {
             "q": "What type of energy does a roller coaster car have at the top of a tall hill?",

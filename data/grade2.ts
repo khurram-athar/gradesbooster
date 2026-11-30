@@ -51679,6 +51679,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 2 Language strand: a reflexive pronoun refers back to the subject of a sentence, such as myself, yourself, himself, herself, itself, ourselves, and themselves.",
         "resourceLabel": "YouTube: Reflexive Pronouns: Myself, Yourself, and Themselves",
         "resourceUrl": "https://www.youtube.com/results?search_query=Reflexive%20Pronouns%3A%20Myself%2C%20Yourself%2C%20and%20Themselves%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=sd7WwuiAkbk",
         "quiz": [
           {
             "q": "What does a reflexive pronoun do?",
@@ -51739,6 +51740,7 @@ const curriculum: DayContent[] = [
         "summary": "Students compare the values of Canadian coins, learning that some coins, like a quarter, are worth more than others, like a nickel, even if they look similar in size.",
         "resourceLabel": "YouTube: Money: Comparing Values of Coins",
         "resourceUrl": "https://www.youtube.com/results?search_query=Money%3A%20Comparing%20Values%20of%20Coins%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=9BiJRy0g9Go",
         "quiz": [
           {
             "q": "Which coin is worth more, a quarter or a nickel?",
@@ -51822,6 +51824,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 2 Science strand: kangaroos are marsupials, meaning the mother carries her young in a pouch, and they use their strong back legs to hop instead of walk.",
         "resourceLabel": "YouTube: Kangaroos: Hopping Marsupials",
         "resourceUrl": "https://www.youtube.com/results?search_query=Kangaroos%3A%20Hopping%20Marsupials%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=zVHHqMeT4kE",
         "quiz": [
           {
             "q": "What is a marsupial?",
@@ -51881,6 +51884,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 2 Social Studies strand: a Canadian passport is an official document that proves citizenship and identity, allowing citizens to travel to and return from other countries.",
         "resourceLabel": "YouTube: The Canadian Passport: Traveling as a Canadian Citizen",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20Canadian%20Passport%3A%20Traveling%20as%20a%20Canadian%20Citizen%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=v8mrA-S9GcE",
         "quiz": [
           {
             "q": "What is a Canadian passport?",

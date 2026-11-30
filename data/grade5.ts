@@ -44162,6 +44162,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 5 Language strand: a haiku is a short, unrhymed poem with three lines that traditionally follow a five, seven, five syllable pattern and often focuses on nature or a single vivid moment.",
         "resourceLabel": "TVO Learn: Grade 5 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-5-language",
+        "videoUrl": "https://www.youtube.com/watch?v=zZVGnx-82sc",
         "quiz": [
           {
             "q": "How many lines does a traditional haiku have?",
@@ -44222,6 +44223,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 3 Math strand: a prism has two matching parallel bases connected by rectangular faces, while a pyramid has one base and triangular faces that meet at a single point called the apex.",
         "resourceLabel": "YouTube: Geometry: Prisms and Pyramids — Comparing 3D Shapes",
         "resourceUrl": "https://www.youtube.com/results?search_query=Geometry%3A%20Prisms%20and%20Pyramids%20%E2%80%94%20Comparing%203D%20Shapes%20grade%205%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=eVDqk-39TZQ",
         "quiz": [
           {
             "q": "How many bases does a prism have?",
@@ -44282,6 +44284,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 5 Science strand: a desert ecosystem receives very little rainfall, and the plants and animals that live there have special adaptations, such as water storage or nocturnal behaviour, that help them survive extreme heat and dryness.",
         "resourceLabel": "TVO Learn: Grade 5 Science and Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-5-science-and-technology",
+        "videoUrl": "https://www.youtube.com/watch?v=gaZKEc59g1w",
         "quiz": [
           {
             "q": "What is a defining feature of a desert ecosystem?",
@@ -44342,6 +44345,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn about the main types of taxes Canadians pay -- income tax, sales tax, and property tax -- and how each is collected and used to fund public services.",
         "resourceLabel": "YouTube: Types of Taxes: Income, Sales, and Property Tax",
         "resourceUrl": "https://www.youtube.com/results?search_query=Types%20of%20Taxes%3A%20Income%2C%20Sales%2C%20and%20Property%20Tax%20grade%205%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=6Vtq2XmUeWY",
         "topic": "Government & Civics",
         "quiz": [
           {

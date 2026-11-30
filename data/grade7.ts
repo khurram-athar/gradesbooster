@@ -891,7 +891,7 @@ const curriculum: DayContent[] = [
         "summary": "Heat transfers through conduction, convection, and radiation, and affects ecosystems and climate.",
         "resourceLabel": "YouTube: Heat in the Environment",
         "resourceUrl": "https://www.youtube.com/results?search_query=Heat%20in%20the%20Environment%20grade%207%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=mPsNNDXrBHY",
+        "videoUrl": "https://www.youtube.com/watch?v=xoAvOVz3lp8",
         "quiz": [
           {
             "q": "Conduction is heat transfer through...",
@@ -43291,6 +43291,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Language strand: juxtaposition is a literary technique in which an author places two contrasting ideas, characters, or images side by side, and the resulting contrast can highlight differences and deepen a readers understanding of both elements.",
         "resourceLabel": "TVO Learn: Grade 7 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-language",
+        "videoUrl": "https://www.youtube.com/watch?v=Uy0vsmoBa_c",
         "quiz": [
           {
             "q": "What is juxtaposition?",
@@ -43351,6 +43352,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Math strand: the Sieve of Eratosthenes is a method for finding all prime numbers up to a given limit by systematically crossing out the multiples of each prime, starting with 2, leaving only the primes uncrossed.",
         "resourceLabel": "TVO Learn: Grade 7 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=FERLTDTmxFM",
         "quiz": [
           {
             "q": "What is the Sieve of Eratosthenes used to find?",
@@ -43411,6 +43413,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Science strand: metamorphosis is a dramatic change in body form during an organisms development, such as a caterpillar transforming into a butterfly through complete metamorphosis, or a tadpole gradually developing into a frog through a more gradual process.",
         "resourceLabel": "TVO Learn: Grade 7 Science and Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-science-and-technology",
+        "videoUrl": "https://www.youtube.com/watch?v=TeisJz4aIqs",
         "quiz": [
           {
             "q": "What is metamorphosis?",
@@ -43471,6 +43474,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Social Studies strand: the Canadian Football League, founded in its modern form in 1958, is a professional sports league whose championship game, the Grey Cup, has been awarded since 1909 and remains one of Canadas most watched annual sporting events.",
         "resourceLabel": "TVO Learn: Grade 7 Social Studies",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-social-studies",
+        "videoUrl": "https://www.youtube.com/watch?v=xGrSNmiwOOw",
         "quiz": [
           {
             "q": "What is the Canadian Football League?",

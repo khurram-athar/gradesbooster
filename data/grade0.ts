@@ -48403,6 +48403,7 @@ const curriculum: DayContent[] = [
         "summary": "Kids practice reading environmental print, the familiar words and symbols found on signs, packages, and logos in everyday life.",
         "resourceLabel": "YouTube: Environmental Print: Signs We Know",
         "resourceUrl": "https://www.youtube.com/results?search_query=Environmental%20Print%3A%20Signs%20We%20Know%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=zuZZ82GDweU",
         "topic": "Reading: Print Concepts",
         "quiz": [
           {
@@ -48463,6 +48464,7 @@ const curriculum: DayContent[] = [
         "summary": "Students look for and describe repeating patterns found in the world around them, such as stripes on a zebra or the days of the week.",
         "resourceLabel": "YouTube: Patterns in Nature and Everyday Life",
         "resourceUrl": "https://www.youtube.com/results?search_query=Patterns%20in%20Nature%20and%20Everyday%20Life%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=yp3wAWfedIE",
         "topic": "Patterning",
         "quiz": [
           {
@@ -48523,6 +48525,7 @@ const curriculum: DayContent[] = [
         "summary": "Kindergarten Science strand: a crab is an ocean animal with a hard shell, ten legs, and two strong claws that it uses to grab food and defend itself.",
         "resourceLabel": "YouTube: Crabs: Ocean Animals with Claws",
         "resourceUrl": "https://www.youtube.com/results?search_query=Crabs%3A%20Ocean%20Animals%20with%20Claws%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=DND2zeuQuZU",
         "quiz": [
           {
             "q": "How many legs does a crab have?",
@@ -48606,6 +48609,7 @@ const curriculum: DayContent[] = [
         "summary": "Introduces the idea of a farmers' market, where local farmers sell fresh fruits, vegetables, and other goods directly to community members.",
         "resourceLabel": "YouTube: Our Farmers' Market: Buying Fresh, Local Food",
         "resourceUrl": "https://www.youtube.com/results?search_query=Our%20Farmers%27%20Market%3A%20Buying%20Fresh%2C%20Local%20Food%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=f86BI7HcqBQ",
         "topic": "Money, Jobs & Economy (Basic)",
         "quiz": [
           {

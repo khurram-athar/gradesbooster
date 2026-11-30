@@ -692,7 +692,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn the mole concept, molar mass, Avogadro's number, and perform stoichiometric calculations (mass-to-mole, mole-to-mole, mass-to-mass).",
         "resourceLabel": "YouTube: Stoichiometry: Mole Concept and Calculations",
         "resourceUrl": "https://www.youtube.com/results?search_query=Stoichiometry%3A%20Mole%20Concept%20and%20Calculations%20grade%2011%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=7Cfq0ilw7ps",
+        "videoUrl": "https://www.youtube.com/watch?v=Gle1bPAZsgg",
         "quiz": [
           {
             "q": "One mole of any substance contains ___.",
@@ -3312,7 +3312,7 @@ const curriculum: DayContent[] = [
         "summary": "Students consolidate the major concepts of the Functions (MCR3U) course, connecting different function families and preparing for Grade 12 Advanced Functions.",
         "resourceLabel": "YouTube: Grade 11 Functions: Review and Synthesis",
         "resourceUrl": "https://www.youtube.com/results?search_query=Grade%2011%20Functions%3A%20Review%20and%20Synthesis%20grade%2011%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=yEPVEfUVrF4",
+        "videoUrl": "https://www.youtube.com/watch?v=MQhc9fGJ7aQ",
         "quiz": [
           {
             "q": "The key distinction between polynomial and rational functions is ___.",
@@ -3686,7 +3686,7 @@ const curriculum: DayContent[] = [
         "summary": "Students review key concepts across all Grade 11 Chemistry strands.",
         "resourceLabel": "YouTube: Chemistry: Final Exam Preparation",
         "resourceUrl": "https://www.youtube.com/results?search_query=Chemistry%3A%20Final%20Exam%20Preparation%20grade%2011%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=cv3U2K_ES3g",
+        "videoUrl": "https://www.youtube.com/watch?v=wkfjqqVCwzM",
         "quiz": [
           {
             "q": "A reaction with ΔH = −200 kJ is ___.",
@@ -5922,7 +5922,7 @@ const curriculum: DayContent[] = [
         "summary": "Students review all Grade 11 Chemistry content for final assessment.",
         "resourceLabel": "YouTube: Chemistry: Year-End Exam Preparation",
         "resourceUrl": "https://www.youtube.com/results?search_query=Chemistry%3A%20Year-End%20Exam%20Preparation%20grade%2011%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=cv3U2K_ES3g",
+        "videoUrl": "https://www.youtube.com/watch?v=wkfjqqVCwzM",
         "quiz": [
           {
             "q": "Balance: C₃H₈ + O₂ → CO₂ + H₂O",
@@ -8398,7 +8398,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Chemistry strand: colligative properties, such as boiling point elevation and freezing point depression, depend on the number of dissolved particles in a solution rather than their specific identity.",
         "resourceLabel": "TVO Learn: Grade 11 Chemistry",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-chemistry",
-        "videoUrl": "https://www.youtube.com/watch?v=c8dDLe37ONg",
+        "videoUrl": "https://www.youtube.com/watch?v=hOhgXRukRDg",
         "quiz": [
           {
             "q": "Colligative properties depend on ___.",
@@ -11541,7 +11541,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Functions strand: transformations, such as shifts, stretches, and reflections, apply consistently across different types of functions, including polynomial, exponential, and trigonometric functions.",
         "resourceLabel": "TVO Learn: Grade 11 Functions",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-functions",
-        "videoUrl": "https://www.youtube.com/watch?v=MjqFvyNkoL8",
+        "videoUrl": "https://www.youtube.com/watch?v=RttvubuBhAE",
         "quiz": [
           {
             "q": "Transformations such as shifts, stretches, and reflections apply ___.",
@@ -20517,7 +20517,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Functions strand: the Fibonacci sequence is a recursive sequence where each term is the sum of the two preceding terms, beginning with 0 and 1.",
         "resourceLabel": "TVO Learn: Grade 11 Functions",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-functions",
-        "videoUrl": "https://www.youtube.com/watch?v=mVO2dcuR7P0",
+        "videoUrl": "https://www.youtube.com/watch?v=2tv6Ej6JVho",
         "quiz": [
           {
             "q": "How is each term of the Fibonacci sequence generated?",
@@ -23984,7 +23984,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 English strand: a public service announcement uses concise, persuasive language and a clear call to action to raise awareness of a social issue and encourage a specific audience response.",
         "resourceLabel": "TVO Learn: Grade 11 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-english",
-        "videoUrl": "https://www.youtube.com/watch?v=IzRR1d9xHhg",
+        "videoUrl": "https://www.youtube.com/watch?v=tdG1GCg1inI",
         "quiz": [
           {
             "q": "What does a public service announcement use to raise awareness of a social issue?",
@@ -34007,11 +34007,11 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Science review: this lesson revisits stoichiometry, momentum, cellular respiration, organic chemistry, and population ecology covered across recent lessons.",
         "resourceLabel": "YouTube: Review: Chemistry, Physics, and Biology Concepts",
         "resourceUrl": "https://www.youtube.com/results?search_query=Review%3A%20Chemistry%2C%20Physics%2C%20and%20Biology%20Concepts%20grade%2011%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=7Cfq0ilw7ps",
+        "videoUrl": "https://www.youtube.com/watch?v=Gle1bPAZsgg",
         "videoUrls": [
           {
             "label": "Stoichiometry",
-            "url": "https://www.youtube.com/watch?v=7Cfq0ilw7ps"
+            "url": "https://www.youtube.com/watch?v=Gle1bPAZsgg"
           },
           {
             "label": "Momentum",
@@ -43236,6 +43236,7 @@ const curriculum: DayContent[] = [
         "summary": "Students apply the product, quotient, and power laws of logarithms to expand and simplify logarithmic expressions.",
         "resourceLabel": "YouTube: Functions: The Laws of Logarithms — Product, Quotient, and Power Rules",
         "resourceUrl": "https://www.youtube.com/results?search_query=Functions%3A%20The%20Laws%20of%20Logarithms%20%E2%80%94%20Product%2C%20Quotient%2C%20and%20Power%20Rules%20grade%2011%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=d70cY4-O5yo",
         "topic": "Functions: Exponential & Logarithmic",
         "quiz": [
           {
@@ -43296,6 +43297,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Biology strand: gradualism describes evolutionary change as a slow, steady accumulation of small modifications over long periods, while punctuated equilibrium proposes that species instead remain largely stable for long stretches and then undergo relatively rapid bursts of change, often linked to speciation events, a pattern some fossil records appear to support.",
         "resourceLabel": "TVO Learn: Grade 11 Biology",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-biology",
+        "videoUrl": "https://www.youtube.com/watch?v=qWUqQyVa5ts",
         "quiz": [
           {
             "q": "How does gradualism describe evolutionary change?",
@@ -43356,6 +43358,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Chemistry strand: the contact process manufactures sulfuric acid on an industrial scale by oxidizing sulfur dioxide to sulfur trioxide over a catalyst, then dissolving the sulfur trioxide in concentrated sulfuric acid before diluting the product with water, a sequence designed to avoid the dangerous fog that direct reaction with water would otherwise produce.",
         "resourceLabel": "TVO Learn: Grade 11 Chemistry",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-chemistry",
+        "videoUrl": "https://www.youtube.com/watch?v=cuK1F9odDoA",
         "quiz": [
           {
             "q": "What acid does the contact process manufacture on an industrial scale?",

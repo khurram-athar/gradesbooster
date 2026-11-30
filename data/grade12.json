@@ -4547,7 +4547,7 @@
         "title": "Equations of Lines and Planes: Intersections and Distances",
         "summary": "Students find intersections of lines and planes in 3D and calculate distances from points to lines and planes.",
         "resourceLabel": "Khan Academy",
-        "resourceUrl": "https://www.youtube.com/watch?v=5AWob_z74Ks",
+        "resourceUrl": "https://www.youtube.com/watch?v=bFUEE3NTsoA",
         "videoUrl": "https://www.youtube.com/watch?v=j3LsSVlJ8co",
         "quiz": [
           {
@@ -22568,7 +22568,7 @@
         "summary": "Grade 10 Chemistry strand: colligative properties, such as boiling point elevation and freezing point depression, depend on the number of dissolved particles in a solution rather than on the specific identity of the solute.",
         "resourceLabel": "YouTube: Colligative Properties of Solutions",
         "resourceUrl": "https://www.youtube.com/results?search_query=Colligative%20Properties%20of%20Solutions%20grade%2012%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=c8dDLe37ONg",
+        "videoUrl": "https://www.youtube.com/watch?v=hOhgXRukRDg",
         "quiz": [
           {
             "q": "Colligative properties depend primarily on ___.",
@@ -29424,7 +29424,7 @@
           }
         ],
         "topic": "Reading: Fiction & Story Elements",
-        "videoUrl": "https://www.youtube.com/watch?v=x2SbwMPMTX4"
+        "videoUrl": "https://www.youtube.com/watch?v=zWAOPTc1w5I"
       },
       {
         "subject": "AdvancedFunctions",
@@ -43063,6 +43063,7 @@
         "summary": "Grade 12 Advanced Functions strand: a Type I error occurs when a true null hypothesis is incorrectly rejected, while a Type II error occurs when a false null hypothesis is incorrectly retained, and understanding the tradeoff between these two kinds of mistakes is central to designing and interpreting a hypothesis test.",
         "resourceLabel": "TVO Learn: Grade 12 Advanced Functions",
         "resourceUrl": "https://tvolearn.com/pages/grade-12-advanced-functions",
+        "videoUrl": "https://www.youtube.com/watch?v=Hdbbx7DIweQ",
         "quiz": [
           {
             "q": "What happens during a Type I error?",
@@ -43123,6 +43124,7 @@
         "summary": "Grade 10 Math strand: a system of nonlinear equations includes at least one equation that is not linear, such as a quadratic or circle equation, and can be solved using substitution or graphing, often producing more than one solution where the curves intersect.",
         "resourceLabel": "YouTube: Algebra: Solving Systems of Nonlinear Equations",
         "resourceUrl": "https://www.youtube.com/results?search_query=Algebra%3A%20Solving%20Systems%20of%20Nonlinear%20Equations%20grade%2012%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=7NhfvH8Jb-g",
         "quiz": [
           {
             "q": "What makes a system of equations nonlinear?",
@@ -43183,6 +43185,7 @@
         "summary": "Students apply conservation of momentum to systems that start at rest and separate into multiple parts, such as an explosion or a recoiling cannon.",
         "resourceLabel": "YouTube: Conservation of Momentum in Explosions",
         "resourceUrl": "https://www.youtube.com/results?search_query=Conservation%20of%20Momentum%20in%20Explosions%20grade%2012%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=MkJommMrIJc",
         "quiz": [
           {
             "q": "A stationary object explodes into two fragments. What is the total momentum of the system immediately after the explosion?",
