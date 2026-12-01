@@ -21135,7 +21135,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn that certain pairs of letters, such as sh, ch, and th, blend together to make one brand new sound instead of two separate sounds, as in ship, chip, and think.",
         "resourceLabel": "YouTube: Digraphs: sh, ch, and th",
         "resourceUrl": "https://www.youtube.com/results?search_query=Digraphs%3A%20sh%2C%20ch%2C%20and%20th%20kindergarten%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=d4PKjUFyyoM",
+        "videoUrl": "https://www.youtube.com/watch?v=NK8_Tvu6bJk",
         "quiz": [
           {
             "q": "Which word begins with the digraph sh?",
@@ -23903,11 +23903,11 @@ const curriculum: DayContent[] = [
         "summary": "Students review recent Language skills: digraphs, silent e, adding -ed, word families, exclamation marks, fiction and nonfiction, book parts, and sight words.",
         "resourceLabel": "YouTube: Language Review: Digraphs, Word Families, and Books",
         "resourceUrl": "https://www.youtube.com/results?search_query=Language%20Review%3A%20Digraphs%2C%20Word%20Families%2C%20and%20Books%20kindergarten%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=d4PKjUFyyoM",
+        "videoUrl": "https://www.youtube.com/watch?v=NK8_Tvu6bJk",
         "videoUrls": [
           {
             "label": "Digraphs: sh, ch, and th",
-            "url": "https://www.youtube.com/watch?v=d4PKjUFyyoM"
+            "url": "https://www.youtube.com/watch?v=NK8_Tvu6bJk"
           },
           {
             "label": "Silent E: The Magic E at the End",
@@ -29283,11 +29283,11 @@ const curriculum: DayContent[] = [
         "summary": "A milestone review pulling together the new -ot and -et word families, l- and s-blends, ending blends, the wh and ph digraphs, and short vowel discrimination practiced over the past ten days.",
         "resourceLabel": "YouTube: Language Review: Word Families, Blends, and Vowel Sounds",
         "resourceUrl": "https://www.youtube.com/results?search_query=Language%20Review%3A%20Word%20Families%2C%20Blends%2C%20and%20Vowel%20Sounds%20kindergarten%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=d4PKjUFyyoM",
+        "videoUrl": "https://www.youtube.com/watch?v=NK8_Tvu6bJk",
         "videoUrls": [
           {
             "label": "Language Review: Digraphs, Word Families, and Books",
-            "url": "https://www.youtube.com/watch?v=d4PKjUFyyoM"
+            "url": "https://www.youtube.com/watch?v=NK8_Tvu6bJk"
           },
           {
             "label": "Language Review: Blends, Rhymes, and Poetry",
@@ -48736,6 +48736,7 @@ const curriculum: DayContent[] = [
         "summary": "Children compare flat shapes and objects to explore which one covers more surface space, an early introduction to the idea of area.",
         "resourceLabel": "YouTube: Measurement: Covering Space, Which Takes Up More",
         "resourceUrl": "https://www.youtube.com/results?search_query=Measurement%3A%20Covering%20Space%2C%20Which%20Takes%20Up%20More%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=asBaYLQdyco",
         "topic": "Measurement: Units",
         "quiz": [
           {
@@ -48796,6 +48797,7 @@ const curriculum: DayContent[] = [
         "summary": "Kindergarten Science strand: a polar bear is a huge white-furred mammal that lives on Arctic ice and hunts seals to survive in the cold.",
         "resourceLabel": "YouTube: Polar Bears: Giants of the Arctic Ice",
         "resourceUrl": "https://www.youtube.com/results?search_query=Polar%20Bears%3A%20Giants%20of%20the%20Arctic%20Ice%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=sVGazL-1qSM",
         "quiz": [
           {
             "q": "What colour is a polar bears thick fur?",
@@ -48879,6 +48881,7 @@ const curriculum: DayContent[] = [
         "summary": "Introduces the job of a fisher, who catches fish and seafood from lakes, rivers, or oceans that people eat as food.",
         "resourceLabel": "YouTube: Our Fishers: Bringing Food from the Water",
         "resourceUrl": "https://www.youtube.com/results?search_query=Our%20Fishers%3A%20Bringing%20Food%20from%20the%20Water%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=LE7BBF-I_yQ",
         "topic": "Money, Jobs & Economy (Basic)",
         "quiz": [
           {

@@ -7619,7 +7619,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn that two consonants can combine to make one new sound called a digraph, such as sh in ship, ch in chip, th in thin, and wh in whale.",
         "resourceLabel": "YouTube: Consonant Digraphs: sh, ch, th, wh",
         "resourceUrl": "https://www.youtube.com/results?search_query=Consonant%20Digraphs%3A%20sh%2C%20ch%2C%20th%2C%20wh%20grade%201%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=d4PKjUFyyoM",
+        "videoUrl": "https://www.youtube.com/watch?v=H3SUUX-zHZA",
         "quiz": [
           {
             "q": "Which word begins with the digraph sh?",
@@ -11063,7 +11063,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn that two consonants can blend together at the start of a word, such as br in brush, cr in crab, dr in drum, and gr in grape.",
         "resourceLabel": "YouTube: Consonant Blends: br, cr, dr, gr",
         "resourceUrl": "https://www.youtube.com/results?search_query=Consonant%20Blends%3A%20br%2C%20cr%2C%20dr%2C%20gr%20grade%201%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=svqH6KIm_Os",
+        "videoUrl": "https://www.youtube.com/watch?v=Gt1T-wYwuEE",
         "quiz": [
           {
             "q": "Which word begins with the blend br?",
@@ -17589,11 +17589,11 @@ const curriculum: DayContent[] = [
         "summary": "Students review recent Language skills: consonant and silent-letter digraphs, word families, vowel teams, r-controlled vowels, homophones, sentence types, inferences, and sorting words into categories.",
         "resourceLabel": "YouTube: Language Review: Digraphs, Vowel Teams, and Sentence Types",
         "resourceUrl": "https://www.youtube.com/results?search_query=Language%20Review%3A%20Digraphs%2C%20Vowel%20Teams%2C%20and%20Sentence%20Types%20grade%201%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=d4PKjUFyyoM",
+        "videoUrl": "https://www.youtube.com/watch?v=H3SUUX-zHZA",
         "videoUrls": [
           {
             "label": "Consonant Digraphs",
-            "url": "https://www.youtube.com/watch?v=d4PKjUFyyoM"
+            "url": "https://www.youtube.com/watch?v=H3SUUX-zHZA"
           },
           {
             "label": "Vowel Teams",
@@ -25556,7 +25556,7 @@ const curriculum: DayContent[] = [
           }
         ],
         "topic": "Environment & Sustainability (Social Studies)",
-        "videoUrl": "https://www.youtube.com/watch?v=S0-ZKIlEYO8"
+        "videoUrl": "https://www.youtube.com/watch?v=0_Ufbm5ZkBY"
       }
     ]
   },
@@ -53667,6 +53667,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn to identify the parts of a book, including the cover, the title page, and the names of the author and illustrator.",
         "resourceLabel": "YouTube: Book Parts: Cover, Title Page, and Author",
         "resourceUrl": "https://www.youtube.com/results?search_query=Book%20Parts%3A%20Cover%2C%20Title%20Page%2C%20and%20Author%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=GFUUKjcPpbU",
         "topic": "Reading: Non-Fiction & Informational Text",
         "quiz": [
           {
@@ -53727,6 +53728,7 @@ const curriculum: DayContent[] = [
         "summary": "Students practice putting daily events in the order they happen, using sequencing words like first, next, then, and last.",
         "resourceLabel": "YouTube: Sequencing Daily Events: First, Next, and Last",
         "resourceUrl": "https://www.youtube.com/results?search_query=Sequencing%20Daily%20Events%3A%20First%2C%20Next%2C%20and%20Last%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=jwWDQVszSjQ",
         "topic": "Time & Money",
         "quiz": [
           {
@@ -53787,6 +53789,17 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Science strand: a screw is a simple machine shaped like a spiral ramp that holds things together, and a wedge is a simple machine shaped like a triangle that helps split or lift things.",
         "resourceLabel": "YouTube: Simple Machines: Screws and Wedges",
         "resourceUrl": "https://www.youtube.com/results?search_query=Simple%20Machines%3A%20Screws%20and%20Wedges%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=uIUfdcyrNzg",
+        "videoUrls": [
+          {
+            "label": "Simple Machines: Screws",
+            "url": "https://www.youtube.com/watch?v=uIUfdcyrNzg"
+          },
+          {
+            "label": "Simple Machines: Wedges",
+            "url": "https://www.youtube.com/watch?v=4Jbpf0Fd4jg"
+          }
+        ],
         "quiz": [
           {
             "q": "What shape is a screw?",

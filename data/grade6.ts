@@ -4438,7 +4438,7 @@ const curriculum: DayContent[] = [
         "summary": "Students study the Han Dynasty, the Silk Road, major inventions (paper, compass, printing, gunpowder), and China's influence on world history.",
         "resourceLabel": "YouTube: Ancient Civilisations: China",
         "resourceUrl": "https://www.youtube.com/results?search_query=Ancient%20Civilisations%3A%20China%20grade%206%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=tpy5BMhMYYw",
+        "videoUrl": "https://www.youtube.com/watch?v=QXYezSTaPts",
         "quiz": [
           {
             "q": "The Silk Road was ___.",
@@ -16443,7 +16443,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 6 Math strand: a shape has line symmetry if it can be folded along a line so both halves match exactly, and rotational symmetry if it looks the same after being turned less than a full rotation.",
         "resourceLabel": "TVO Learn: Grade 6 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-6-mathematics",
-        "videoUrl": "https://www.youtube.com/watch?v=WRps2iJaSPE",
+        "videoUrl": "https://www.youtube.com/watch?v=QHq3CSoal0I",
         "quiz": [
           {
             "q": "A shape has line symmetry if ___.",
@@ -17496,7 +17496,7 @@ const curriculum: DayContent[] = [
           },
           {
             "label": "Line and Rotational Symmetry",
-            "url": "https://www.youtube.com/watch?v=WRps2iJaSPE"
+            "url": "https://www.youtube.com/watch?v=QHq3CSoal0I"
           },
           {
             "label": "Stem-and-Leaf Plots",
@@ -29116,7 +29116,7 @@ const curriculum: DayContent[] = [
           }
         ],
         "topic": "New France & Early Canada",
-        "videoUrl": "https://www.youtube.com/watch?v=8q4e89BmcIg"
+        "videoUrl": "https://www.youtube.com/watch?v=TMmNep2ioso"
       }
     ]
   },

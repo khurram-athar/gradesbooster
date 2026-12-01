@@ -818,7 +818,7 @@ const curriculum: DayContent[] = [
         "summary": "Students work with quadratic functions in standard form (y = ax² + bx + c), find the vertex using x = −b/2a, and model real-world situations.",
         "resourceLabel": "YouTube: Quadratics: Standard Form and Applications",
         "resourceUrl": "https://www.youtube.com/results?search_query=Quadratics%3A%20Standard%20Form%20and%20Applications%20grade%2010%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=SGUP6BkA870",
+        "videoUrl": "https://www.youtube.com/watch?v=pf9LkX8hpTQ",
         "quiz": [
           {
             "q": "In the standard form y = ax² + bx + c, the axis of symmetry is ___.",
@@ -4934,7 +4934,7 @@ const curriculum: DayContent[] = [
         "summary": "Students examine the political dimensions of climate change in Canada — carbon pricing, oil sands, Indigenous rights, and intergenerational justice.",
         "resourceLabel": "YouTube: The Environment and Politics: Canada's Climate Debate",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20Environment%20and%20Politics%3A%20Canada%27s%20Climate%20Debate%20grade%2010%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=7pbkW7ErQbs",
+        "videoUrl": "https://www.youtube.com/watch?v=LwQoMb4WHY8",
         "quiz": [
           {
             "q": "Canada's carbon pricing system (federal carbon tax/backstop) ___.",
@@ -6999,7 +6999,7 @@ const curriculum: DayContent[] = [
         "summary": "Students practise analysing an unseen poem under exam conditions — applying close reading, identifying form and content, and writing a focused analytical response.",
         "resourceLabel": "YouTube: Exam Skills: The Unseen Poem",
         "resourceUrl": "https://www.youtube.com/results?search_query=Exam%20Skills%3A%20The%20Unseen%20Poem%20grade%2010%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=rnyZzmjIm6c",
+        "videoUrl": "https://www.youtube.com/watch?v=ju7PnJVtztg",
         "quiz": [
           {
             "q": "Approaching an unseen poem for the first time, you should ___.",
@@ -10537,7 +10537,7 @@ const curriculum: DayContent[] = [
         "summary": "Students write the equation of a quadratic relation in factored form when given its zeros and one other point on the graph, by substituting the point to solve for the leading coefficient a.",
         "resourceLabel": "YouTube: Quadratic Modelling: Fitting a Parabola Using Zeros and a Point",
         "resourceUrl": "https://www.youtube.com/results?search_query=Quadratic%20Modelling%3A%20Fitting%20a%20Parabola%20Using%20Zeros%20and%20a%20Point%20grade%2010%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=ZRM1HXhVcZk",
+        "videoUrl": "https://www.youtube.com/watch?v=LGze0RdK-eo",
         "quiz": [
           {
             "q": "A parabola has zeros at x = 1 and x = 5. What is the correct factored-form starting point for its equation?",
@@ -37115,7 +37115,7 @@ const curriculum: DayContent[] = [
         "summary": "Students use the distance formula, derived from the Pythagorean theorem, to calculate the length of a line segment given its endpoints, in abstract and applied contexts.",
         "resourceLabel": "YouTube: Analytic Geometry: The Length of a Line Segment",
         "resourceUrl": "https://www.youtube.com/results?search_query=Analytic%20Geometry%3A%20The%20Length%20of%20a%20Line%20Segment%20grade%2010%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=vZZD43NlDwE",
+        "videoUrl": "https://www.youtube.com/watch?v=VnBPATOtXJc",
         "topic": "Analytic & Coordinate Geometry",
         "quiz": [
           {
@@ -43329,6 +43329,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 English strand: a travel narrative recounts a journey to an unfamiliar location, using vivid sensory detail to create a strong sense of place and often reflecting on how the experience of travel changed the writers perspective or understanding of the world.",
         "resourceLabel": "TVO Learn: Grade 10 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-english",
+        "videoUrl": "https://www.youtube.com/watch?v=WBoXS65uOwU",
         "quiz": [
           {
             "q": "What does a travel narrative typically recount?",
@@ -43389,6 +43390,7 @@ const curriculum: DayContent[] = [
         "summary": "Students simplify rational expressions by factoring the numerator and denominator and cancelling common factors, while identifying the values of the variable that must be excluded because they make the denominator zero.",
         "resourceLabel": "YouTube: Simplifying Rational Expressions and Stating Restrictions",
         "resourceUrl": "https://www.youtube.com/results?search_query=Simplifying%20Rational%20Expressions%20and%20Stating%20Restrictions%20grade%2010%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=uVpsz-xpnPo",
         "quiz": [
           {
             "q": "What is the first step in simplifying a rational expression such as (x^2 − 9)/(x + 3)?",
@@ -43448,6 +43450,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 Science strand: sand dunes are aeolian landforms shaped by wind erosion and deposition, forming when wind transports and accumulates loose sand grains around an obstacle or over time, with dune shape influenced by wind direction, sand supply, and vegetation cover.",
         "resourceLabel": "TVO Learn: Grade 10 Science",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-science",
+        "videoUrl": "https://www.youtube.com/watch?v=vOH7y-jKVSY",
         "quiz": [
           {
             "q": "What are sand dunes an example of?",

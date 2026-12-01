@@ -8040,7 +8040,7 @@ const curriculum: DayContent[] = [
           }
         ],
         "topic": "Rebellions & Political Change (pre-1900)",
-        "videoUrl": "https://www.youtube.com/watch?v=vpKUXjrrHXs"
+        "videoUrl": "https://www.youtube.com/watch?v=IK-NtT17qGo"
       }
     ]
   },
@@ -13141,7 +13141,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Math strand: the Pythagorean theorem (a² + b² = c²) can be applied to real-world problems, such as finding the shortest distance across a rectangular field or checking whether a corner is a right angle.",
         "resourceLabel": "TVO Learn: Grade 7 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-mathematics",
-        "videoUrl": "https://www.youtube.com/watch?v=FdnH3GPYOQA",
+        "videoUrl": "https://www.youtube.com/watch?v=foxXjgC_ev8",
         "quiz": [
           {
             "q": "The Pythagorean theorem states that ___.",
@@ -14908,7 +14908,7 @@ const curriculum: DayContent[] = [
           },
           {
             "label": "Pythagorean Applications",
-            "url": "https://www.youtube.com/watch?v=FdnH3GPYOQA"
+            "url": "https://www.youtube.com/watch?v=foxXjgC_ev8"
           },
           {
             "label": "Data Displays",
@@ -43540,6 +43540,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Language strand: historical fiction blends invented characters and plot with real historical settings, events, or details, requiring a writer to research the time period carefully so the story feels authentic while still telling an original, imaginative tale.",
         "resourceLabel": "TVO Learn: Grade 7 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-language",
+        "videoUrl": "https://www.youtube.com/watch?v=11bR1ZH6bgg",
         "quiz": [
           {
             "q": "What defines historical fiction?",
@@ -43600,6 +43601,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Math strand: a midsegment of a triangle connects the midpoints of two sides, and the midsegment theorem states that this midsegment is always parallel to the third side and exactly half its length.",
         "resourceLabel": "TVO Learn: Grade 7 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=ojMemmYifxM",
         "quiz": [
           {
             "q": "What does a midsegment of a triangle connect?",
@@ -43660,6 +43662,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 5 Science strand: the greenhouse effect occurs when gases in the atmosphere trap heat from the sun, and an increase in these gases from human activity is linked to long-term changes in Earths climate.",
         "resourceLabel": "YouTube: The Greenhouse Effect and Climate Change",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20Greenhouse%20Effect%20and%20Climate%20Change%20grade%207%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=SN5-DnOHQmE",
         "quiz": [
           {
             "q": "What does the greenhouse effect describe?",
@@ -43720,6 +43723,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Social Studies strand: the Doukhobors and Mennonites were religious groups who immigrated to the Canadian prairies in significant numbers in the late 1800s, often seeking freedom from persecution and military conscription in their home countries, and they established distinct farming communities across the region.",
         "resourceLabel": "TVO Learn: Grade 7 Social Studies",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-social-studies",
+        "videoUrl": "https://www.youtube.com/watch?v=witKJcCOmAo",
         "quiz": [
           {
             "q": "Where did the Doukhobors and Mennonites primarily settle in Canada?",

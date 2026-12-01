@@ -5103,7 +5103,7 @@ const curriculum: DayContent[] = [
         "summary": "Apply subject-verb agreement rules in sentences with compound subjects, intervening phrases, and indefinite pronouns (ENL1W Strand B — Grammar).",
         "resourceLabel": "YouTube: Subject-Verb Agreement in Complex Sentences",
         "resourceUrl": "https://www.youtube.com/results?search_query=Subject-Verb%20Agreement%20in%20Complex%20Sentences%20grade%209%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=zfbUzWqsH74",
+        "videoUrl": "https://www.youtube.com/watch?v=Iav1b6LkD7Q",
         "quiz": [
           {
             "q": "Which sentence is correct?",
@@ -6101,11 +6101,11 @@ const curriculum: DayContent[] = [
         "summary": "Mixed review of agreement rules, poetry analysis, satire/parody, and annotation strategies.",
         "resourceLabel": "YouTube: Review: Subject-Verb Agreement, Symbolism, Satire, and Close Reading",
         "resourceUrl": "https://www.youtube.com/results?search_query=Review%3A%20Subject-Verb%20Agreement%2C%20Symbolism%2C%20Satire%2C%20and%20Close%20Reading%20grade%209%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=zfbUzWqsH74",
+        "videoUrl": "https://www.youtube.com/watch?v=Iav1b6LkD7Q",
         "videoUrls": [
           {
             "label": "Subject-Verb Agreement",
-            "url": "https://www.youtube.com/watch?v=zfbUzWqsH74"
+            "url": "https://www.youtube.com/watch?v=Iav1b6LkD7Q"
           },
           {
             "label": "Symbolism",
@@ -6463,7 +6463,7 @@ const curriculum: DayContent[] = [
         "summary": "Calculate the midpoint and length (distance) of a line segment given two endpoints using formulas, and apply these in coordinate geometry contexts (MTH1W Analytic Geometry strand).",
         "resourceLabel": "YouTube: Midpoint and Length of a Line Segment",
         "resourceUrl": "https://www.youtube.com/results?search_query=Midpoint%20and%20Length%20of%20a%20Line%20Segment%20grade%209%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=vZZD43NlDwE",
+        "videoUrl": "https://www.youtube.com/watch?v=VnBPATOtXJc",
         "quiz": [
           {
             "q": "The midpoint of a line segment with endpoints (x₁, y₁) and (x₂, y₂) is...",
@@ -7473,11 +7473,11 @@ const curriculum: DayContent[] = [
         "summary": "Mixed review of midpoint and distance, unit rates, proportions, fraction equations, and combined probability.",
         "resourceLabel": "YouTube: Final Review: Coordinate Geometry, Rates, Fractions in Algebra, and Probability",
         "resourceUrl": "https://www.youtube.com/results?search_query=Final%20Review%3A%20Coordinate%20Geometry%2C%20Rates%2C%20Fractions%20in%20Algebra%2C%20and%20Probability%20grade%209%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=vZZD43NlDwE",
+        "videoUrl": "https://www.youtube.com/watch?v=VnBPATOtXJc",
         "videoUrls": [
           {
             "label": "Coordinate Geometry",
-            "url": "https://www.youtube.com/watch?v=vZZD43NlDwE"
+            "url": "https://www.youtube.com/watch?v=VnBPATOtXJc"
           },
           {
             "label": "Proportions and Rates",
@@ -43582,6 +43582,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Language strand: an acronym is a word formed from the initial letters of a phrase and pronounced as a single word, such as NASA, while an initialism is formed the same way but is pronounced letter by letter, such as FBI.",
         "resourceLabel": "TVO Learn: Grade 9 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-english",
+        "videoUrl": "https://www.youtube.com/watch?v=nzLPhbVFqCk",
         "quiz": [
           {
             "q": "What is an acronym?",
@@ -43642,6 +43643,7 @@ const curriculum: DayContent[] = [
         "summary": "Students expand algebraic expressions by applying the distributive property, including expressions with negative coefficients and expressions with two binomials multiplied together.",
         "resourceLabel": "YouTube: Expanding Algebraic Expressions Using the Distributive Property",
         "resourceUrl": "https://www.youtube.com/results?search_query=Expanding%20Algebraic%20Expressions%20Using%20the%20Distributive%20Property%20grade%209%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=CTw40jSAUx0",
         "topic": "Algebra: Expressions",
         "quiz": [
           {
@@ -43702,6 +43704,7 @@ const curriculum: DayContent[] = [
         "summary": "Students investigate the theory of plate tectonics, the evidence for continental drift, and the major types of plate boundaries and the geologic activity each one produces.",
         "resourceLabel": "YouTube: Plate Tectonics and Continental Drift",
         "resourceUrl": "https://www.youtube.com/results?search_query=Plate%20Tectonics%20and%20Continental%20Drift%20grade%209%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=7CPv0NSIG2M",
         "topic": "Rocks, Fossils & Earth's History",
         "quiz": [
           {
@@ -43762,6 +43765,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Social Studies (Geography) strand: fair trade is a certification and trading model that aims to ensure producers, particularly in developing regions, receive a fair price and safe working conditions for goods such as coffee, cocoa, and textiles sold in global markets.",
         "resourceLabel": "TVO Learn: Grade 9 Geography",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-geography",
+        "videoUrl": "https://www.youtube.com/watch?v=qhBjf-_PBKE",
         "quiz": [
           {
             "q": "What is the main goal of the fair trade model?",
@@ -47143,7 +47147,7 @@ const curriculum: DayContent[] = [
           },
           {
             "label": "Geometry",
-            "url": "https://www.youtube.com/watch?v=vZZD43NlDwE"
+            "url": "https://www.youtube.com/watch?v=VnBPATOtXJc"
           },
           {
             "label": "Data Management (Days 147-186)",

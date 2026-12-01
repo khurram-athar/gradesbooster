@@ -818,7 +818,7 @@
         "summary": "Students prove and apply advanced trigonometric identities including compound angle, double angle, and sum-to-product formulas, and solve complex trigonometric equations.",
         "resourceLabel": "Khan Academy: Trig Identities",
         "resourceUrl": "https://www.youtube.com/watch?v=T9lt6MZKLck",
-        "videoUrl": "https://www.youtube.com/watch?v=iNj_loo2-W4",
+        "videoUrl": "https://www.youtube.com/watch?v=t9xfEjorG84",
         "quiz": [
           {
             "q": "To prove a trigonometric identity, you must ___.",
@@ -5915,7 +5915,7 @@
         "summary": "Students learn how the photoelectric effect demonstrates the particle nature of light, and use Einstein's photoelectric equation to calculate the kinetic energy of ejected electrons.",
         "resourceLabel": "YouTube: The Photoelectric Effect and Einstein's Explanation",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20Photoelectric%20Effect%20and%20Einstein%27s%20Explanation%20grade%2012%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=-LECEvusk8E",
+        "videoUrl": "https://www.youtube.com/watch?v=jWbwDTPju-M",
         "quiz": [
           {
             "q": "What experimental observation does the photoelectric effect demonstrate that classical wave theory of light could not explain?",
@@ -8281,7 +8281,7 @@
         "summary": "Grade 12 Advanced Functions strand: solving a rational inequality involves finding the values of x where a rational expression is positive or negative, often using critical values and a sign analysis across intervals.",
         "resourceLabel": "TVO Learn: Grade 12 Advanced Functions",
         "resourceUrl": "https://tvolearn.com/pages/grade-12-advanced-functions",
-        "videoUrl": "https://www.youtube.com/watch?v=ioIXtHlr95c",
+        "videoUrl": "https://www.youtube.com/watch?v=FfkoO6OunKw",
         "quiz": [
           {
             "q": "Solving a rational inequality involves finding the values of x where the expression is ___.",
@@ -9339,7 +9339,7 @@
         "summary": "Use the quotient rule to differentiate a rational function, find its critical numbers, and classify local extrema, while remembering that points outside the domain are never critical points.",
         "resourceLabel": "YouTube: Curve Sketching: Local Extrema of a Rational Function",
         "resourceUrl": "https://www.youtube.com/results?search_query=Curve%20Sketching%3A%20Local%20Extrema%20of%20a%20Rational%20Function%20grade%2012%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=Ltsy_IAHRek",
+        "videoUrl": "https://www.youtube.com/watch?v=xVM0Th2tmFI",
         "quiz": [
           {
             "q": "For f(x) = x + 3/x (x not equal to 0), f'(x) = 1 - 3/x^2. What are the critical numbers?",
@@ -9774,11 +9774,11 @@
         "summary": "Grade 12 Advanced Functions strand review: this lesson revisits rational inequalities, advanced piecewise and absolute value function analysis, and the unified framework for function transformations.",
         "resourceLabel": "TVO Learn: Grade 12 Advanced Functions",
         "resourceUrl": "https://tvolearn.com/pages/grade-12-advanced-functions",
-        "videoUrl": "https://www.youtube.com/watch?v=ioIXtHlr95c",
+        "videoUrl": "https://www.youtube.com/watch?v=FfkoO6OunKw",
         "videoUrls": [
           {
             "label": "Rational Inequalities",
-            "url": "https://www.youtube.com/watch?v=ioIXtHlr95c"
+            "url": "https://www.youtube.com/watch?v=FfkoO6OunKw"
           },
           {
             "label": "Piecewise",
@@ -10171,7 +10171,7 @@
         "summary": "Grade 12 Physics strand: the Doppler effect describes the change in observed frequency of a wave when its source and observer are moving relative to each other, such as a siren’s pitch changing as it passes by.",
         "resourceLabel": "TVO Learn: Grade 12 Physics",
         "resourceUrl": "https://tvolearn.com/pages/grade-12-physics",
-        "videoUrl": "https://www.youtube.com/watch?v=A4HZzUkXiEs",
+        "videoUrl": "https://www.youtube.com/watch?v=Ur3F-JLdq_Q",
         "quiz": [
           {
             "q": "The Doppler effect describes a change in observed ___ of a wave.",
@@ -11541,7 +11541,7 @@
         "summary": "Grade 12 Advanced Functions strand: advanced recursive sequences apply a defining rule repeatedly to model complex real-world processes, such as compound growth patterns that depend on more than one previous term.",
         "resourceLabel": "TVO Learn: Grade 12 Advanced Functions",
         "resourceUrl": "https://tvolearn.com/pages/grade-12-advanced-functions",
-        "videoUrl": "https://www.youtube.com/watch?v=I_6WdPd53Zs",
+        "videoUrl": "https://www.youtube.com/watch?v=IFHZQ6MaG6w",
         "quiz": [
           {
             "q": "Advanced recursive sequences apply a defining rule repeatedly to model ___.",
@@ -23335,7 +23335,7 @@
         "summary": "Analyze systems of two or more connected masses linked by strings over pulleys using Newton's second law, treating the whole system's shared acceleration and solving for the tension in each connecting string.",
         "resourceLabel": "YouTube: Newton's Second Law with Connected Objects: Atwood Machines and Pulley Systems",
         "resourceUrl": "https://www.youtube.com/results?search_query=Newton%27s%20Second%20Law%20with%20Connected%20Objects%3A%20Atwood%20Machines%20and%20Pulley%20Systems%20grade%2012%20physics%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=N6IhkTjWrd4",
+        "videoUrl": "https://www.youtube.com/watch?v=_LQs_nJqEXI",
         "quiz": [
           {
             "q": "An Atwood machine has masses of 3.0 kg and 5.0 kg hanging from opposite ends of a light string over a frictionless pulley. What is the magnitude of the acceleration of the system (g = 9.8 m/s²)?",
@@ -23710,7 +23710,7 @@
         "summary": "Grade 12 Advanced Functions strand: the nth Catalan number, given by one over (n plus 1) times the binomial coefficient (2n choose n), counts a wide variety of combinatorial structures, including balanced arrangements of parentheses and binary tree shapes.",
         "resourceLabel": "TVO Learn: Grade 12 Advanced Functions",
         "resourceUrl": "https://tvolearn.com/pages/grade-12-advanced-functions",
-        "videoUrl": "https://www.youtube.com/watch?v=i5V21WCHTVo",
+        "videoUrl": "https://www.youtube.com/watch?v=fczN0BCx0xs",
         "quiz": [
           {
             "q": "What kind of counting problems do Catalan numbers frequently solve?",

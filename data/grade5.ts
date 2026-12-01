@@ -1442,7 +1442,7 @@ const curriculum: DayContent[] = [
         "summary": "Matter can change physically (like cutting paper) or chemically (like burning wood, which forms new substances).",
         "resourceLabel": "YouTube: Changes in Matter",
         "resourceUrl": "https://www.youtube.com/results?search_query=Changes%20in%20Matter%20grade%205%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=wyRy8kowyM8",
+        "videoUrl": "https://www.youtube.com/watch?v=x49BtB5dOwg",
         "quiz": [
           {
             "q": "Which of these changes CANNOT be easily reversed?",
@@ -2822,7 +2822,7 @@ const curriculum: DayContent[] = [
         "summary": "The fur trade was central to the economy of New France, connecting French settlers and First Nations through trade networks and alliances.",
         "resourceLabel": "YouTube: The Fur Trade and the Economy of New France",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20Fur%20Trade%20and%20the%20Economy%20of%20New%20France%20grade%205%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=PPEkKOoSXC0",
+        "videoUrl": "https://www.youtube.com/watch?v=ndTypK4H4ls",
         "quiz": [
           {
             "q": "Why were beaver pelts especially valuable to European traders?",
@@ -3859,11 +3859,11 @@ const curriculum: DayContent[] = [
         "summary": "Mixed review of the fur trade economy, the Underground Railroad, immigration, and multiculturalism.",
         "resourceLabel": "YouTube: Review: Fur Trade, Underground Railroad, and Immigration",
         "resourceUrl": "https://www.youtube.com/results?search_query=Review%3A%20Fur%20Trade%2C%20Underground%20Railroad%2C%20and%20Immigration%20grade%205%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=PPEkKOoSXC0",
+        "videoUrl": "https://www.youtube.com/watch?v=ndTypK4H4ls",
         "videoUrls": [
           {
             "label": "The Fur Trade",
-            "url": "https://www.youtube.com/watch?v=PPEkKOoSXC0"
+            "url": "https://www.youtube.com/watch?v=ndTypK4H4ls"
           },
           {
             "label": "The Underground Railroad and Canada",
@@ -35181,7 +35181,7 @@ const curriculum: DayContent[] = [
           },
           {
             "label": "Trade",
-            "url": "https://www.youtube.com/watch?v=PPEkKOoSXC0"
+            "url": "https://www.youtube.com/watch?v=ndTypK4H4ls"
           }
         ]
       }
