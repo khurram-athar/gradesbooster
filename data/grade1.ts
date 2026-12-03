@@ -10710,7 +10710,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn and practice common grade 1 sight words — high-frequency words that appear often in texts and should be recognized instantly to help build reading fluency.",
         "resourceLabel": "YouTube: Common Sight Words for Grade 1",
         "resourceUrl": "https://www.youtube.com/results?search_query=Language%20Review%3A%20Sounds%2C%20Words%2C%20and%20Stories%20grade%201%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=U8t9Jg1r6G0",
+        "videoUrl": "https://www.youtube.com/watch?v=4_jOF2xEdzY",
         "quiz": [
           {
             "q": "What is a sight word?",
@@ -53883,6 +53883,7 @@ const curriculum: DayContent[] = [
         "summary": "Students practice reading a simple chart that uses symbols, like a sun or a cloud, to show the day's weather, and use it to record and compare weather over several days.",
         "resourceLabel": "YouTube: Reading a Simple Weather Symbol Chart",
         "resourceUrl": "https://www.youtube.com/results?search_query=Reading%20a%20Simple%20Weather%20Symbol%20Chart%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=58_FkW4kljk",
         "topic": "Maps & Spatial Skills (Basic)",
         "quiz": [
           {

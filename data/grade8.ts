@@ -23054,7 +23054,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Adding and Subtracting Integers",
         "resourceUrl": "https://www.youtube.com/results?search_query=Adding%20and%20Subtracting%20Integers%20grade%208%20educational",
         "topic": "Integers",
-        "videoUrl": "https://www.youtube.com/watch?v=ee8RK5JMI8Q",
+        "videoUrl": "https://www.youtube.com/watch?v=GJjbq1C0MaA",
         "quiz": [
           {
             "q": "What is -8 + 5?",
@@ -35636,7 +35636,7 @@ const curriculum: DayContent[] = [
             "answer": 1
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=h9PNCiK1d6o"
+        "videoUrl": "https://www.youtube.com/watch?v=az3sxlMvzpQ"
       }
     ]
   },
@@ -35906,7 +35906,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 8 Language strand: a narrative told through more than one characters point of view allows readers to compare differing perceptions, biases, and knowledge, deepening understanding of characters and revealing gaps between what different characters know or believe.",
         "resourceLabel": "TVO Learn: Grade 8 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-8-language",
-        "videoUrl": "https://www.youtube.com/watch?v=Vb8ppbR0fLM",
+        "videoUrl": "https://www.youtube.com/watch?v=F6VW4t9kPgI",
         "quiz": [
           {
             "q": "What can a narrative with multiple points of view allow readers to do?",
@@ -43546,6 +43546,13 @@ const curriculum: DayContent[] = [
         "summary": "Students calculate the surface area of rectangular and triangular prisms by finding the area of each face and adding them together, or by using nets.",
         "resourceLabel": "YouTube: Surface Area of Rectangular and Triangular Prisms",
         "resourceUrl": "https://www.youtube.com/results?search_query=Surface%20Area%20of%20Rectangular%20and%20Triangular%20Prisms%20grade%208%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=BsAQbJyEF9g",
+        "videoUrls": [
+          {
+            "label": "Part 2",
+            "url": "https://www.youtube.com/watch?v=918qWRjICbs"
+          }
+        ],
         "topic": "Measurement: Perimeter & Area",
         "quiz": [
           {

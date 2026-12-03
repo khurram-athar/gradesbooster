@@ -44410,6 +44410,13 @@
         "summary": "Grade 5 Language strand: an acronym is a word formed from the first letters of a phrase and pronounced as a word, such as scuba, while an abbreviation is a shortened form of a word or phrase, such as Dr for doctor.",
         "resourceLabel": "TVO Learn: Grade 5 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-5-language",
+        "videoUrl": "https://www.youtube.com/watch?v=qu1UCBLBuP4",
+        "videoUrls": [
+          {
+            "label": "Part 2",
+            "url": "https://www.youtube.com/watch?v=tJER2WbpHU4"
+          }
+        ],
         "quiz": [
           {
             "q": "What is an acronym?",
@@ -44470,6 +44477,7 @@
         "summary": "Grade 5 Math strand: a palindromic number reads the same forward and backward, such as 121 or 3553, and exploring these numbers helps build number sense and pattern recognition.",
         "resourceLabel": "TVO Learn: Grade 5 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-5-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=RRGoSjuL2dk",
         "quiz": [
           {
             "q": "What is a palindromic number?",
@@ -44530,6 +44538,7 @@
         "summary": "Grade 3 Science strand: the skin is the largest organ of the body, and it protects the body from germs and injury, helps control body temperature, and allows us to sense touch.",
         "resourceLabel": "YouTube: Science: The Skin — Protecting Our Bodies",
         "resourceUrl": "https://www.youtube.com/results?search_query=Science%3A%20The%20Skin%20%E2%80%94%20Protecting%20Our%20Bodies%20grade%205%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=yCWclrhsPQ8",
         "quiz": [
           {
             "q": "What is the largest organ of the human body?",

@@ -5434,7 +5434,7 @@ const curriculum: DayContent[] = [
         "summary": "Students examine how Britain built a global empire through trade, military power, and colonisation, and explore the complex consequences for colonised peoples.",
         "resourceLabel": "YouTube: The British Empire and Colonialism",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20British%20Empire%20and%20Colonialism%20grade%206%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=Mnws0xna2To",
+        "videoUrl": "https://www.youtube.com/watch?v=Pi2S0zXJgjU",
         "quiz": [
           {
             "q": "At its height, the British Empire was ___.",
@@ -43573,6 +43573,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 6 Language strand: an advice column responds to a readers question or problem with thoughtful, practical suggestions, using a supportive tone appropriate for the person seeking help.",
         "resourceLabel": "TVO Learn: Grade 6 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-6-language",
+        "videoUrl": "https://www.youtube.com/watch?v=NEZn_mTi5iY",
         "quiz": [
           {
             "q": "What does an advice column typically respond to?",
@@ -43633,6 +43634,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 6 Math strand: the golden ratio is a special number, approximately 1.618, that appears when a line is divided so the ratio of the whole to the larger part equals the ratio of the larger part to the smaller part, and it has been used by artists and architects for centuries.",
         "resourceLabel": "TVO Learn: Grade 6 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-6-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=BMJ_B9_ab74",
         "quiz": [
           {
             "q": "What is the approximate value of the golden ratio?",
@@ -43693,6 +43695,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn that a simple circuit needs a battery, a wire, and a light bulb connected in a loop for electricity to flow and make the bulb light up.",
         "resourceLabel": "YouTube: Simple Circuits: How a Light Bulb Turns On",
         "resourceUrl": "https://www.youtube.com/results?search_query=Simple%20Circuits%3A%20How%20a%20Light%20Bulb%20Turns%20On%20grade%206%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=45E2NmoBj-8",
         "quiz": [
           {
             "q": "What is needed to make a simple circuit light up a bulb?",
@@ -43776,6 +43779,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn what municipal by-laws are, how city and town councils create rules covering things like noise, parking, and pet ownership, and how by-laws differ from provincial or federal laws.",
         "resourceLabel": "YouTube: By-laws: Rules for Local Communities",
         "resourceUrl": "https://www.youtube.com/results?search_query=By-laws%3A%20Rules%20for%20Local%20Communities%20grade%206%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=bKIGBcAtVfQ",
         "topic": "Government & Civics",
         "quiz": [
           {

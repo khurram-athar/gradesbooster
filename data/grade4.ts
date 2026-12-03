@@ -9429,7 +9429,7 @@ const curriculum: DayContent[] = [
         "summary": "Ontario Grade 4 Media Literacy strand: advertisers use techniques such as emotional appeals, celebrity endorsements, and repetition to persuade audiences to buy products or believe messages.",
         "resourceLabel": "TVO Learn: Grade 4 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-4-language",
-        "videoUrl": "https://www.youtube.com/watch?v=uUss3kgVoes",
+        "videoUrl": "https://www.youtube.com/watch?v=uxwWATc2ITM",
         "quiz": [
           {
             "q": "An emotional appeal in advertising tries to ___.",
@@ -17548,7 +17548,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 4 Language strand: denotation is the exact dictionary meaning of a word, while connotation is the feeling or association a word carries beyond its literal meaning.",
         "resourceLabel": "TVO Learn: Grade 4 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-4-language",
-        "videoUrl": "https://www.youtube.com/watch?v=bkHqulZMgJ4",
+        "videoUrl": "https://www.youtube.com/watch?v=3f8TC4TsV5w",
         "quiz": [
           {
             "q": "Denotation refers to a word’s ___.",
@@ -45029,6 +45029,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 4 Language strand: a folk tale is a traditional story passed down through generations, often explaining customs or beliefs of a culture and featuring ordinary characters who face a challenge.",
         "resourceLabel": "TVO Learn: Grade 4 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-4-language",
+        "videoUrl": "https://www.youtube.com/watch?v=br7B2jbJ8fI",
         "quiz": [
           {
             "q": "What is a folk tale?",
@@ -45211,6 +45212,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn what a treaty is and explore the basic purpose of historical treaties made between Indigenous peoples and the Crown in Canada, including how these agreements continue to matter today.",
         "resourceLabel": "YouTube: Social Studies: Treaties Between Indigenous Peoples and the Crown",
         "resourceUrl": "https://www.youtube.com/results?search_query=Social%20Studies%3A%20Treaties%20Between%20Indigenous%20Peoples%20and%20the%20Crown%20grade%204%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=knOfEEYaBho",
         "topic": "Indigenous Peoples & First Nations",
         "quiz": [
           {

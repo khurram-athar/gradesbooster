@@ -3621,7 +3621,7 @@ const curriculum: DayContent[] = [
         "summary": "Students review how the derivative represents an instantaneous rate of change and connect this idea across the different function types studied this year.",
         "resourceLabel": "YouTube: Derivatives and Rates of Change: A Year-End Review",
         "resourceUrl": "https://www.youtube.com/results?search_query=Derivatives%20and%20Rates%20of%20Change%3A%20A%20Year-End%20Review%20grade%2012%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=q082eMlXI3Q",
+        "videoUrl": "https://www.youtube.com/watch?v=fC6hYVrYdgk",
         "quiz": [
           {
             "q": "The derivative of a function at a point represents ___.",
@@ -4055,7 +4055,7 @@ const curriculum: DayContent[] = [
         "summary": "Students write vector and parametric equations of lines in 3D, and scalar and vector equations of planes.",
         "resourceLabel": "Khan Academy",
         "resourceUrl": "https://www.youtube.com/watch?v=1DfkHs6MFJk",
-        "videoUrl": "https://www.youtube.com/watch?v=gaE4QJUDOJQ",
+        "videoUrl": "https://www.youtube.com/watch?v=rL9UXzZYYo4",
         "quiz": [
           {
             "q": "The vector equation of a line through point P₀=(x₀,y₀,z₀) with direction d=(a,b,c) is ___.",
@@ -8721,7 +8721,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 12 English strand: contemporary fiction often explores how trauma shapes memory and identity, using techniques like fragmented narrative structure or nonlinear timelines to reflect a character’s psychological experience.",
         "resourceLabel": "TVO Learn: Grade 12 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-12-english",
-        "videoUrl": "https://www.youtube.com/watch?v=H4IeA4HRORk",
+        "videoUrl": "https://www.youtube.com/watch?v=z-mq-IxHxyY",
         "quiz": [
           {
             "q": "Contemporary fiction dealing with trauma often explores how it shapes ___.",
@@ -12706,7 +12706,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 12 Physics strand: the Bohr model describes electrons orbiting the nucleus in fixed energy levels, and atomic emission spectra result from electrons releasing specific amounts of energy as light when they drop to a lower energy level.",
         "resourceLabel": "TVO Learn: Grade 12 Physics",
         "resourceUrl": "https://tvolearn.com/pages/grade-12-physics",
-        "videoUrl": "https://www.youtube.com/watch?v=mXxsT1ut35Q",
+        "videoUrl": "https://www.youtube.com/watch?v=lJh2Ra1eygA",
         "quiz": [
           {
             "q": "The Bohr model describes electrons orbiting the nucleus in ___.",
@@ -14575,7 +14575,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 12 Advanced Functions strand: a graph in discrete mathematics is a structure made up of vertices connected by edges, used to model relationships or connections between objects in networks, maps, and scheduling problems.",
         "resourceLabel": "TVO Learn: Grade 12 Advanced Functions",
         "resourceUrl": "https://tvolearn.com/pages/grade-12-advanced-functions",
-        "videoUrl": "https://www.youtube.com/watch?v=5u2ipk6GiQc",
+        "videoUrl": "https://www.youtube.com/watch?v=WTNBNSUhSTY",
         "quiz": [
           {
             "q": "A graph in discrete mathematics is a structure made up of vertices connected by ___.",
@@ -14973,11 +14973,11 @@ const curriculum: DayContent[] = [
         "summary": "Grade 12 Physics strand review: this lesson revisits the Bohr model and atomic spectra, neutron stars, simple machines, and the uncertainty principle from Days 51-59.",
         "resourceLabel": "TVO Learn: Grade 12 Physics",
         "resourceUrl": "https://tvolearn.com/pages/grade-12-physics",
-        "videoUrl": "https://www.youtube.com/watch?v=mXxsT1ut35Q",
+        "videoUrl": "https://www.youtube.com/watch?v=lJh2Ra1eygA",
         "videoUrls": [
           {
             "label": "The Bohr Model",
-            "url": "https://www.youtube.com/watch?v=mXxsT1ut35Q"
+            "url": "https://www.youtube.com/watch?v=lJh2Ra1eygA"
           },
           {
             "label": "Neutron Stars",
@@ -19926,7 +19926,7 @@ const curriculum: DayContent[] = [
         "summary": "Students use the sum and difference identities for sine and cosine to evaluate trigonometric expressions for non-special angles and simplify compound-angle expressions.",
         "resourceLabel": "YouTube: Compound Angle Formulas: Sum and Difference Identities",
         "resourceUrl": "https://www.youtube.com/results?search_query=Compound%20Angle%20Formulas%3A%20Sum%20and%20Difference%20Identities%20grade%2012%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=gEhxBFQCYic",
+        "videoUrl": "https://www.youtube.com/watch?v=lw7UJRNJIzc",
         "topic": "Trigonometry",
         "quiz": [
           {
@@ -22011,7 +22011,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 Data Management strand (extension): a permutation counts the number of ways items can be arranged when order matters, while a combination counts the number of ways items can be selected when order does not matter.",
         "resourceLabel": "YouTube: Permutations and Combinations: Advanced Applications",
         "resourceUrl": "https://www.youtube.com/results?search_query=Permutations%20and%20Combinations%3A%20Advanced%20Applications%20grade%2012%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=tnF9f3zCCKI",
+        "videoUrl": "https://www.youtube.com/watch?v=NEGxh_D7yKU",
         "quiz": [
           {
             "q": "A permutation counts the number of ways items can be arranged when ___.",
@@ -22770,7 +22770,7 @@ const curriculum: DayContent[] = [
           },
           {
             "label": "Counting Methods",
-            "url": "https://www.youtube.com/watch?v=tnF9f3zCCKI"
+            "url": "https://www.youtube.com/watch?v=NEGxh_D7yKU"
           }
         ],
         "quiz": [
@@ -28803,7 +28803,7 @@ const curriculum: DayContent[] = [
           }
         ],
         "topic": "Trigonometry",
-        "videoUrl": "https://www.youtube.com/watch?v=sU2pyMR8GZ4"
+        "videoUrl": "https://www.youtube.com/watch?v=6raOSn1dl4A"
       },
       {
         "subject": "Physics",
@@ -31952,7 +31952,7 @@ const curriculum: DayContent[] = [
           }
         ],
         "topic": "Reading: Fiction & Story Elements",
-        "videoUrl": "https://www.youtube.com/watch?v=Lm_AzK27mZY"
+        "videoUrl": "https://www.youtube.com/watch?v=wNNXdoj7cCQ"
       },
       {
         "subject": "AdvancedFunctions",
@@ -34724,7 +34724,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Sketching Rational Functions: Combining All Key Features",
         "resourceUrl": "https://www.youtube.com/results?search_query=Sketching%20Rational%20Functions%3A%20Combining%20All%20Key%20Features%20grade%2012%20educational",
         "topic": "Ratios & Rates",
-        "videoUrl": "https://www.youtube.com/watch?v=g6e3We1r7vE",
+        "videoUrl": "https://www.youtube.com/watch?v=SQTK4ReGOt0",
         "quiz": [
           {
             "q": "When sketching a rational function, which feature indicates where the graph is undefined but does not go to infinity?",
@@ -43253,6 +43253,7 @@ const curriculum: DayContent[] = [
         "summary": "Traces the early-20th-century Imagist movement, with its call for precise, unadorned images and its debt to Japanese haiku, and asks students to analyze and write compressed, image-centered poems that avoid abstraction and ornament.",
         "resourceLabel": "YouTube: Poetry: Imagism and the Haiku's Influence on Modern Verse",
         "resourceUrl": "https://www.youtube.com/results?search_query=Poetry%3A%20Imagism%20and%20the%20Haiku%27s%20Influence%20on%20Modern%20Verse%20grade%2012%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=1ynb_QdLnjE",
         "topic": "Reading: Poetry",
         "quiz": [
           {
@@ -43313,6 +43314,7 @@ const curriculum: DayContent[] = [
         "summary": "Students prove and apply the Pythagorean trigonometric identities, including sin²θ + cos²θ = 1 and its derived forms, to simplify expressions and verify other trigonometric identities.",
         "resourceLabel": "YouTube: Trigonometric Identities: Pythagorean Identities",
         "resourceUrl": "https://www.youtube.com/results?search_query=Trigonometric%20Identities%3A%20Pythagorean%20Identities%20grade%2012%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=c16hiTymem4",
         "topic": "Functions: Trigonometric",
         "quiz": [
           {
@@ -43373,6 +43375,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 Math strand: curve sketching uses the first derivative to locate increasing and decreasing intervals and turning points, and the second derivative to determine concavity and inflection points, combining both tests to produce an accurate graph of a function without plotting every point.",
         "resourceLabel": "YouTube: Calculus: Curve Sketching Using the First and Second Derivative Tests",
         "resourceUrl": "https://www.youtube.com/results?search_query=Calculus%3A%20Curve%20Sketching%20Using%20the%20First%20and%20Second%20Derivative%20Tests%20grade%2012%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=1VUavSfYsvw",
         "quiz": [
           {
             "q": "What does the first derivative test help locate on a graph?",
@@ -43433,6 +43436,7 @@ const curriculum: DayContent[] = [
         "summary": "Students distinguish between static and kinetic friction, learning that the maximum static friction force generally exceeds the kinetic friction force for the same surfaces. The coefficient of friction (μ) is introduced through f = μN, with problems calculating the force needed to start motion versus the force resisting motion once sliding begins. The microscopic explanation involving surface irregularities is also discussed.",
         "resourceLabel": "YouTube: Static and Kinetic Friction: The Coefficient of Friction",
         "resourceUrl": "https://www.youtube.com/results?search_query=Static%20and%20Kinetic%20Friction%3A%20The%20Coefficient%20of%20Friction%20grade%2012%20physics%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=3EbUa5ZDybg",
         "quiz": [
           {
             "q": "Which is generally true about the coefficients of static and kinetic friction between two surfaces?",

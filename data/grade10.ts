@@ -1189,7 +1189,7 @@ const curriculum: DayContent[] = [
         "summary": "Students examine Quebec's Quiet Revolution, bilingualism, the October Crisis, and the evolution of Canadian identity in the 1960s-70s.",
         "resourceLabel": "YouTube: The Quiet Revolution and Canadian Identity",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20Quiet%20Revolution%20and%20Canadian%20Identity%20grade%2010%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=1xuM5pHqylc",
+        "videoUrl": "https://www.youtube.com/watch?v=ByHTA8ZKr0o",
         "quiz": [
           {
             "q": "The Quiet Revolution in Quebec (1960-66 and beyond) involved ___.",
@@ -1255,7 +1255,7 @@ const curriculum: DayContent[] = [
         "summary": "Students apply advanced grammar — parallel structure, varied syntax, subordination and coordination, active vs. passive voice — to improve the quality of their analytical writing.",
         "resourceLabel": "YouTube: Grammar and Style: Sophisticated Sentence Construction",
         "resourceUrl": "https://www.youtube.com/results?search_query=Grammar%20and%20Style%3A%20Sophisticated%20Sentence%20Construction%20grade%2010%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=jul2urONzOQ",
+        "videoUrl": "https://www.youtube.com/watch?v=LGU--paVYtQ",
         "quiz": [
           {
             "q": "Active voice means ___.",
@@ -1565,7 +1565,7 @@ const curriculum: DayContent[] = [
         "summary": "Students apply sine, cosine, and tangent ratios in right triangles to find unknown sides and angles. They solve problems in context.",
         "resourceLabel": "YouTube: Trigonometry: Primary Trig Ratios (SOH-CAH-TOA)",
         "resourceUrl": "https://www.youtube.com/results?search_query=Trigonometry%3A%20Primary%20Trig%20Ratios%20%28SOH-CAH-TOA%29%20grade%2010%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=PUB0TaZ7bhA",
+        "videoUrl": "https://www.youtube.com/watch?v=zbB_SddM6Gs",
         "quiz": [
           {
             "q": "SOH-CAH-TOA means ___.",
@@ -7615,7 +7615,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 Chemistry strand: a solution is a homogeneous mixture, and its concentration describes how much solute is dissolved in a given amount of solvent, often measured in units like molarity.",
         "resourceLabel": "TVO Learn: Grade 10 Science",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-science",
-        "videoUrl": "https://www.youtube.com/watch?v=dYwdi4Vifkw",
+        "videoUrl": "https://www.youtube.com/watch?v=MEQ1YGxfAQ4",
         "quiz": [
           {
             "q": "A solution is best described as ___.",
@@ -11033,7 +11033,7 @@ const curriculum: DayContent[] = [
         "summary": "Students use function notation such as f(x) to evaluate functions at given inputs, and determine the domain and range of simple functions including linear and quadratic relations.",
         "resourceLabel": "YouTube: Function Notation, Domain, and Range",
         "resourceUrl": "https://www.youtube.com/results?search_query=Function%20Notation%2C%20Domain%2C%20and%20Range%20grade%2010%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=hk8px3odNYY",
+        "videoUrl": "https://www.youtube.com/watch?v=31hDEFk7yUc",
         "quiz": [
           {
             "q": "If f(x) = 3x − 4, what is f(5)?",
@@ -11467,7 +11467,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 English strand: contemporary Indigenous literature offers powerful perspectives on identity, resilience, and connection to land and culture, often blending traditional storytelling with modern literary forms.",
         "resourceLabel": "TVO Learn: Grade 10 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-english",
-        "videoUrl": "https://www.youtube.com/watch?v=hhuNm8rou6k",
+        "videoUrl": "https://www.youtube.com/watch?v=0QK5jSQ3loY",
         "quiz": [
           {
             "q": "Contemporary Indigenous literature often explores themes of ___.",
@@ -12087,7 +12087,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 Chemistry strand: stoichiometry uses the balanced equation of a chemical reaction to calculate the amounts of reactants and products involved, based on mole ratios.",
         "resourceLabel": "TVO Learn: Grade 10 Science",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-science",
-        "videoUrl": "https://www.youtube.com/watch?v=0UNn5LtmVBo",
+        "videoUrl": "https://www.youtube.com/watch?v=lcnIiC8JZg0",
         "quiz": [
           {
             "q": "Stoichiometry uses a balanced chemical equation to calculate ___.",
@@ -15233,7 +15233,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 History strand: during the 1930s Great Depression, widespread unemployment led the federal government to establish relief camps for single men, whose harsh conditions helped spark protests, including the 1935 Regina Riot.",
         "resourceLabel": "TVO Learn: Grade 10 History",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-history",
-        "videoUrl": "https://www.youtube.com/watch?v=tWrw75ZfUJ0",
+        "videoUrl": "https://www.youtube.com/watch?v=Ua96n6UjQkQ",
         "quiz": [
           {
             "q": "The Great Depression in Canada took place primarily during which decade?",
@@ -17547,11 +17547,11 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 History strand review: this lesson revisits the Great Depression and Regina Riot, the Komagata Maru incident, Tommy Douglas and Medicare, the Official Languages Act, the White Paper of 1969, Africville, the Air India bombing, the Trans-Canada Highway, and the 1972 Summit Series covered across Days 61-69.",
         "resourceLabel": "TVO Learn: Grade 10 History",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-history",
-        "videoUrl": "https://www.youtube.com/watch?v=tWrw75ZfUJ0",
+        "videoUrl": "https://www.youtube.com/watch?v=Ua96n6UjQkQ",
         "videoUrls": [
           {
             "label": "The Great Depression and the Regina Riot",
-            "url": "https://www.youtube.com/watch?v=tWrw75ZfUJ0"
+            "url": "https://www.youtube.com/watch?v=Ua96n6UjQkQ"
           },
           {
             "label": "Tommy Douglas and the Birth of Medicare",
@@ -18190,11 +18190,11 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 Financial Literacy strand (extension): compound interest is calculated on both the initial principal and the accumulated interest from previous periods, and an amortization schedule breaks down how each loan payment is divided between interest and principal over time.",
         "resourceLabel": "YouTube: Financial Literacy: Compound Interest and Amortization",
         "resourceUrl": "https://www.youtube.com/results?search_query=Financial%20Literacy%3A%20Compound%20Interest%20and%20Amortization%20grade%2010%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=P182Abv3fOk",
+        "videoUrl": "https://www.youtube.com/watch?v=Hn0eLcOSQGw",
         "videoUrls": [
           {
             "label": "Financial Literacy: Compound Interest and Amortization",
-            "url": "https://www.youtube.com/watch?v=P182Abv3fOk"
+            "url": "https://www.youtube.com/watch?v=Hn0eLcOSQGw"
           },
           {
             "label": "Amortization Loan Formula",
@@ -30051,11 +30051,11 @@ const curriculum: DayContent[] = [
             "answer": 0
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=jul2urONzOQ",
+        "videoUrl": "https://www.youtube.com/watch?v=LGU--paVYtQ",
         "videoUrls": [
           {
             "label": "Grammar",
-            "url": "https://www.youtube.com/watch?v=jul2urONzOQ"
+            "url": "https://www.youtube.com/watch?v=LGU--paVYtQ"
           },
           {
             "label": "Reading Analysis",
@@ -32147,7 +32147,7 @@ const curriculum: DayContent[] = [
             "answer": 3
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=gzxHPXGCHKs"
+        "videoUrl": "https://www.youtube.com/watch?v=oiDPGy3tS9A"
       },
       {
         "subject": "Science",
@@ -35082,11 +35082,11 @@ const curriculum: DayContent[] = [
             "answer": 2
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=jul2urONzOQ",
+        "videoUrl": "https://www.youtube.com/watch?v=LGU--paVYtQ",
         "videoUrls": [
           {
             "label": "Grammar",
-            "url": "https://www.youtube.com/watch?v=jul2urONzOQ"
+            "url": "https://www.youtube.com/watch?v=LGU--paVYtQ"
           },
           {
             "label": "Rhetoric",
@@ -40086,11 +40086,11 @@ const curriculum: DayContent[] = [
             "answer": 3
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=jul2urONzOQ",
+        "videoUrl": "https://www.youtube.com/watch?v=LGU--paVYtQ",
         "videoUrls": [
           {
             "label": "Grammar",
-            "url": "https://www.youtube.com/watch?v=jul2urONzOQ"
+            "url": "https://www.youtube.com/watch?v=LGU--paVYtQ"
           },
           {
             "label": "Reading",
@@ -42590,11 +42590,11 @@ const curriculum: DayContent[] = [
             "answer": 1
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=jul2urONzOQ",
+        "videoUrl": "https://www.youtube.com/watch?v=LGU--paVYtQ",
         "videoUrls": [
           {
             "label": "Grammar",
-            "url": "https://www.youtube.com/watch?v=jul2urONzOQ"
+            "url": "https://www.youtube.com/watch?v=LGU--paVYtQ"
           },
           {
             "label": "Reading",
@@ -43510,6 +43510,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 History strand: in 1960, the Diefenbaker government extended the federal vote to First Nations peoples living on reserves without requiring them to give up their status or treaty rights, ending a long-standing restriction and marking a step toward greater political inclusion, though many barriers to full equality remained.",
         "resourceLabel": "TVO Learn: Grade 10 History",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-history",
+        "videoUrl": "https://www.youtube.com/watch?v=IJz97xBddVE",
         "quiz": [
           {
             "q": "What change did the federal government make in 1960 regarding First Nations peoples?",
@@ -45094,11 +45095,11 @@ const curriculum: DayContent[] = [
             "answer": 2
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=jul2urONzOQ",
+        "videoUrl": "https://www.youtube.com/watch?v=LGU--paVYtQ",
         "videoUrls": [
           {
             "label": "Grammar",
-            "url": "https://www.youtube.com/watch?v=jul2urONzOQ"
+            "url": "https://www.youtube.com/watch?v=LGU--paVYtQ"
           },
           {
             "label": "Reading",
@@ -46855,7 +46856,7 @@ const curriculum: DayContent[] = [
           },
           {
             "label": "Grammar",
-            "url": "https://www.youtube.com/watch?v=jul2urONzOQ"
+            "url": "https://www.youtube.com/watch?v=LGU--paVYtQ"
           },
           {
             "label": "Media Literacy (Days 181-186)",
