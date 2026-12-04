@@ -34963,7 +34963,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 History strand: the Bank of Canada was established through legislation passed in 1934 and began operations in 1935 as the countrys central bank, tasked with managing monetary policy, issuing currency, and stabilizing the economy in the aftermath of the Great Depression.",
         "resourceLabel": "TVO Learn: Grade 10 History",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-history",
-        "videoUrl": "https://www.youtube.com/watch?v=_13c1aRFTzw",
+        "videoUrl": "https://www.youtube.com/watch?v=3F1ee168f8A",
         "quiz": [
           {
             "q": "When did the Bank of Canada begin operations?",

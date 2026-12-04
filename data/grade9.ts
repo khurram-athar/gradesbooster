@@ -22412,7 +22412,7 @@ const curriculum: DayContent[] = [
         "summary": "Students explore how video games use interactive storytelling and design choices, such as loot boxes and reward systems, as forms of narrative and persuasive design.",
         "resourceLabel": "YouTube: Media Literacy: Analyzing Narrative and Persuasion in Video Games",
         "resourceUrl": "https://www.youtube.com/results?search_query=Media%20Literacy%3A%20Analyzing%20Narrative%20and%20Persuasion%20in%20Video%20Games%20grade%209%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=OrmyLaLCaIo",
+        "videoUrl": "https://www.youtube.com/watch?v=22HoViH4vOU",
         "topic": "Media Literacy",
         "quiz": [
           {
@@ -22714,7 +22714,7 @@ const curriculum: DayContent[] = [
             "answer": 2
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=OrmyLaLCaIo"
+        "videoUrl": "https://www.youtube.com/watch?v=22HoViH4vOU"
       },
       {
         "subject": "Math",

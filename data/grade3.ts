@@ -21453,7 +21453,7 @@ const curriculum: DayContent[] = [
           }
         ],
         "topic": "Local Community & Civic Participation",
-        "videoUrl": "https://www.youtube.com/watch?v=pnLIpbFqkEk"
+        "videoUrl": "https://www.youtube.com/watch?v=WTdPnJMOr7Y"
       }
     ]
   },

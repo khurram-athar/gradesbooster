@@ -2570,7 +2570,7 @@
         "summary": "Students synthesise the entire Advanced Functions course, connecting all function families and preparing for final assessment.",
         "resourceLabel": "Khan Academy: Advanced Functions Review",
         "resourceUrl": "https://www.youtube.com/watch?v=LkwT1GQVJP8",
-        "videoUrl": "https://www.youtube.com/watch?v=LNZl4GqVm58",
+        "videoUrl": "https://www.youtube.com/watch?v=iQE77t3gnFI",
         "quiz": [
           {
             "q": "The fundamental difference between polynomial and rational functions is ___.",
@@ -6599,7 +6599,7 @@
         "summary": "This lesson reviews finding derivatives with the product, quotient, and chain rules, then applies them to sketch curves, solve optimization problems, and solve related-rates problems.",
         "resourceLabel": "YouTube: Derivatives Review: Curve Sketching, Optimization, and Related Rates",
         "resourceUrl": "https://www.youtube.com/results?search_query=Derivatives%20Review%3A%20Curve%20Sketching%2C%20Optimization%2C%20and%20Related%20Rates%20grade%2012%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=WqRPFvZWF0k",
+        "videoUrl": "https://www.youtube.com/watch?v=Sg77fPJ2Hc4",
         "videoUrls": [
           {
             "label": "Optimisation: Maximum and Minimum Problems",
@@ -13638,7 +13638,17 @@
         "summary": "This lesson practises differentiating combinations of trigonometric and exponential functions using the product, quotient, and chain rules together.",
         "resourceLabel": "YouTube: Derivatives of Trigonometric and Exponential Functions: Mixed Practice",
         "resourceUrl": "https://www.youtube.com/results?search_query=Derivatives%20of%20Trigonometric%20and%20Exponential%20Functions%3A%20Mixed%20Practice%20grade%2012%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=iFyOs7z8Uqk",
+        "videoUrl": "https://www.youtube.com/watch?v=PEqCa0U77mc",
+        "videoUrls": [
+          {
+            "label": "Derivatives of Trigonometric Functions",
+            "url": "https://www.youtube.com/watch?v=PEqCa0U77mc"
+          },
+          {
+            "label": "Derivatives of Logarithmic and Exponential Functions",
+            "url": "https://www.youtube.com/watch?v=zjKMkbcbtHY"
+          }
+        ],
         "quiz": [
           {
             "q": "Differentiate f(x) = e^(2x) sin(x) using the product rule.",
@@ -32524,15 +32534,15 @@
         "summary": "Grade 9 Math strand: conic sections are curves formed by slicing a cone at different angles, including circles, ellipses, parabolas, and hyperbolas, each with distinct equations and real-world applications.",
         "resourceLabel": "YouTube: Geometry: An Introduction to Conic Sections — Ellipses and Hyperbolas",
         "resourceUrl": "https://www.youtube.com/results?search_query=Geometry%3A%20An%20Introduction%20to%20Conic%20Sections%20%E2%80%94%20Ellipses%20and%20Hyperbolas%20grade%2012%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=OPSCKXXvWiM",
+        "videoUrl": "https://www.youtube.com/watch?v=iwRlllkqADw",
         "videoUrls": [
           {
             "label": "Ellipses",
-            "url": "https://www.youtube.com/watch?v=OPSCKXXvWiM"
+            "url": "https://www.youtube.com/watch?v=iwRlllkqADw"
           },
           {
             "label": "Hyperbolas",
-            "url": "https://www.youtube.com/watch?v=Iu-4-fizlD4"
+            "url": "https://www.youtube.com/watch?v=h5aVROOmI-Q"
           }
         ],
         "quiz": [
@@ -34534,7 +34544,7 @@
         "summary": "Grade 9 Math strand: the dot product combines two vectors to produce a single scalar value, calculated by multiplying corresponding components and summing the results, and it can reveal the angle between two vectors.",
         "resourceLabel": "YouTube: Geometry: An Introduction to the Dot Product of Vectors",
         "resourceUrl": "https://www.youtube.com/results?search_query=Geometry%3A%20An%20Introduction%20to%20the%20Dot%20Product%20of%20Vectors%20grade%2012%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=VzX8KJKFhlM",
+        "videoUrl": "https://www.youtube.com/watch?v=h0NJK4mEIJU",
         "quiz": [
           {
             "q": "What type of value does the dot product of two vectors produce?",
@@ -46913,7 +46923,7 @@
             "answer": 1
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=WqRPFvZWF0k"
+        "videoUrl": "https://www.youtube.com/watch?v=Sg77fPJ2Hc4"
       },
       {
         "subject": "Physics",

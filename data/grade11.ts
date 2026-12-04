@@ -19272,7 +19272,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Biology strand: the body’s stress response is coordinated by the hypothalamic-pituitary-adrenal axis, in which the hypothalamus signals the pituitary gland, which in turn signals the adrenal glands to release cortisol, preparing the body to respond to a perceived threat.",
         "resourceLabel": "TVO Learn: Grade 11 Biology",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-biology",
-        "videoUrl": "https://www.youtube.com/watch?v=T5ScIqPnqf8",
+        "videoUrl": "https://www.youtube.com/watch?v=fqz4WOwfz4Q",
         "quiz": [
           {
             "q": "The body’s stress response is coordinated primarily by the ___ axis.",
@@ -22593,11 +22593,11 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Biology strand review: students revisit photoperiodism, the skeletal system, symbiotic relationships, epigenetics, vaccines and herd immunity, coral reef bleaching, the human microbiome, genetic counselling, and biogeography.",
         "resourceLabel": "TVO Learn: Grade 11 Biology",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-biology",
-        "videoUrl": "https://www.youtube.com/watch?v=T5ScIqPnqf8",
+        "videoUrl": "https://www.youtube.com/watch?v=fqz4WOwfz4Q",
         "videoUrls": [
           {
             "label": "Human Biology: The Stress Response and the HPA Axis",
-            "url": "https://www.youtube.com/watch?v=T5ScIqPnqf8"
+            "url": "https://www.youtube.com/watch?v=fqz4WOwfz4Q"
           },
           {
             "label": "Genetics: Mutations — Types and Effects on Protein Function",
@@ -28108,7 +28108,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Functions strand: a function is continuous at a point if its limit exists there, the function is defined there, and the limit equals the function value, meaning the graph has no breaks, holes, or jumps at that point.",
         "resourceLabel": "TVO Learn: Grade 11 Functions",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-functions",
-        "videoUrl": "https://www.youtube.com/watch?v=LNZl4GqVm58",
+        "videoUrl": "https://www.youtube.com/watch?v=HB8CzZEd4xw",
         "quiz": [
           {
             "q": "What does it mean for a function to be continuous at a point?",

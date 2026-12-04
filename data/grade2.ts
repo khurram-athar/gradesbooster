@@ -26550,7 +26550,7 @@ const curriculum: DayContent[] = [
           }
         ],
         "topic": "Communities & Community Helpers",
-        "videoUrl": "https://www.youtube.com/watch?v=pnLIpbFqkEk"
+        "videoUrl": "https://www.youtube.com/watch?v=OQIKGUaXlRo"
       }
     ]
   },
