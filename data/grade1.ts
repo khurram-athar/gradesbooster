@@ -53950,6 +53950,7 @@ const curriculum: DayContent[] = [
         "summary": "Students practice recognizing and reading familiar words and symbols found in the world around them, like signs, labels, and logos.",
         "resourceLabel": "YouTube: Environmental Print: Reading Words We See Every Day",
         "resourceUrl": "https://www.youtube.com/results?search_query=Environmental%20Print%3A%20Reading%20Words%20We%20See%20Every%20Day%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=zuZZ82GDweU",
         "topic": "Phonics & Word Recognition",
         "quiz": [
           {
@@ -54010,6 +54011,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn to read a calendar grid, identify the days of the week, and find specific dates, including today, yesterday, and tomorrow.",
         "resourceLabel": "YouTube: Reading a Calendar: Days and Dates",
         "resourceUrl": "https://www.youtube.com/results?search_query=Reading%20a%20Calendar%3A%20Days%20and%20Dates%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=HrYdAfeqmDM",
         "topic": "Time & Money",
         "quiz": [
           {
@@ -54070,6 +54072,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Science strand: friction is a force created when two surfaces rub together, and it slows down or stops moving objects, such as a ball rolling to a stop on grass.",
         "resourceLabel": "YouTube: Friction: A Force That Slows Things Down",
         "resourceUrl": "https://www.youtube.com/results?search_query=Friction%3A%20A%20Force%20That%20Slows%20Things%20Down%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=pVCeZfBNE9Y",
         "quiz": [
           {
             "q": "What is friction?",
@@ -54153,6 +54156,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Social Studies strand: Indigenous peoples in Canada have long played traditional games that build strength, skill, and teamwork, and many of these games are still played and celebrated today.",
         "resourceLabel": "YouTube: Indigenous Games: Traditional Sports and Play",
         "resourceUrl": "https://www.youtube.com/results?search_query=Indigenous%20Games%3A%20Traditional%20Sports%20and%20Play%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=-6Lat1hLKtA",
         "quiz": [
           {
             "q": "What do traditional Indigenous games help build?",

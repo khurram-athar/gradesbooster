@@ -43637,6 +43637,7 @@ const curriculum: DayContent[] = [
         "summary": "Students solve systems of two linear equations by graphing both lines and identifying the point of intersection as the solution.",
         "resourceLabel": "YouTube: Linear Systems: Solving by Graphing",
         "resourceUrl": "https://www.youtube.com/results?search_query=Linear%20Systems%3A%20Solving%20by%20Graphing%20grade%2010%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=Pd4hwS8qHms",
         "topic": "Equations & Inequalities",
         "quiz": [
           {
@@ -43697,6 +43698,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 Science strand: the liver is a vital organ that filters blood from the digestive tract, breaking down toxins, metabolizing nutrients, and producing bile to aid digestion, making it central to maintaining chemical balance within the body.",
         "resourceLabel": "TVO Learn: Grade 10 Science",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-science",
+        "videoUrl": "https://www.youtube.com/watch?v=KpqrvAtoMeM",
         "quiz": [
           {
             "q": "What is one of the main functions of the liver?",
@@ -43756,6 +43758,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 History strand: the Diefenbaker government faced a bitter controversy in the early 1960s over whether Canada should accept nuclear warheads for the Bomarc missiles and other weapons systems already stationed on Canadian soil, a dispute that divided the cabinet and contributed to the governments defeat in 1963.",
         "resourceLabel": "TVO Learn: Grade 10 History",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-history",
+        "videoUrl": "https://www.youtube.com/watch?v=M2lIlpdI5DU",
         "quiz": [
           {
             "q": "What controversy did the Diefenbaker government face in the early 1960s?",

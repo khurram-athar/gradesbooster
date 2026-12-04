@@ -48949,6 +48949,7 @@ const curriculum: DayContent[] = [
         "summary": "Kids practice telling a story using a sequence of drawings, putting their pictures in order to show what happens first, next, and last.",
         "resourceLabel": "YouTube: Writing: Telling a Story with Pictures",
         "resourceUrl": "https://www.youtube.com/results?search_query=Writing%3A%20Telling%20a%20Story%20with%20Pictures%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=j-bwpBDq07Y",
         "topic": "Writing",
         "quiz": [
           {
@@ -49009,6 +49010,7 @@ const curriculum: DayContent[] = [
         "summary": "Students explore the concept of capacity by comparing containers to determine which holds more or less, and identifying when something is empty or full.",
         "resourceLabel": "YouTube: Measurement: Capacity, Empty, Full, More, and Less",
         "resourceUrl": "https://www.youtube.com/results?search_query=Measurement%3A%20Capacity%2C%20Empty%2C%20Full%2C%20More%2C%20and%20Less%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=Fwd7Lp6Fpu0",
         "topic": "Measurement: Units",
         "quiz": [
           {
@@ -49069,6 +49071,7 @@ const curriculum: DayContent[] = [
         "summary": "Kindergarten Science strand: a snake is a reptile with no legs that moves by slithering along the ground and uses its tongue to smell the air around it.",
         "resourceLabel": "YouTube: Snakes: Legless Reptiles That Slither",
         "resourceUrl": "https://www.youtube.com/results?search_query=Snakes%3A%20Legless%20Reptiles%20That%20Slither%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=hvyvVL95ukY",
         "quiz": [
           {
             "q": "How many legs does a snake have?",
@@ -49152,6 +49155,7 @@ const curriculum: DayContent[] = [
         "summary": "Introduces the job of a carpenter, who builds and repairs things made of wood, such as furniture, cabinets, and parts of houses.",
         "resourceLabel": "YouTube: Our Carpenters: Building Things with Wood",
         "resourceUrl": "https://www.youtube.com/results?search_query=Our%20Carpenters%3A%20Building%20Things%20with%20Wood%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=22xPsdwIZnU",
         "topic": "Communities & Community Helpers",
         "quiz": [
           {

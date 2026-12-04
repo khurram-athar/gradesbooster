@@ -43733,6 +43733,7 @@ const curriculum: DayContent[] = [
         "summary": "Students identify and graph the amplitude, period, phase shift, and vertical shift of sinusoidal functions written in the form y = a sin(k(x - d)) + c.",
         "resourceLabel": "YouTube: Trigonometry: Graphing Sine and Cosine — Amplitude, Period, and Phase Shift",
         "resourceUrl": "https://www.youtube.com/results?search_query=Trigonometry%3A%20Graphing%20Sine%20and%20Cosine%20%E2%80%94%20Amplitude%2C%20Period%2C%20and%20Phase%20Shift%20grade%2011%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=P0iRHgp3--w",
         "topic": "Trigonometry",
         "quiz": [
           {
@@ -43793,6 +43794,7 @@ const curriculum: DayContent[] = [
         "summary": "Students examine the pituitary gland's role as the body's 'master gland,' releasing hormones that act directly on the body and others that trigger hormone release from other endocrine glands, under control from the hypothalamus.",
         "resourceLabel": "YouTube: Human Biology: The Pituitary Gland and Hormonal Control",
         "resourceUrl": "https://www.youtube.com/results?search_query=Human%20Biology%3A%20The%20Pituitary%20Gland%20and%20Hormonal%20Control%20grade%2011%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=Gjduez7wkok",
         "topic": "Human Body Systems",
         "quiz": [
           {
@@ -43853,6 +43855,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Chemistry strand: cement hardens through a hydration reaction in which its calcium silicate compounds react with water to form an interlocking network of calcium silicate hydrate crystals, and mixing this cement paste with sand and gravel produces concrete, whose strength depends on how completely this hydration reaction proceeds.",
         "resourceLabel": "TVO Learn: Grade 11 Chemistry",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-chemistry",
+        "videoUrl": "https://www.youtube.com/watch?v=V-HIriZvTvQ",
         "quiz": [
           {
             "q": "What type of reaction causes cement to harden?",

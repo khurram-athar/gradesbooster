@@ -52199,6 +52199,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 2 Language strand: in a one-syllable word, the onset is the sound that comes before the vowel, and the rime is the vowel and everything after it, such as c (onset) and at (rime) in cat.",
         "resourceLabel": "YouTube: Onset and Rime: Building Words From Sounds",
         "resourceUrl": "https://www.youtube.com/results?search_query=Onset%20and%20Rime%3A%20Building%20Words%20From%20Sounds%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=Y67vqY0I0TE",
         "quiz": [
           {
             "q": "In the word cat, what is the onset?",
@@ -52258,6 +52259,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 2 Math strand: there are sixty seconds in one minute, so to convert minutes to seconds, multiply the number of minutes by sixty.",
         "resourceLabel": "YouTube: Time: Converting Minutes to Seconds",
         "resourceUrl": "https://www.youtube.com/results?search_query=Time%3A%20Converting%20Minutes%20to%20Seconds%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=kYZQW_-_P6M",
         "quiz": [
           {
             "q": "How many seconds are in one minute?",
@@ -52318,6 +52320,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 2 Science strand: hummingbirds are tiny birds that beat their wings extremely fast, allowing them to hover in place while sipping nectar from flowers.",
         "resourceLabel": "YouTube: Hummingbirds: The Smallest, Fastest Fliers",
         "resourceUrl": "https://www.youtube.com/results?search_query=Hummingbirds%3A%20The%20Smallest%2C%20Fastest%20Fliers%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=wAwZHrGTo4s",
         "quiz": [
           {
             "q": "What is special about how fast hummingbirds beat their wings?",
@@ -52377,6 +52380,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 2 Social Studies strand: search and rescue teams in Canada help find and assist people who are lost, injured, or in danger, often in remote areas like mountains, forests, or open water.",
         "resourceLabel": "YouTube: Search and Rescue: Helping People in Emergencies",
         "resourceUrl": "https://www.youtube.com/results?search_query=Search%20and%20Rescue%3A%20Helping%20People%20in%20Emergencies%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=a-FoFzXLMLs",
         "quiz": [
           {
             "q": "What is the main job of a search and rescue team?",

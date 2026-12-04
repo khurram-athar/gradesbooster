@@ -43832,6 +43832,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Language strand: a red herring is a clue or detail deliberately placed in a narrative to mislead readers away from the true solution or outcome, a technique especially common in mystery and suspense writing.",
         "resourceLabel": "TVO Learn: Grade 9 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-english",
+        "videoUrl": "https://www.youtube.com/watch?v=vHJeUqGOr6c",
         "quiz": [
           {
             "q": "What is a red herring in a narrative?",
@@ -43892,6 +43893,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Math strand: a payday loan is a short-term, high-interest loan intended to be repaid by a borrowers next paycheque, and the very high fees and interest rates associated with these loans can trap borrowers in a cycle of repeated borrowing, a practice often described as predatory lending.",
         "resourceLabel": "TVO Learn: Grade 9 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=lfNYafIYcKw",
         "quiz": [
           {
             "q": "What is a payday loan?",
@@ -43952,6 +43954,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Science strand: an aurora is a natural light display that occurs when charged particles from the solar wind interact with gases in Earths upper atmosphere near the polar regions, and Earths magnetic field channels these particles toward the poles, producing the shifting colours seen in the night sky.",
         "resourceLabel": "TVO Learn: Grade 9 Science",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-science",
+        "videoUrl": "https://www.youtube.com/watch?v=czMh3BnHFHQ",
         "quiz": [
           {
             "q": "What is an aurora?",
@@ -44012,6 +44015,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Social Studies (Geography) strand: the illegal wildlife trade involves the poaching and trafficking of protected animal species and their parts, often driven by demand in distant markets, and certain regions with high biodiversity face particular pressure as poaching hotspots.",
         "resourceLabel": "TVO Learn: Grade 9 Geography",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-geography",
+        "videoUrl": "https://www.youtube.com/watch?v=cv388lsBy2U",
         "quiz": [
           {
             "q": "What does the illegal wildlife trade involve?",

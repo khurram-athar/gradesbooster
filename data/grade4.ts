@@ -45279,6 +45279,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn how to form and use comparative adverbs (e.g., faster, more carefully) and superlative adverbs (e.g., fastest, most carefully) to compare how two or more actions are done.",
         "resourceLabel": "YouTube: Grammar: Comparative and Superlative Adverbs",
         "resourceUrl": "https://www.youtube.com/results?search_query=Grammar%3A%20Comparative%20and%20Superlative%20Adverbs%20grade%204%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=RawIFEGfhFU",
         "topic": "Grammar: Parts of Speech",
         "quiz": [
           {
@@ -45339,6 +45340,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 4 Math strand: a Venn diagram can be used to compare the factors or multiples of two numbers, showing shared values in the overlapping section and unique values in the separate sections.",
         "resourceLabel": "TVO Learn: Grade 4 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-4-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=mglzEuNv5Gg",
         "quiz": [
           {
             "q": "What can a Venn diagram show when comparing two numbers?",
@@ -45399,6 +45401,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn how scientists turn a question into a testable hypothesis -- an educated guess written as an \"if...then...\" statement -- before designing an experiment to test it.",
         "resourceLabel": "YouTube: Making a Hypothesis: The First Step in Scientific Inquiry",
         "resourceUrl": "https://www.youtube.com/results?search_query=Making%20a%20Hypothesis%3A%20The%20First%20Step%20in%20Scientific%20Inquiry%20grade%204%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=ZNoERrM8uoI",
         "topic": "Scientific Inquiry & Skills",
         "quiz": [
           {
@@ -45459,6 +45462,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn the difference between renewable resources, like forests and wind, and non-renewable resources, like oil and minerals, and consider how Canadians use both types.",
         "resourceLabel": "YouTube: Social Studies: Renewable and Non-Renewable Resources in Canada",
         "resourceUrl": "https://www.youtube.com/results?search_query=Social%20Studies%3A%20Renewable%20and%20Non-Renewable%20Resources%20in%20Canada%20grade%204%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=jwzupl9pf6Y",
         "topic": "Natural Resources & Industry",
         "quiz": [
           {

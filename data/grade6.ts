@@ -43846,6 +43846,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 6 Language strand: a dialect is a variety of a language spoken in a particular region or by a particular group, often featuring different vocabulary, pronunciation, or expressions for the same idea.",
         "resourceLabel": "TVO Learn: Grade 6 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-6-language",
+        "videoUrl": "https://www.youtube.com/watch?v=3zFuamWedWo",
         "quiz": [
           {
             "q": "What is a dialect?",
@@ -43906,6 +43907,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 6 Math strand: the Fibonacci sequence is a pattern of numbers where each term is the sum of the two terms before it, starting 0, 1, 1, 2, 3, 5, 8, and it appears in natural patterns such as the arrangement of seeds in a sunflower.",
         "resourceLabel": "TVO Learn: Grade 6 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-6-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=nt2OlMAJj6o",
         "quiz": [
           {
             "q": "How is each term of the Fibonacci sequence calculated?",
@@ -43966,6 +43968,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 4 Science strand: ocean and coastal ecosystems include tide pools, coral reefs, and open water habitats that support a wide variety of plants and animals adapted to salty water.",
         "resourceLabel": "YouTube: Science: Ocean and Coastal Ecosystems",
         "resourceUrl": "https://www.youtube.com/results?search_query=Science%3A%20Ocean%20and%20Coastal%20Ecosystems%20grade%206%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=JDcGwskWFtA",
         "quiz": [
           {
             "q": "What do we call a shoreline habitat that fills and empties with the rise and fall of tides?",
@@ -44026,6 +44029,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 6 Social Studies strand: in 1992, the Canadian government declared a moratorium on cod fishing off Newfoundland after decades of overfishing caused fish populations to collapse, resulting in the loss of thousands of jobs in coastal communities.",
         "resourceLabel": "TVO Learn: Grade 6 Social Studies",
         "resourceUrl": "https://tvolearn.com/pages/grade-6-social-studies",
+        "videoUrl": "https://www.youtube.com/watch?v=wlt7ZGn2Udk",
         "quiz": [
           {
             "q": "In what year did Canada declare a moratorium on cod fishing off Newfoundland?",

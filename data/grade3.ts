@@ -46692,6 +46692,7 @@ const curriculum: DayContent[] = [
         "summary": "Kindergarten Language strand: adding the prefix dis- to the start of a word can mean not or the opposite of, such as changing like into dislike, meaning to not like something.",
         "resourceLabel": "YouTube: Prefixes: Adding Dis- to Change Meaning",
         "resourceUrl": "https://www.youtube.com/results?search_query=Prefixes%3A%20Adding%20Dis-%20to%20Change%20Meaning%20grade%203%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=wNCcKUKbWWA",
         "quiz": [
           {
             "q": "What does the word dislike mean?",
@@ -46774,6 +46775,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 3 Math strand: fractions can be written in words as well as numbers, such as writing three quarters as three-fourths, using the numerator as a number word and the denominator as a fraction word.",
         "resourceLabel": "TVO Learn: Grade 3 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-3-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=Emypf9t91YA",
         "quiz": [
           {
             "q": "How would you write three quarters using words?",
@@ -46834,6 +46836,7 @@ const curriculum: DayContent[] = [
         "summary": "Students observe rolling balls and swinging pendulums to see how a force can make something start moving, speed up, slow down, stop, or change direction.",
         "resourceLabel": "YouTube: Science: Forces and Motion — Speeding Up, Slowing Down, and Changing Direction",
         "resourceUrl": "https://www.youtube.com/results?search_query=Science%3A%20Forces%20and%20Motion%20%E2%80%94%20Speeding%20Up%2C%20Slowing%20Down%2C%20and%20Changing%20Direction%20grade%203%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=1R6MxJpEjfs",
         "topic": "Forces & Motion",
         "quiz": [
           {
@@ -46894,6 +46897,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 3 Social Studies strand: the Confederation Bridge is a long bridge that connects Prince Edward Island to the rest of Canada, allowing cars and trucks to cross the water instead of relying only on a ferry.",
         "resourceLabel": "TVO Learn: Grade 3 Social Studies",
         "resourceUrl": "https://tvolearn.com/pages/grade-3-social-studies",
+        "videoUrl": "https://www.youtube.com/watch?v=mmdq6GJ8wBA",
         "quiz": [
           {
             "q": "What does the Confederation Bridge connect?",

@@ -43740,6 +43740,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 8 Language strand: a process essay explains how something works or how to complete a task by breaking it into clear, sequential steps, often using transitional words such as first, next, and finally to guide the reader.",
         "resourceLabel": "TVO Learn: Grade 8 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-8-language",
+        "videoUrl": "https://www.youtube.com/watch?v=Xm2i_bNty0I",
         "quiz": [
           {
             "q": "What does a process essay explain?",
@@ -43800,6 +43801,7 @@ const curriculum: DayContent[] = [
         "summary": "Students calculate the volume of rectangular and triangular prisms using the formula V = area of base × height, connecting the concept to filling a solid with unit cubes.",
         "resourceLabel": "YouTube: Volume of Prisms",
         "resourceUrl": "https://www.youtube.com/results?search_query=Volume%20of%20Prisms%20grade%208%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=By7sVb2IhFs",
         "topic": "Measurement: Perimeter & Area",
         "quiz": [
           {
@@ -43860,6 +43862,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 8 Science strand: diffusion is the movement of particles from an area of higher concentration to lower concentration, while osmosis is the diffusion of water specifically across a selectively permeable cell membrane.",
         "resourceLabel": "TVO Learn: Grade 8 Science and Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-8-science-and-technology",
+        "videoUrl": "https://www.youtube.com/watch?v=mAfw4yHtr1k",
         "quiz": [
           {
             "q": "What is diffusion?",
@@ -43919,6 +43922,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn strategies for analyzing political cartoons from the Confederation era, identifying symbols, exaggeration, and the cartoonist's point of view.",
         "resourceLabel": "YouTube: Interpreting Political Cartoons from Confederation-Era Canada",
         "resourceUrl": "https://www.youtube.com/results?search_query=Interpreting%20Political%20Cartoons%20from%20Confederation-Era%20Canada%20grade%208%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=GiU1Ni23OUs",
         "topic": "Historical Thinking Concepts",
         "quiz": [
           {

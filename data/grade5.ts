@@ -44666,6 +44666,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 5 Language strand: a subplot is a secondary storyline that runs alongside the main plot of a story, often involving a supporting character and adding depth to the overall narrative.",
         "resourceLabel": "TVO Learn: Grade 5 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-5-language",
+        "videoUrl": "https://www.youtube.com/watch?v=pZkONUZLD9o",
         "quiz": [
           {
             "q": "What is a subplot?",
@@ -44726,6 +44727,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 5 Math strand: a net is a two-dimensional pattern that can be folded to form a three-dimensional shape, and the net of a pyramid includes a polygon base along with triangular faces that meet at a single point.",
         "resourceLabel": "TVO Learn: Grade 5 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-5-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=fmjdR1j7sjs",
         "quiz": [
           {
             "q": "What is a net in geometry?",
@@ -44786,6 +44788,7 @@ const curriculum: DayContent[] = [
         "summary": "Kindergarten Science strand: ocean tides are the rise and fall of the sea, which happens twice a day and can be seen on the beach.",
         "resourceLabel": "YouTube: Ocean Tides: The Rise and Fall of the Sea",
         "resourceUrl": "https://www.youtube.com/results?search_query=Ocean%20Tides%3A%20The%20Rise%20and%20Fall%20of%20the%20Sea%20grade%205%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=3RdkXs8BibE",
         "quiz": [
           {
             "q": "What mainly causes ocean tides on Earth?",
@@ -44869,6 +44872,7 @@ const curriculum: DayContent[] = [
         "summary": "Students compare Canada's three northern territories -- Yukon, the Northwest Territories, and Nunavut -- exploring how they differ from provinces and what makes each territory unique.",
         "resourceLabel": "YouTube: Canada's Three Territories: Yukon, NWT, and Nunavut",
         "resourceUrl": "https://www.youtube.com/results?search_query=Canada%27s%20Three%20Territories%3A%20Yukon%2C%20NWT%2C%20and%20Nunavut%20grade%205%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=eYW0mtZFQ54",
         "topic": "Canadian Geography & Environment",
         "quiz": [
           {
