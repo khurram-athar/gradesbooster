@@ -44082,6 +44082,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Language strand: a memoir excerpt is a short piece of personal narrative writing that focuses on a specific memory or period in the writers life, using vivid sensory detail and reflection to convey the personal significance of the experience.",
         "resourceLabel": "TVO Learn: Grade 9 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-english",
+        "videoUrl": "https://www.youtube.com/watch?v=PLHkuSpJxPs",
         "quiz": [
           {
             "q": "What does a memoir excerpt typically focus on?",
@@ -44143,6 +44144,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Solving Linear Equations Involving the Distributive Property",
         "resourceUrl": "https://www.youtube.com/results?search_query=Solving%20Linear%20Equations%20Involving%20the%20Distributive%20Property%20grade%209%20educational",
         "topic": "Equations & Inequalities",
+        "videoUrl": "https://www.youtube.com/watch?v=zG3uF7PV4kg",
         "quiz": [
           {
             "q": "Solve: 3(x + 2) = 21",
@@ -44203,6 +44205,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Layers of the Earth: Crust, Mantle, and Core",
         "resourceUrl": "https://www.youtube.com/results?search_query=Layers%20of%20the%20Earth%3A%20Crust%2C%20Mantle%2C%20and%20Core%20grade%209%20educational",
         "topic": "Earth Systems",
+        "videoUrl": "https://www.youtube.com/watch?v=IIPi2h4K088",
         "quiz": [
           {
             "q": "Which layer of Earth is the thinnest?",
@@ -44262,6 +44265,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Social Studies (Geography) strand: salt has historically been a valuable commodity essential for food preservation, and regions with access to salt deposits, salt flats, or coastal salt evaporation sites often developed important trade routes and settlements built around its production and distribution.",
         "resourceLabel": "TVO Learn: Grade 9 Geography",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-geography",
+        "videoUrl": "https://www.youtube.com/watch?v=5h8P9OxcLoo",
         "quiz": [
           {
             "q": "Why was salt historically such a valuable commodity?",
