@@ -43825,6 +43825,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 English strand: the detective and mystery genre centres on solving a crime or puzzle through the careful gathering of clues and logical deduction, typically following an investigator who must interpret evidence more skillfully than the reader to reach the correct solution.",
         "resourceLabel": "TVO Learn: Grade 10 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-english",
+        "videoUrl": "https://www.youtube.com/watch?v=zdo7ZQ0-QSE",
         "quiz": [
           {
             "q": "What does the detective and mystery genre typically centre on?",
@@ -43886,6 +43887,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Linear Systems: Determining the Number of Solutions",
         "resourceUrl": "https://www.youtube.com/results?search_query=Linear%20Systems%3A%20Determining%20the%20Number%20of%20Solutions%20grade%2010%20educational",
         "topic": "Equations & Inequalities",
+        "videoUrl": "https://www.youtube.com/watch?v=bq5gDsEdN3Q",
         "quiz": [
           {
             "q": "A system has two lines with slopes 2 and 3. How many solutions does the system have?",
@@ -43945,6 +43947,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 Science strand: a lens is a transparent optical device that refracts light to form an image, with a converging lens bending light rays toward a focal point and a diverging lens spreading light rays apart, producing images that vary in size, orientation, and position depending on the lens type and object distance.",
         "resourceLabel": "TVO Learn: Grade 10 Science",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-science",
+        "videoUrl": "https://www.youtube.com/watch?v=b_R6t-q4ALc",
         "quiz": [
           {
             "q": "What does a lens do to light passing through it?",

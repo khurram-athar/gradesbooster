@@ -43921,6 +43921,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 English strand: prosody refers to the rhythm, stress, and intonation a speaker brings to a text when reading aloud, and a skilled recitation uses pacing, pause, and vocal emphasis to reveal meaning that might stay hidden on the silent page, turning written words into a shaped, audible performance.",
         "resourceLabel": "TVO Learn: Grade 11 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-english",
+        "videoUrl": "https://www.youtube.com/watch?v=D0_zwtHHnnk",
         "quiz": [
           {
             "q": "What does prosody refer to when reading a text aloud?",
@@ -43981,6 +43982,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Functions strand: a nominal interest rate is the stated rate on an investment or loan before accounting for inflation, while the real interest rate adjusts that stated rate to reflect actual purchasing power, so that a nominal rate that looks attractive can still represent a loss in real terms if inflation rises faster than the nominal rate itself.",
         "resourceLabel": "TVO Learn: Grade 11 Functions",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-functions",
+        "videoUrl": "https://www.youtube.com/watch?v=yiE7QgcJwwQ",
         "quiz": [
           {
             "q": "What is a nominal interest rate?",
@@ -44041,6 +44043,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Biology strand: predator-prey coevolution occurs when adaptations that improve a predators ability to capture prey exert selective pressure that favours prey with better defences, and those improved defences in turn favour predators with better hunting adaptations, producing an ongoing evolutionary arms race in which neither side gains a lasting advantage.",
         "resourceLabel": "TVO Learn: Grade 11 Biology",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-biology",
+        "videoUrl": "https://www.youtube.com/watch?v=FbCoKIW0LGE",
         "quiz": [
           {
             "q": "What is predator-prey coevolution?",
@@ -44101,6 +44104,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Science strand: the ear captures sound waves and converts their vibrations into electrical signals through structures like the eardrum and cochlea, which the brain then interprets as sound.",
         "resourceLabel": "YouTube: The Human Ear and the Physics of Hearing",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20Human%20Ear%20and%20the%20Physics%20of%20Hearing%20grade%2011%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=kpjnvZ_3CpQ",
         "quiz": [
           {
             "q": "What does the ear capture and convert into signals?",

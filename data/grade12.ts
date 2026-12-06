@@ -43820,6 +43820,7 @@ const curriculum: DayContent[] = [
         "summary": "This lesson introduces the normal distribution's bell-shaped curve and shows how to calculate and interpret z-scores to compare data values across different distributions.",
         "resourceLabel": "YouTube: The Normal Distribution and Z-Scores",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20Normal%20Distribution%20and%20Z-Scores%20grade%2012%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=p_KApjpyBHE",
         "quiz": [
           {
             "q": "A data set has a mean of 70 and a standard deviation of 5. What is the z-score for a value of 80?",
@@ -43879,6 +43880,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Math strand: the birthday problem is a classic probability puzzle that calculates the surprisingly high likelihood that at least two people in a moderately sized group share the same birthday, illustrating how quickly probabilities can grow as the number of possible pairs in a group increases.",
         "resourceLabel": "YouTube: Data Management: The Birthday Problem and Probability",
         "resourceUrl": "https://www.youtube.com/results?search_query=Data%20Management%3A%20The%20Birthday%20Problem%20and%20Probability%20grade%2012%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=KtT_cgMzHx8",
         "quiz": [
           {
             "q": "What does the birthday problem calculate?",
@@ -43939,6 +43941,7 @@ const curriculum: DayContent[] = [
         "summary": "This lesson explains chromatic aberration — the failure of a simple lens to focus all colors of light at the same point due to dispersion — and how achromatic doublet lenses correct it. Students learn how combining a converging crown-glass lens with a diverging flint-glass lens cancels dispersion for two chosen wavelengths, dramatically sharpening images in telescopes and cameras. The concept connects wave optics to practical instrument design.",
         "resourceLabel": "YouTube: Achromatic Lenses: Correcting Chromatic Aberration",
         "resourceUrl": "https://www.youtube.com/results?search_query=Achromatic%20Lenses%3A%20Correcting%20Chromatic%20Aberration%20grade%2012%20physics%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=_NaUmqPUyAA",
         "quiz": [
           {
             "q": "What causes chromatic aberration in a simple lens?",
