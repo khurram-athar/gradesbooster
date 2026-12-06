@@ -44095,6 +44095,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 6 Language strand: signposting language consists of transitional words and phrases, such as first, next, in contrast, and to conclude, that help an audience follow the structure of a spoken presentation.",
         "resourceLabel": "TVO Learn: Grade 6 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-6-language",
+        "videoUrl": "https://www.youtube.com/watch?v=nHcoa02zbbQ",
         "quiz": [
           {
             "q": "What is signposting language?",
@@ -44155,6 +44156,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 6 Math strand: an area model represents probability using the area of a rectangle or square divided into regions, where the size of each region corresponds to the likelihood of an outcome.",
         "resourceLabel": "TVO Learn: Grade 6 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-6-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=FKx4RD-Pk7Y",
         "quiz": [
           {
             "q": "What does an area model use to represent probability?",
@@ -44215,6 +44217,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 6 Science strand: a black hole is a region of space with such strong gravitational pull that nothing, not even light, can escape from it, often forming when a massive star collapses at the end of its life.",
         "resourceLabel": "TVO Learn: Grade 6 Science and Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-6-science-and-technology",
+        "videoUrl": "https://www.youtube.com/watch?v=cNOGE4_x3X0",
         "quiz": [
           {
             "q": "What is a black hole?",
@@ -44275,6 +44278,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Canadian Inventions That Changed the World",
         "resourceUrl": "https://www.youtube.com/results?search_query=Canadian%20Inventions%20That%20Changed%20the%20World%20grade%206%20educational",
         "topic": "Canadian Identity & Symbols",
+        "videoUrl": "https://www.youtube.com/watch?v=T-peeifWZp8",
         "quiz": [
           {
             "q": "Which sport, still played worldwide today, was invented by Canadian James Naismith?",

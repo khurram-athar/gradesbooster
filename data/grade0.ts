@@ -49223,6 +49223,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Writing: Letter Formation",
         "resourceUrl": "https://www.youtube.com/results?search_query=Writing%3A%20Letter%20Formation%20kindergarten%20educational",
         "topic": "Writing",
+        "videoUrl": "https://www.youtube.com/watch?v=kFLAx3tRbsY",
         "quiz": [
           {
             "q": "Why is it important to start a letter at the right spot?",
@@ -49283,6 +49284,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Measurement: Thick and Thin, Comparing Width",
         "resourceUrl": "https://www.youtube.com/results?search_query=Measurement%3A%20Thick%20and%20Thin%2C%20Comparing%20Width%20kindergarten%20educational",
         "topic": "Measurement: Units",
+        "videoUrl": "https://www.youtube.com/watch?v=Ot8Ls0psq1M",
         "quiz": [
           {
             "q": "A thick book and a thin book sit on a shelf. Which one is easier to slide a single piece of paper through quickly?",
@@ -49343,6 +49345,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Pill Bugs: Tiny Bugs That Roll Up",
         "resourceUrl": "https://www.youtube.com/results?search_query=Pill%20Bugs%3A%20Tiny%20Bugs%20That%20Roll%20Up%20kindergarten%20educational",
         "topic": "Classification of Living Things (Basic)",
+        "videoUrl": "https://www.youtube.com/watch?v=KWEkONjPc3k",
         "quiz": [
           {
             "q": "Where would you most likely find a pill bug?",

@@ -52539,6 +52539,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 2 Math strand: a balance scale compares the weight of two objects by seeing which side tips lower, showing which object is heavier or if the two objects weigh the same.",
         "resourceLabel": "YouTube: Measurement: Comparing Weight with a Balance Scale",
         "resourceUrl": "https://www.youtube.com/results?search_query=Measurement%3A%20Comparing%20Weight%20with%20a%20Balance%20Scale%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=m2I-JKne-W4",
         "quiz": [
           {
             "q": "What does a balance scale help you compare?",
@@ -52599,6 +52600,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 2 Science strand: a savanna is a warm grassland habitat with scattered trees and a wet and dry season, home to animals such as lions, elephants, and giraffes.",
         "resourceLabel": "YouTube: Savanna Habitats: Grasslands With Scattered Trees",
         "resourceUrl": "https://www.youtube.com/results?search_query=Savanna%20Habitats%3A%20Grasslands%20With%20Scattered%20Trees%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=fGxe3YWkLKw",
         "quiz": [
           {
             "q": "What kind of habitat is a savanna?",
@@ -52659,6 +52661,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 2 Social Studies strand: the northern lights, also called the aurora borealis, are colourful glowing lights sometimes seen in the night sky in northern Canada.",
         "resourceLabel": "YouTube: The Northern Lights: A Canadian Natural Wonder",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20Northern%20Lights%3A%20A%20Canadian%20Natural%20Wonder%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=THLlmoY4M4M",
         "quiz": [
           {
             "q": "What are the northern lights also called?",

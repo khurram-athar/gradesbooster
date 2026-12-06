@@ -54246,6 +54246,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Language strand: brainstorming means thinking of many ideas quickly before writing, often by making a list or web of words, so a writer has plenty of ideas to choose from.",
         "resourceLabel": "YouTube: Brainstorming: Gathering Ideas Before We Write",
         "resourceUrl": "https://www.youtube.com/results?search_query=Brainstorming%3A%20Gathering%20Ideas%20Before%20We%20Write%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=AxInWagSaA0",
         "quiz": [
           {
             "q": "What is brainstorming?",
@@ -54329,6 +54330,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Identifying Coins: Penny, Nickel, Dime, and Quarter",
         "resourceUrl": "https://www.youtube.com/results?search_query=Identifying%20Coins%3A%20Penny%2C%20Nickel%2C%20Dime%2C%20and%20Quarter%20grade%201%20educational",
         "topic": "Time & Money",
+        "videoUrl": "https://www.youtube.com/watch?v=TZa0DasdkS0",
         "quiz": [
           {
             "q": "Which coin is worth 10 cents?",
@@ -54388,6 +54390,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Science strand: our bodies grow and change as we get older, becoming taller and stronger, and we learn new skills at each stage of growing up.",
         "resourceLabel": "YouTube: Growing Up: How Our Bodies Change Over Time",
         "resourceUrl": "https://www.youtube.com/results?search_query=Growing%20Up%3A%20How%20Our%20Bodies%20Change%20Over%20Time%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=BxNwiunkazA",
         "quiz": [
           {
             "q": "What is one way our bodies change as we grow older?",
@@ -54470,6 +54473,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Social Studies strand: Victoria Day is a holiday celebrated in May with fireworks and outdoor gatherings, marking the unofficial start of summer for many Canadian families.",
         "resourceLabel": "YouTube: Victoria Day: An Ontario Spring Holiday",
         "resourceUrl": "https://www.youtube.com/results?search_query=Victoria%20Day%3A%20An%20Ontario%20Spring%20Holiday%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=MUYm4LkmNEQ",
         "quiz": [
           {
             "q": "In which month is Victoria Day celebrated?",
