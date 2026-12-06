@@ -2820,7 +2820,7 @@ const curriculum: DayContent[] = [
         "summary": "Students complete comprehensive review of all Advanced Functions content in preparation for final assessment.",
         "resourceLabel": "Khan Academy: Advanced Math Review",
         "resourceUrl": "https://www.youtube.com/watch?v=jKrEFOTScwU",
-        "videoUrl": "https://www.youtube.com/watch?v=5NadGZg4lfI",
+        "videoUrl": "https://www.youtube.com/watch?v=Ffew5cYWkRE",
         "quiz": [
           {
             "q": "Find all zeros of P(x) = x⁴ − 5x² + 4.",
@@ -3314,7 +3314,7 @@ const curriculum: DayContent[] = [
         "summary": "Students review all major course concepts and practise exam-level problems.",
         "resourceLabel": "Khan Academy: Functions Final Review",
         "resourceUrl": "https://www.youtube.com/watch?v=nRmBsxBpTjs",
-        "videoUrl": "https://www.youtube.com/watch?v=5NadGZg4lfI",
+        "videoUrl": "https://www.youtube.com/watch?v=Ffew5cYWkRE",
         "quiz": [
           {
             "q": "The graph of f(x) = x(x−2)²(x+1)³ has x-intercepts at ___.",
@@ -6292,7 +6292,7 @@ const curriculum: DayContent[] = [
         "summary": "Students review the full MHF4U course with examination-level practice problems spanning all strands.",
         "resourceLabel": "Khan Academy",
         "resourceUrl": "https://www.youtube.com/watch?v=MKQR_acrFOA",
-        "videoUrl": "https://www.youtube.com/watch?v=5NadGZg4lfI",
+        "videoUrl": "https://www.youtube.com/watch?v=Ffew5cYWkRE",
         "quiz": [
           {
             "q": "A function f has an inverse f⁻¹ if and only if ___.",
@@ -6540,7 +6540,7 @@ const curriculum: DayContent[] = [
         "summary": "Rigorous examination-level practice with full worked solutions for all Advanced Functions topics.",
         "resourceLabel": "Khan Academy",
         "resourceUrl": "https://www.youtube.com/watch?v=LkwT1GQVJP8",
-        "videoUrl": "https://www.youtube.com/watch?v=5NadGZg4lfI",
+        "videoUrl": "https://www.youtube.com/watch?v=Ffew5cYWkRE",
         "quiz": [
           {
             "q": "Determine all values of k for which x³ + 5x² + kx + 2 has (x+2) as a factor.",

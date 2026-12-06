@@ -6604,7 +6604,7 @@ const curriculum: DayContent[] = [
         "summary": "Students complete their final assessment and reflect on their growth as biologists.",
         "resourceLabel": "YouTube: Biology Culminating: Final Assessment and Reflection",
         "resourceUrl": "https://www.youtube.com/results?search_query=Biology%20Culminating%3A%20Final%20Assessment%20and%20Reflection%20grade%2011%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=2046MMjLhMY",
+        "videoUrl": "https://www.youtube.com/watch?v=ax0yjzbSBa4",
         "quiz": [
           {
             "q": "The most important thing about the tree of life (phylogeny) for a Grade 11 biologist is ___.",

@@ -3707,7 +3707,7 @@ const curriculum: DayContent[] = [
         "summary": "Mixed review of the CPR, Prairie settlement, Truth and Reconciliation, and Canada's role in World War I.",
         "resourceLabel": "YouTube: Review: Railway, Settlement, Reconciliation, World War I",
         "resourceUrl": "https://www.youtube.com/results?search_query=Review%3A%20Railway%2C%20Settlement%2C%20Reconciliation%2C%20World%20War%20I%20grade%207%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=07MuNspzhpQ",
+        "videoUrl": "https://www.youtube.com/watch?v=gS8UYR_49oo",
         "quiz": [
           {
             "q": "The Canadian Pacific Railway was completed in...",
