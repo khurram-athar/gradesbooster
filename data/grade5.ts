@@ -45187,6 +45187,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 5 Language strand: an acrostic poem uses the letters of a word or name, arranged vertically, so that the first letter of each line spells out that word when read from top to bottom.",
         "resourceLabel": "TVO Learn: Grade 5 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-5-language",
+        "videoUrl": "https://www.youtube.com/watch?v=BbO042rJTNA",
         "quiz": [
           {
             "q": "How is an acrostic poem arranged?",

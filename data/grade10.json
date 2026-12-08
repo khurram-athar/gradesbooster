@@ -44070,6 +44070,7 @@
         "summary": "Grade 10 English strand: nonverbal communication includes body language such as posture, gestures, facial expression, and eye contact, all of which can reinforce, contradict, or add nuance to the words a speaker uses during a presentation or conversation.",
         "resourceLabel": "TVO Learn: Grade 10 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-english",
+        "videoUrl": "https://www.youtube.com/watch?v=poJgO0FseRw",
         "quiz": [
           {
             "q": "What does nonverbal communication include?",
@@ -44130,6 +44131,17 @@
         "summary": "Students set up and solve systems of linear equations to model real-world break-even and mixture problems, then interpret the solution in context.",
         "resourceLabel": "YouTube: Linear Systems: Break-Even and Mixture Word Problems",
         "resourceUrl": "https://www.youtube.com/results?search_query=Linear%20Systems%3A%20Break-Even%20and%20Mixture%20Word%20Problems%20grade%2010%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=QIf4RoQ6nZA",
+        "videoUrls": [
+          {
+            "label": "Break-Even Problems",
+            "url": "https://www.youtube.com/watch?v=QIf4RoQ6nZA"
+          },
+          {
+            "label": "Mixture Problems",
+            "url": "https://www.youtube.com/watch?v=GhghggDKeX8"
+          }
+        ],
         "topic": "Equations & Inequalities",
         "quiz": [
           {
@@ -44190,6 +44202,7 @@
         "summary": "Grade 10 Science strand: soap is produced through saponification, a chemical reaction in which a fat or oil reacts with a strong base to form soap molecules and glycerol, with each soap molecule having a water-attracting head and a grease-attracting tail that allows it to lift oils away from a surface.",
         "resourceLabel": "TVO Learn: Grade 10 Science",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-science",
+        "videoUrl": "https://www.youtube.com/watch?v=XCdOGBztohk",
         "quiz": [
           {
             "q": "What chemical process produces soap?",

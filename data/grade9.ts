@@ -44332,6 +44332,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Language strand: a double negative occurs when two negative words are used in the same clause, which in Standard English typically creates a confusing or grammatically incorrect statement, even though double negatives are accepted in some dialects and used deliberately in certain styles for emphasis.",
         "resourceLabel": "TVO Learn: Grade 9 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-english",
+        "videoUrl": "https://www.youtube.com/watch?v=COAYku0SoUU",
         "quiz": [
           {
             "q": "What is a double negative?",
@@ -44392,6 +44393,7 @@ const curriculum: DayContent[] = [
         "summary": "Students solve linear inequalities in one variable, remembering to reverse the inequality sign when multiplying or dividing by a negative number, and represent solutions on a number line.",
         "resourceLabel": "YouTube: Solving and Graphing Linear Inequalities in One Variable",
         "resourceUrl": "https://www.youtube.com/results?search_query=Solving%20and%20Graphing%20Linear%20Inequalities%20in%20One%20Variable%20grade%209%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=S_GxAF6xV8Q",
         "topic": "Equations & Inequalities",
         "quiz": [
           {
@@ -44511,6 +44513,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Social Studies (Geography) strand: global courier and logistics networks move goods efficiently between producers and consumers using a combination of air, sea, rail, and road transportation, with hub cities and major distribution centres playing a central role in coordinating the flow of shipments worldwide.",
         "resourceLabel": "TVO Learn: Grade 9 Geography",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-geography",
+        "videoUrl": "https://www.youtube.com/watch?v=2JcHMhtH6_s",
         "quiz": [
           {
             "q": "What is the main purpose of global courier and logistics networks?",

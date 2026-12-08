@@ -52728,6 +52728,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 2 Language strand: a thank-you note is a short piece of writing that expresses gratitude to someone for a gift, kindness, or help they provided.",
         "resourceLabel": "YouTube: Thank-You Notes: Writing to Show Gratitude",
         "resourceUrl": "https://www.youtube.com/results?search_query=Thank-You%20Notes%3A%20Writing%20to%20Show%20Gratitude%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=3kSniQj_LP8",
         "quiz": [
           {
             "q": "What is the purpose of a thank-you note?",
@@ -52787,6 +52788,7 @@ const curriculum: DayContent[] = [
         "summary": "Students compare the capacity of different containers, learning to describe which container holds more and which holds less using water or sand.",
         "resourceLabel": "YouTube: Measurement: Comparing Capacity (Holds More or Less)",
         "resourceUrl": "https://www.youtube.com/results?search_query=Measurement%3A%20Comparing%20Capacity%20%28Holds%20More%20or%20Less%29%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=a9YXx1BGltk",
         "quiz": [
           {
             "q": "What word describes how much a container can hold?",
@@ -52869,6 +52871,7 @@ const curriculum: DayContent[] = [
         "summary": "Kindergarten Science strand: a dragonfly begins life as an egg laid in water, grows underwater as a nymph, and later becomes a flying adult with two pairs of wings.",
         "resourceLabel": "YouTube: Life Cycle of a Dragonfly",
         "resourceUrl": "https://www.youtube.com/results?search_query=Life%20Cycle%20of%20a%20Dragonfly%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=BJiyKOfWuQw",
         "quiz": [
           {
             "q": "Where does a dragonfly life cycle begin?",
@@ -52952,6 +52955,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 2 Social Studies strand: Hudson Bay is a huge body of saltwater in northern Canada, important historically for trade routes and still important today for northern communities and wildlife.",
         "resourceLabel": "YouTube: Hudson Bay: A Great Canadian Waterway",
         "resourceUrl": "https://www.youtube.com/results?search_query=Hudson%20Bay%3A%20A%20Great%20Canadian%20Waterway%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=HLz-KPg4_b8",
         "quiz": [
           {
             "q": "What kind of body of water is Hudson Bay?",

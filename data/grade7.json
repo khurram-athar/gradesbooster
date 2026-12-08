@@ -44285,6 +44285,7 @@
         "summary": "Grade 7 Language strand: a direct object receives the action of a verb directly, answering the question what or whom, while an indirect object identifies to whom or for whom the action of the verb is done, typically appearing between the verb and the direct object.",
         "resourceLabel": "TVO Learn: Grade 7 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-language",
+        "videoUrl": "https://www.youtube.com/watch?v=OSE3OiRGlgE",
         "quiz": [
           {
             "q": "What question does a direct object typically answer?",
@@ -44345,6 +44346,17 @@
         "summary": "Grade 7 Math strand: budgeting for a group trip involves listing all expected costs, such as transportation, admission, and food, comparing total costs against available funds, and weighing the benefits of a purchase or activity against its cost, a process known as cost-benefit analysis.",
         "resourceLabel": "TVO Learn: Grade 7 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=MX7duHYVzxM",
+        "videoUrls": [
+          {
+            "label": "Budgeting",
+            "url": "https://www.youtube.com/watch?v=MX7duHYVzxM"
+          },
+          {
+            "label": "Cost-Benefit Analysis",
+            "url": "https://www.youtube.com/watch?v=gg_qfPRd-mo"
+          }
+        ],
         "quiz": [
           {
             "q": "What is the first general step when creating a budget for a class trip?",
@@ -44405,6 +44417,7 @@
         "summary": "Grade 7 Science strand: wave energy converters are devices that capture the kinetic energy of ocean waves and convert it into electricity, offering a renewable power source for coastal communities, though the technology still faces challenges related to cost, durability in harsh ocean conditions, and environmental impact.",
         "resourceLabel": "TVO Learn: Grade 7 Science and Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-science-and-technology",
+        "videoUrl": "https://www.youtube.com/watch?v=gcStpg3i5V8",
         "quiz": [
           {
             "q": "What do wave energy converters capture and convert into electricity?",
@@ -44465,6 +44478,7 @@
         "summary": "Grade 7 Social Studies strand: the Trans-Canada Highway, officially opened in 1962, is one of the longest national highways in the world, stretching from coast to coast, and it was built to improve transportation, trade, and connection between Canadas provinces.",
         "resourceLabel": "TVO Learn: Grade 7 Social Studies",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-social-studies",
+        "videoUrl": "https://www.youtube.com/watch?v=Bi-CJS1RYeE",
         "quiz": [
           {
             "q": "What is the Trans-Canada Highway?",
