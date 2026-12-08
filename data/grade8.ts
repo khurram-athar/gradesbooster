@@ -16222,7 +16222,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 8 Science strand: a simple machine, such as a lever, pulley, or inclined plane, makes work easier by changing the amount or direction of force needed, and mechanical advantage compares the output force to the input force.",
         "resourceLabel": "TVO Learn: Grade 8 Science & Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-8-science-and-technology",
-        "videoUrl": "https://www.youtube.com/watch?v=SPTNKnCqlW4",
+        "videoUrl": "https://www.youtube.com/watch?v=qskOA3D5508",
         "quiz": [
           {
             "q": "A simple machine makes work easier by ___.",
@@ -17528,7 +17528,7 @@ const curriculum: DayContent[] = [
           },
           {
             "label": "Simple Machines and Mechanical Advantage",
-            "url": "https://www.youtube.com/watch?v=SPTNKnCqlW4"
+            "url": "https://www.youtube.com/watch?v=qskOA3D5508"
           },
           {
             "label": "Acids, Bases, and pH",
@@ -32997,7 +32997,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Fluid Pressure and Pascal's Principle",
         "resourceUrl": "https://www.youtube.com/results?search_query=Fluid%20Pressure%20and%20Pascal%27s%20Principle%20grade%208%20educational",
         "topic": "Forces & Motion",
-        "videoUrl": "https://www.youtube.com/watch?v=MZ6GCH2nLy0",
+        "videoUrl": "https://www.youtube.com/watch?v=sQ-Kz3xK7ZI",
         "quiz": [
           {
             "q": "Pascal's principle states that pressure applied to an enclosed fluid is:",
@@ -35967,7 +35967,7 @@ const curriculum: DayContent[] = [
         "summary": "Students compare and order integers, fractions, and decimals (including negatives) on a number line, using common denominators or decimal conversion to justify their ordering.",
         "resourceLabel": "YouTube: Comparing and Ordering Rational Numbers",
         "resourceUrl": "https://www.youtube.com/results?search_query=Comparing%20and%20Ordering%20Rational%20Numbers%20grade%208%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=33_Gx-dof7I",
+        "videoUrl": "https://www.youtube.com/watch?v=4gCtBKez5bk",
         "topic": "Number Sense",
         "quiz": [
           {

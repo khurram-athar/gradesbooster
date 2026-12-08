@@ -5822,7 +5822,7 @@ const curriculum: DayContent[] = [
         "summary": "Venn diagrams visually represent sets and their relationships, including unions, intersections, and elements unique to each set.",
         "resourceLabel": "YouTube: Venn Diagrams and Set Notation (Intro)",
         "resourceUrl": "https://www.youtube.com/results?search_query=Venn%20Diagrams%20and%20Set%20Notation%20%28Intro%29%20grade%207%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=WHfef-NghN8",
+        "videoUrl": "https://www.youtube.com/watch?v=xZELQc11ACY",
         "quiz": [
           {
             "q": "The intersection of two sets includes...",
@@ -29190,7 +29190,7 @@ const curriculum: DayContent[] = [
           }
         ],
         "topic": "Measurement: Units",
-        "videoUrl": "https://www.youtube.com/watch?v=b38hFWvEjwI"
+        "videoUrl": "https://www.youtube.com/watch?v=Gn97hpEkTiM"
       },
       {
         "subject": "Science",

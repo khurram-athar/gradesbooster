@@ -21211,7 +21211,7 @@ const curriculum: DayContent[] = [
           }
         ],
         "topic": "Animals & Wildlife (Basic)",
-        "videoUrl": "https://www.youtube.com/watch?v=_kA-_aro3lI"
+        "videoUrl": "https://www.youtube.com/watch?v=yGSdTb-Dij0"
       },
       {
         "subject": "SocialStudies",

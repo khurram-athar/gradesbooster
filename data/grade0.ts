@@ -35601,7 +35601,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Our Bus Drivers: Getting Us to School Safely",
         "resourceUrl": "https://www.youtube.com/results?search_query=Our%20Bus%20Drivers%3A%20Getting%20Us%20to%20School%20Safely%20kindergarten%20educational",
         "topic": "Transportation & Infrastructure",
-        "videoUrl": "https://www.youtube.com/watch?v=WtUNK9zo8Ek",
+        "videoUrl": "https://www.youtube.com/watch?v=HVHs9czycBk",
         "quiz": [
           {
             "q": "What is the main job of a school bus driver?",
@@ -38108,7 +38108,7 @@ const curriculum: DayContent[] = [
         "summary": "A look at winter weather, exploring how snow, ice, and cold temperatures change the world outside and the special activities winter brings.",
         "resourceLabel": "YouTube: Winter Season: Snow and Ice",
         "resourceUrl": "https://www.youtube.com/results?search_query=Winter%20Season%3A%20Snow%20and%20Ice%20kindergarten%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=avz6--jcNW8",
+        "videoUrl": "https://www.youtube.com/watch?v=LE8agcLlma8",
         "topic": "Weather, Climate & Atmosphere",
         "quiz": [
           {
