@@ -320,7 +320,7 @@ const curriculum: DayContent[] = [
         "summary": "Students investigate polynomial functions of degree 3 and higher — end behaviour, zeros (with multiplicity), local extrema, and connecting equations to graphs.",
         "resourceLabel": "YouTube: Polynomial Functions: Characteristics and Graphs",
         "resourceUrl": "https://www.youtube.com/results?search_query=Polynomial%20Functions%3A%20Characteristics%20and%20Graphs%20grade%2011%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=a5x4lwnvHM0",
+        "videoUrl": "https://www.youtube.com/watch?v=CHEtGgTexHI",
         "quiz": [
           {
             "q": "A polynomial of odd degree with a positive leading coefficient has end behaviour: ___.",
@@ -3565,7 +3565,7 @@ const curriculum: DayContent[] = [
         "summary": "Students practise comprehensive problem-solving across all Grade 11 Functions topics.",
         "resourceLabel": "YouTube: Functions: Final Exam Preparation",
         "resourceUrl": "https://www.youtube.com/results?search_query=Functions%3A%20Final%20Exam%20Preparation%20grade%2011%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=A9peFTbopxY",
+        "videoUrl": "https://www.youtube.com/watch?v=lGfsp2CWjok",
         "quiz": [
           {
             "q": "Solve: 2ˣ = 128",
@@ -6484,7 +6484,7 @@ const curriculum: DayContent[] = [
         "summary": "Students complete a major culminating literary analysis essay or creative writing piece that demonstrates the full range of Grade 11 English skills.",
         "resourceLabel": "YouTube: Culminating Task: Literary Analysis or Creative Piece",
         "resourceUrl": "https://www.youtube.com/results?search_query=Culminating%20Task%3A%20Literary%20Analysis%20or%20Creative%20Piece%20grade%2011%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=sFIVrfTz2jM",
+        "videoUrl": "https://www.youtube.com/watch?v=olgDaGLZXx8",
         "quiz": [
           {
             "q": "The culminating analytical essay should be different from earlier essays because ___.",
@@ -13205,7 +13205,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Chemistry strand: chromatography separates the components of a mixture based on how differently each component travels through a stationary phase when carried by a moving mobile phase, a technique widely used to identify and purify substances.",
         "resourceLabel": "TVO Learn: Grade 11 Chemistry",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-chemistry",
-        "videoUrl": "https://www.youtube.com/watch?v=iHrKsfw827c",
+        "videoUrl": "https://www.youtube.com/watch?v=nVy5jC0-xYk",
         "quiz": [
           {
             "q": "Chromatography separates the components of a mixture based on ___.",
@@ -27858,7 +27858,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Functions strand: a limit describes the value a function approaches as its input approaches a certain number, a foundational idea used to formally define the derivative and analyze function behaviour near a point.",
         "resourceLabel": "YouTube: Calculus Preview: An Introduction to Limits",
         "resourceUrl": "https://www.youtube.com/results?search_query=Calculus%20Preview%3A%20An%20Introduction%20to%20Limits%20grade%2011%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=YNstP0ESndU",
+        "videoUrl": "https://www.youtube.com/watch?v=riXcZT2ICjA",
         "quiz": [
           {
             "q": "What does a limit describe in mathematics?",
@@ -44231,6 +44231,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Functions strand: finding where a line intersects a plane in three dimensions involves substituting the parametric equations of the line into the equation of the plane and solving for the parameter, and depending on the result the line may cross the plane at exactly one point, lie entirely within it, or run parallel to it with no intersection at all.",
         "resourceLabel": "TVO Learn: Grade 11 Functions",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-functions",
+        "videoUrl": "https://www.youtube.com/watch?v=4coTPfMIyMo",
         "quiz": [
           {
             "q": "What equations are substituted into a planes equation to find where a line intersects it?",
@@ -44291,6 +44292,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Biology strand: many antibiotics such as penicillin work by interfering with the enzymes bacteria use to build their rigid cell wall, so that as the bacterium grows and attempts to divide, the weakened wall cannot withstand internal pressure and the cell ruptures, a mechanism that exploits a structural feature human cells do not share.",
         "resourceLabel": "TVO Learn: Grade 11 Biology",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-biology",
+        "videoUrl": "https://www.youtube.com/watch?v=uZCO7gLtu-4",
         "quiz": [
           {
             "q": "What structure do antibiotics such as penicillin typically target?",

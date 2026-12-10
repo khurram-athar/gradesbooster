@@ -4812,7 +4812,7 @@ const curriculum: DayContent[] = [
         "summary": "Students are introduced to functions formally — function notation f(x), domain, range, mapping diagrams, and identifying functions vs. relations.",
         "resourceLabel": "YouTube: Introduction to Functions: Domain, Range, Notation",
         "resourceUrl": "https://www.youtube.com/results?search_query=Introduction%20to%20Functions%3A%20Domain%2C%20Range%2C%20Notation%20grade%2010%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=9pJupVoCq7g",
+        "videoUrl": "https://www.youtube.com/watch?v=KirGQOwjBVI",
         "quiz": [
           {
             "q": "A function is a relation in which ___.",
@@ -11898,7 +11898,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 History strand: the 1990 Oka Crisis was a land dispute between the Mohawk community and the town of Oka, Quebec, that drew national attention to Indigenous land rights and sovereignty in Canada.",
         "resourceLabel": "TVO Learn: Grade 10 History",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-history",
-        "videoUrl": "https://www.youtube.com/watch?v=POo2X-6XNGw",
+        "videoUrl": "https://www.youtube.com/watch?v=P766ArMxx5s",
         "quiz": [
           {
             "q": "The Oka Crisis took place in which year?",

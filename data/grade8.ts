@@ -7351,7 +7351,7 @@ const curriculum: DayContent[] = [
         "summary": "A final review celebrating mathematical growth and looking ahead to Grade 9.",
         "resourceLabel": "YouTube: Grade 8 Math: Celebration and Forward Look",
         "resourceUrl": "https://www.youtube.com/results?search_query=Grade%208%20Math%3A%20Celebration%20and%20Forward%20Look%20grade%208%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=_Gd13a5uLB4",
+        "videoUrl": "https://www.youtube.com/watch?v=1srQ7Mq_ToI",
         "quiz": [
           {
             "q": "The most important mathematical habit developed in Grade 8 is ___.",
@@ -44488,6 +44488,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 8 Language strand: a collective noun names a group of people, animals, or things as a single unit, and English contains many specific, sometimes unusual, collective nouns for groups of animals, such as a murder of crows or a pod of whales.",
         "resourceLabel": "TVO Learn: Grade 8 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-8-language",
+        "videoUrl": "https://www.youtube.com/watch?v=rvNbD308XRo",
         "quiz": [
           {
             "q": "What is a collective noun?",
@@ -44548,6 +44549,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 8 Math strand: a sample is a smaller group selected to represent a larger population, and the method used to choose that sample, such as random sampling or convenience sampling, can introduce bias that affects how well the results represent the whole population.",
         "resourceLabel": "TVO Learn: Grade 8 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-8-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=5cjcGbKEHss",
         "quiz": [
           {
             "q": "What is a sample in statistics?",
@@ -44608,6 +44610,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 8 Science strand: food preservation methods such as refrigeration, drying, and canning slow or prevent the chemical and microbial processes that cause food to spoil, extending how long food remains safe to eat.",
         "resourceLabel": "TVO Learn: Grade 8 Science and Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-8-science-and-technology",
+        "videoUrl": "https://www.youtube.com/watch?v=ZJU34yTJL4M",
         "quiz": [
           {
             "q": "What is the main goal of food preservation methods?",
@@ -44668,6 +44671,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Joseph Howe and the Anti-Confederation Movement in Nova Scotia",
         "resourceUrl": "https://www.youtube.com/results?search_query=Joseph%20Howe%20and%20the%20Anti-Confederation%20Movement%20in%20Nova%20Scotia%20grade%208%20educational",
         "topic": "Confederation & Government Formation",
+        "videoUrl": "https://www.youtube.com/watch?v=Y9UzTMtnJF8",
         "quiz": [
           {
             "q": "Joseph Howe is best known in Confederation-era history for:",

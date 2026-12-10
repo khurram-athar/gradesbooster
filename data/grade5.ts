@@ -45248,6 +45248,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 5 Math strand: a diagonal is a line segment that connects two non-adjacent vertices of a polygon, and the number of diagonals a polygon has depends on how many sides it has.",
         "resourceLabel": "TVO Learn: Grade 5 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-5-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=XO6t7Cqa_p4",
         "quiz": [
           {
             "q": "What is a diagonal in a polygon?",
@@ -45308,6 +45309,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 5 Science strand: an invasive species is a plant or animal introduced to a new environment where it has no natural predators, often allowing it to spread quickly and harm native species and ecosystems.",
         "resourceLabel": "TVO Learn: Grade 5 Science and Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-5-science-and-technology",
+        "videoUrl": "https://www.youtube.com/watch?v=spTWwqVP_2s",
         "quiz": [
           {
             "q": "What is an invasive species?",
@@ -45368,6 +45370,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 5 Social Studies strand: manufacturing involves turning raw materials into finished products, and in Canada it is concentrated in certain regions, particularly parts of Ontario and Quebec, that produce goods such as automobiles and machinery.",
         "resourceLabel": "TVO Learn: Grade 5 Social Studies",
         "resourceUrl": "https://tvolearn.com/pages/grade-5-social-studies",
+        "videoUrl": "https://www.youtube.com/watch?v=VZUR1qAlHMw",
         "quiz": [
           {
             "q": "What does manufacturing involve?",

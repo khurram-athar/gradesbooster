@@ -4609,7 +4609,7 @@
         "summary": "Students state and apply the Mean Value Theorem, Rolle's Theorem, and use them to analyse function behaviour.",
         "resourceLabel": "Khan Academy Calculus",
         "resourceUrl": "https://www.youtube.com/watch?v=mAul5vTAJSA",
-        "videoUrl": "https://www.youtube.com/watch?v=SL2RobwU_M4",
+        "videoUrl": "https://www.youtube.com/watch?v=6hri9k_2R8o",
         "quiz": [
           {
             "q": "Rolle's Theorem states: if f is continuous on [a,b], differentiable on (a,b), and f(a)=f(b), then ___.",
@@ -10794,7 +10794,7 @@
         "summary": "This lesson covers when an infinite geometric series has a finite sum (when |r| < 1) and how to calculate that sum using the formula S = a / (1 − r).",
         "resourceLabel": "YouTube: Geometric Series: Sum to Infinity",
         "resourceUrl": "https://www.youtube.com/results?search_query=Geometric%20Series%3A%20Sum%20to%20Infinity%20grade%2012%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=jxRqRLMliPc",
+        "videoUrl": "https://www.youtube.com/watch?v=eRRjDCHlDwg",
         "quiz": [
           {
             "q": "For an infinite geometric series to have a finite sum, the common ratio r must satisfy:",
@@ -20763,7 +20763,7 @@
         "summary": "Grade 9 Algebra strand (non-linear relations): a rational function is a ratio of two polynomials, and it can have a vertical asymptote where the denominator equals zero and a horizontal asymptote describing its end behaviour.",
         "resourceLabel": "YouTube: Rational Functions and Asymptotes (Intro)",
         "resourceUrl": "https://www.youtube.com/results?search_query=Rational%20Functions%20and%20Asymptotes%20%28Intro%29%20grade%2012%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=2N62v_63SBo",
+        "videoUrl": "https://www.youtube.com/watch?v=bOMFrFk9TxY",
         "quiz": [
           {
             "q": "A rational function is best described as ___.",
@@ -26069,7 +26069,7 @@
           }
         ],
         "topic": "Polynomials & Factoring",
-        "videoUrl": "https://www.youtube.com/watch?v=a5x4lwnvHM0"
+        "videoUrl": "https://www.youtube.com/watch?v=CHEtGgTexHI"
       },
       {
         "subject": "Physics",
@@ -27122,11 +27122,11 @@
             "answer": 3
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=AtbaYUYTawg",
+        "videoUrl": "https://www.youtube.com/watch?v=j_Cy891cmIY",
         "videoUrls": [
           {
             "label": "Electric Field Lines",
-            "url": "https://www.youtube.com/watch?v=AtbaYUYTawg"
+            "url": "https://www.youtube.com/watch?v=j_Cy891cmIY"
           },
           {
             "label": "Equipotential Surfaces",
@@ -27891,7 +27891,7 @@
         "summary": "Grade 12 English strand: New Criticism emphasizes close reading of a text on its own terms, focusing on elements like structure, imagery, and language while deliberately setting aside the authors biography and historical context.",
         "resourceLabel": "TVO Learn: Grade 12 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-12-english",
-        "videoUrl": "https://www.youtube.com/watch?v=UPDiXuESUeg",
+        "videoUrl": "https://www.youtube.com/watch?v=YFHPdrq6uv8",
         "quiz": [
           {
             "q": "What does New Criticism emphasize when analyzing a text?",

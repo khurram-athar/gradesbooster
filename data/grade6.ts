@@ -36126,7 +36126,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 6 Social Studies strand: located in Winnipeg, the Canadian Museum for Human Rights is the first museum in the world solely dedicated to the evolution, celebration, and future of human rights, featuring exhibits on both Canadian and global human rights issues.",
         "resourceLabel": "TVO Learn: Grade 6 Social Studies",
         "resourceUrl": "https://tvolearn.com/pages/grade-6-social-studies",
-        "videoUrl": "https://www.youtube.com/watch?v=Ym6jgeOlpyc",
+        "videoUrl": "https://www.youtube.com/watch?v=jEGsKaADZRo",
         "quiz": [
           {
             "q": "In which Canadian city is the Canadian Museum for Human Rights located?",
@@ -44344,6 +44344,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 6 Language strand: a stereotype is an oversimplified and often inaccurate belief about a group of people, and recognizing stereotypes in literature and media helps readers think critically about how groups are represented.",
         "resourceLabel": "TVO Learn: Grade 6 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-6-language",
+        "videoUrl": "https://www.youtube.com/watch?v=42vPbF523uU",
         "quiz": [
           {
             "q": "What is a stereotype?",
@@ -44404,6 +44405,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 6 Math strand: deductive reasoning uses given facts and logical steps to reach a certain conclusion, and logic puzzles often require organizing clues systematically, such as with a grid, to determine a unique solution.",
         "resourceLabel": "TVO Learn: Grade 6 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-6-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=VHK-by9y8sA",
         "quiz": [
           {
             "q": "What does deductive reasoning use to reach a conclusion?",
@@ -44463,6 +44465,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 6 Science strand: many caves form when slightly acidic water slowly dissolves soluble rock such as limestone over thousands of years, gradually carving out underground passages and chambers.",
         "resourceLabel": "TVO Learn: Grade 6 Science and Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-6-science-and-technology",
+        "videoUrl": "https://www.youtube.com/watch?v=DFC6Vfk2OR4",
         "quiz": [
           {
             "q": "What type of rock is commonly dissolved to form caves?",
@@ -44522,6 +44525,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 6 Social Studies strand: the Royal Canadian Mint is the federal Crown corporation responsible for producing Canadas circulation coins, using metal blanks that are stamped with official designs before being distributed for everyday use.",
         "resourceLabel": "TVO Learn: Grade 6 Social Studies",
         "resourceUrl": "https://tvolearn.com/pages/grade-6-social-studies",
+        "videoUrl": "https://www.youtube.com/watch?v=AeGXYYoSO1U",
         "quiz": [
           {
             "q": "What is the Royal Canadian Mint responsible for producing?",

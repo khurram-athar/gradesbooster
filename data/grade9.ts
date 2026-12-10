@@ -4174,7 +4174,7 @@ const curriculum: DayContent[] = [
         "summary": "Classify chemical reactions as synthesis, decomposition, single displacement, or double displacement, and identify examples of each (SNC1W Chemistry strand).",
         "resourceLabel": "YouTube: Types of Chemical Reactions",
         "resourceUrl": "https://www.youtube.com/results?search_query=Types%20of%20Chemical%20Reactions%20grade%209%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=WWJQpuv9ElE",
+        "videoUrl": "https://www.youtube.com/watch?v=aMU1RaRulSo",
         "quiz": [
           {
             "q": "In a synthesis reaction...",
@@ -4235,7 +4235,7 @@ const curriculum: DayContent[] = [
         "summary": "Examine how transportation networks — roads, railways, ports, and air routes — shape trade patterns and regional economic development (CGC1W).",
         "resourceLabel": "YouTube: Transportation Networks and Trade Routes",
         "resourceUrl": "https://www.youtube.com/results?search_query=Transportation%20Networks%20and%20Trade%20Routes%20grade%209%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=Q7xp1-VvtZ0",
+        "videoUrl": "https://www.youtube.com/watch?v=2UYpRYnK5dA",
         "quiz": [
           {
             "q": "Transportation networks are important to trade because they...",
@@ -5031,7 +5031,7 @@ const curriculum: DayContent[] = [
           },
           {
             "label": "Transportation Networks",
-            "url": "https://www.youtube.com/watch?v=Q7xp1-VvtZ0"
+            "url": "https://www.youtube.com/watch?v=2UYpRYnK5dA"
           },
           {
             "label": "Energy Resources",
@@ -15320,7 +15320,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Number/Algebra strand: simplifying a radical involves factoring out perfect square factors from beneath a square root sign to express the value in its simplest radical form.",
         "resourceLabel": "TVO Learn: Grade 9 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-mathematics",
-        "videoUrl": "https://www.youtube.com/watch?v=G3ucF7dMXY4",
+        "videoUrl": "https://www.youtube.com/watch?v=WtjdwvEN7PM",
         "quiz": [
           {
             "q": "Simplifying a radical involves factoring out ___ from beneath the square root sign.",
@@ -30507,7 +30507,7 @@ const curriculum: DayContent[] = [
           },
           {
             "label": "Trade",
-            "url": "https://www.youtube.com/watch?v=Q7xp1-VvtZ0"
+            "url": "https://www.youtube.com/watch?v=2UYpRYnK5dA"
           }
         ]
       }
@@ -32539,7 +32539,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Reading: Analyzing Point of View and Narrative Distance",
         "resourceUrl": "https://www.youtube.com/results?search_query=Reading%3A%20Analyzing%20Point%20of%20View%20and%20Narrative%20Distance%20grade%209%20educational",
         "topic": "Reading Comprehension & Strategies",
-        "videoUrl": "https://www.youtube.com/watch?v=hfdSkCGsFCI",
+        "videoUrl": "https://www.youtube.com/watch?v=x3X9juI1b3s",
         "quiz": [
           {
             "q": "In first-person point of view, the narrator...",
@@ -36575,7 +36575,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Language strand: infographics and charts present complex information visually, but a manipulated axis scale or cherry-picked data can mislead a viewer, so careful readers check a visualizations source, labels, and scale before trusting its message.",
         "resourceLabel": "TVO Learn: Grade 9 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-english",
-        "videoUrl": "https://www.youtube.com/watch?v=mlUgaVD3ITA",
+        "videoUrl": "https://www.youtube.com/watch?v=YDT5ZPcMZWM",
         "quiz": [
           {
             "q": "What is the purpose of a well-designed infographic?",
@@ -44454,6 +44454,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Science strand: water treatment uses a combination of physical and chemical processes, including filtration, coagulation, and disinfection with substances such as chlorine, to remove contaminants and pathogens from water before it is considered safe for drinking.",
         "resourceLabel": "TVO Learn: Grade 9 Science",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-science",
+        "videoUrl": "https://www.youtube.com/watch?v=k9NLmD-cPgc",
         "quiz": [
           {
             "q": "What is the general goal of water treatment?",
@@ -44580,6 +44581,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Language strand: homophones are words that sound identical but differ in spelling and meaning, such as their and there, while homographs are words that share the same spelling but differ in meaning and sometimes pronunciation, such as the noun and verb forms of the word tear.",
         "resourceLabel": "TVO Learn: Grade 9 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-english",
+        "videoUrl": "https://www.youtube.com/watch?v=rhY9kuReOdA",
         "quiz": [
           {
             "q": "What is a homophone?",
@@ -44641,6 +44643,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Exponent Laws: Introducing Positive Integer Exponents",
         "resourceUrl": "https://www.youtube.com/results?search_query=Exponent%20Laws%3A%20Introducing%20Positive%20Integer%20Exponents%20grade%209%20educational",
         "topic": "Exponents & Powers",
+        "videoUrl": "https://www.youtube.com/watch?v=NffgRIPUli8",
         "quiz": [
           {
             "q": "In the expression 5^3, what is the \"3\" called?",
@@ -44701,6 +44704,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: The Solar System: Planets and Their Characteristics",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20Solar%20System%3A%20Planets%20and%20Their%20Characteristics%20grade%209%20educational",
         "topic": "Space & Astronomy",
+        "videoUrl": "https://www.youtube.com/watch?v=e8YzKyot4Pc",
         "quiz": [
           {
             "q": "Which group below contains only terrestrial (rocky) planets?",
@@ -44760,6 +44764,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Social Studies (Geography) strand: transboundary air pollution occurs when pollutants such as smoke or industrial emissions produced in one country travel across borders and affect air quality in neighbouring regions, often creating a persistent regional haze that can strain diplomatic relations between affected countries.",
         "resourceLabel": "TVO Learn: Grade 9 Geography",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-geography",
+        "videoUrl": "https://www.youtube.com/watch?v=cAANHAClEDc",
         "quiz": [
           {
             "q": "What is transboundary air pollution?",

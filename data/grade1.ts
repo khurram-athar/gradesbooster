@@ -54879,6 +54879,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Language strand: active listening means paying close attention to a speaker, looking at them, and thinking about what they are saying instead of interrupting.",
         "resourceLabel": "YouTube: Listening Actively: Being a Good Listener",
         "resourceUrl": "https://www.youtube.com/results?search_query=Listening%20Actively%3A%20Being%20a%20Good%20Listener%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=1yMQJCCnbfY",
         "quiz": [
           {
             "q": "What does active listening mean?",
@@ -55022,6 +55023,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Science strand: skunks are small black and white mammals that spray a strong smelling liquid to defend themselves when they feel scared or threatened.",
         "resourceLabel": "YouTube: Skunks: Animals with a Stinky Defence",
         "resourceUrl": "https://www.youtube.com/results?search_query=Skunks%3A%20Animals%20with%20a%20Stinky%20Defence%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=i-C8P9H86Ps",
         "quiz": [
           {
             "q": "What colours is a skunks fur usually?",
@@ -55104,6 +55106,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Social Studies strand: a pharmacist is a community helper who prepares medicine and explains to people how to take it safely to help them feel better.",
         "resourceLabel": "YouTube: Our Pharmacist: Helping Us Stay Healthy",
         "resourceUrl": "https://www.youtube.com/results?search_query=Our%20Pharmacist%3A%20Helping%20Us%20Stay%20Healthy%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=cIUSKe_0sWQ",
         "quiz": [
           {
             "q": "What does a pharmacist prepare for people?",

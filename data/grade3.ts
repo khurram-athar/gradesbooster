@@ -32201,7 +32201,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Math strand: students use a calendar to count how many days are left until a special event, such as a birthday or holiday.",
         "resourceLabel": "YouTube: Calendar Math: Counting Days Until an Event",
         "resourceUrl": "https://www.youtube.com/results?search_query=Calendar%20Math%3A%20Counting%20Days%20Until%20an%20Event%20grade%203%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=f2j7pw6abOc",
+        "videoUrl": "https://www.youtube.com/watch?v=zXFZUMjehDU",
         "quiz": [
           {
             "q": "What tool is used to count days until an event?",
@@ -47592,6 +47592,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 3 Math strand: comparing two data sets side by side, such as two double bar graphs or two tables, helps students see similarities and differences between two groups of information.",
         "resourceLabel": "TVO Learn: Grade 3 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-3-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=k2RZEFbbzGU",
         "quiz": [
           {
             "q": "Why might two data sets be compared side by side?",
@@ -47653,6 +47654,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Science: Simple Machines — Pulleys for Lifting Loads",
         "resourceUrl": "https://www.youtube.com/results?search_query=Science%3A%20Simple%20Machines%20%E2%80%94%20Pulleys%20for%20Lifting%20Loads%20grade%203%20educational",
         "topic": "Forces & Motion",
+        "videoUrl": "https://www.youtube.com/watch?v=pxD3SHMp9Es",
         "quiz": [
           {
             "q": "A pulley is a simple machine made from a wheel with a groove that guides:",

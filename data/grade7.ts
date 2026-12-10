@@ -44547,6 +44547,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Language strand: personification gives human qualities to a non-human object or idea, such as saying the wind whispered, while anthropomorphism goes further by giving an animal or object human behaviours and consciousness, such as a talking, thinking animal character in a story.",
         "resourceLabel": "TVO Learn: Grade 7 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-language",
+        "videoUrl": "https://www.youtube.com/watch?v=Rg2gHmKby-I",
         "quiz": [
           {
             "q": "What is personification?",
@@ -44607,6 +44608,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 4 Math strand: dividing a whole number by a unit fraction, like 3 divided by 1/2, tells us how many of that fraction fit into the whole number.",
         "resourceLabel": "YouTube: Fractions: Dividing a Whole Number by a Unit Fraction",
         "resourceUrl": "https://www.youtube.com/results?search_query=Fractions%3A%20Dividing%20a%20Whole%20Number%20by%20a%20Unit%20Fraction%20grade%207%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=mQBBWMpfSss",
         "quiz": [
           {
             "q": "What does 3 divided by 1/2 ask?",

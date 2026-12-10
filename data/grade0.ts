@@ -13168,7 +13168,7 @@ const curriculum: DayContent[] = [
         "summary": "Students explore how shadows are formed when an object blocks light, and observe how their own shadow can change size and shape.",
         "resourceLabel": "YouTube: Shadows: Light and Dark",
         "resourceUrl": "https://www.youtube.com/results?search_query=Shadows%3A%20Light%20and%20Dark%20kindergarten%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=haPVcic4bEc",
+        "videoUrl": "https://www.youtube.com/watch?v=SnR-nKdC_Lw",
         "quiz": [
           {
             "q": "What is needed to make a shadow?",
@@ -23181,7 +23181,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn about the museum as a community place that displays old objects and stories, helping visitors learn about history and how things used to be.",
         "resourceLabel": "YouTube: Our Local Museum: Learning About the Past",
         "resourceUrl": "https://www.youtube.com/results?search_query=Our%20Local%20Museum%3A%20Learning%20About%20the%20Past%20kindergarten%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=XlHzvTEstz8",
+        "videoUrl": "https://www.youtube.com/watch?v=mIJUtMdKMlk",
         "quiz": [
           {
             "q": "What is a museum?",
@@ -27523,7 +27523,7 @@ const curriculum: DayContent[] = [
         "summary": "A closer look at blends where the first letter is followed by \"l,\" such as bl in \"black,\" cl in \"clap,\" and fl in \"flag.\"",
         "resourceLabel": "YouTube: Beginning Blends with L: bl, cl, fl",
         "resourceUrl": "https://www.youtube.com/results?search_query=Beginning%20Blends%20with%20L%3A%20bl%2C%20cl%2C%20fl%20kindergarten%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=EtnI7JPeCAQ",
+        "videoUrl": "https://www.youtube.com/watch?v=Xewb655nQcg",
         "topic": "Phonics & Word Recognition",
         "quiz": [
           {
@@ -49533,6 +49533,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Picture Graphs: Sorting and Counting Favourites",
         "resourceUrl": "https://www.youtube.com/results?search_query=Picture%20Graphs%3A%20Sorting%20and%20Counting%20Favourites%20kindergarten%20educational",
         "topic": "Data Management",
+        "videoUrl": "https://www.youtube.com/watch?v=GWoya4T37PU",
         "quiz": [
           {
             "q": "In a picture graph about favourite fruits, if there are 4 apple pictures in the apple row, how many children chose apples?",
@@ -49743,6 +49744,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Sentence Building: Putting Words in Order",
         "resourceUrl": "https://www.youtube.com/results?search_query=Sentence%20Building%3A%20Putting%20Words%20in%20Order%20kindergarten%20educational",
         "topic": "Grammar: Sentence Structure",
+        "videoUrl": "https://www.youtube.com/watch?v=LBsQ-iYZXPI",
         "quiz": [
           {
             "q": "Which group of words is in the correct order to make a sentence?",
@@ -49803,6 +49805,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Simple Bar Graphs: Comparing Groups",
         "resourceUrl": "https://www.youtube.com/results?search_query=Simple%20Bar%20Graphs%3A%20Comparing%20Groups%20kindergarten%20educational",
         "topic": "Data Management",
+        "videoUrl": "https://www.youtube.com/watch?v=nDaKJBjZszQ",
         "quiz": [
           {
             "q": "In a bar graph, a taller bar usually means:",
@@ -49862,6 +49865,7 @@ const curriculum: DayContent[] = [
         "summary": "Kindergarten Science strand: a sea otter is a furry ocean mammal that floats on its back and uses rocks as tools to crack open shellfish for food.",
         "resourceLabel": "YouTube: Sea Otters: Ocean Animals That Use Tools",
         "resourceUrl": "https://www.youtube.com/results?search_query=Sea%20Otters%3A%20Ocean%20Animals%20That%20Use%20Tools%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=crM258UlVjA",
         "quiz": [
           {
             "q": "What does a sea otter often use as a tool?",
