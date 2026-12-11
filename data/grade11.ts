@@ -44679,6 +44679,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 English strand: a limerick is a five-line comic poem with a distinctive AABBA rhyme scheme and a bouncing anapestic rhythm, traditionally building toward a punchline or absurd twist in its final line, making it a compact form well suited to wordplay, exaggeration, and light satire.",
         "resourceLabel": "TVO Learn: Grade 11 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-english",
+        "videoUrl": "https://www.youtube.com/watch?v=lixkouTl8P8",
         "quiz": [
           {
             "q": "How many lines does a limerick have?",
@@ -44739,6 +44740,7 @@ const curriculum: DayContent[] = [
         "summary": "Students solve exponential equations using algebraic techniques such as rewriting terms with a common base, and factoring equations that are quadratic in form (using a substitution like y = a^x), without using logarithms.",
         "resourceLabel": "YouTube: Exponential Functions: Solving Exponential Equations Algebraically",
         "resourceUrl": "https://www.youtube.com/results?search_query=Exponential%20Functions%3A%20Solving%20Exponential%20Equations%20Algebraically%20grade%2011%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=kZDFsJtggjQ",
         "quiz": [
           {
             "q": "Solve 3^(2x) - 4(3^x) + 3 = 0 algebraically.",
@@ -44799,6 +44801,13 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Biology strand: an ecological footprint estimates the amount of biologically productive land and water a population requires to produce the resources it consumes and absorb the waste it generates, and comparing that footprint to the carrying capacity of the available land highlights whether current human resource use is sustainable over the long term.",
         "resourceLabel": "TVO Learn: Grade 11 Biology",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-biology",
+        "videoUrl": "https://www.youtube.com/watch?v=ozW7y-y6Ymw",
+        "videoUrls": [
+          {
+            "label": "What is an Ecological Footprint?",
+            "url": "https://www.youtube.com/watch?v=xEvOr2im3KY"
+          }
+        ],
         "quiz": [
           {
             "q": "What does an ecological footprint estimate?",
@@ -44858,6 +44867,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Chemistry strand: rust forms when iron reacts with oxygen and water in an electrochemical process, in which iron atoms lose electrons to become iron ions at one region of the metal surface while oxygen is reduced at another, and the resulting iron oxide product is a flaky, porous compound that fails to protect the underlying metal from further corrosion.",
         "resourceLabel": "TVO Learn: Grade 11 Chemistry",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-chemistry",
+        "videoUrl": "https://www.youtube.com/watch?v=q0CAfXV-YdY",
         "quiz": [
           {
             "q": "What two substances does iron react with to form rust?",

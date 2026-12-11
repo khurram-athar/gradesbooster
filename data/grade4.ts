@@ -46278,6 +46278,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Reading: How Word Choice Creates Mood",
         "resourceUrl": "https://www.youtube.com/results?search_query=Reading%3A%20How%20Word%20Choice%20Creates%20Mood%20grade%204%20educational",
         "topic": "Literary Devices & Analysis",
+        "videoUrl": "https://www.youtube.com/watch?v=oK2iWeNJ800",
         "quiz": [
           {
             "q": "Mood in a story refers to...",
@@ -46338,6 +46339,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Needs vs. Wants in Spending Decisions",
         "resourceUrl": "https://www.youtube.com/results?search_query=Needs%20vs.%20Wants%20in%20Spending%20Decisions%20grade%204%20educational",
         "topic": "Financial Literacy",
+        "videoUrl": "https://www.youtube.com/watch?v=A4YpnRYaRC0",
         "quiz": [
           {
             "q": "Which of the following is a NEED?",
@@ -46398,6 +46400,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Natural Resources: Using Earth's Materials Wisely",
         "resourceUrl": "https://www.youtube.com/results?search_query=Natural%20Resources%3A%20Using%20Earth%27s%20Materials%20Wisely%20grade%204%20educational",
         "topic": "Earth Systems",
+        "videoUrl": "https://www.youtube.com/watch?v=dsTgyb_ITtk",
         "quiz": [
           {
             "q": "What is a natural resource?",
@@ -46458,6 +46461,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Social Studies: Where Canada Gets Its Energy: Hydro, Oil, and Wind",
         "resourceUrl": "https://www.youtube.com/results?search_query=Social%20Studies%3A%20Where%20Canada%20Gets%20Its%20Energy%3A%20Hydro%2C%20Oil%2C%20and%20Wind%20grade%204%20educational",
         "topic": "Natural Resources & Industry",
+        "videoUrl": "https://www.youtube.com/watch?v=h8SzYEd6OyA",
         "quiz": [
           {
             "q": "What is hydroelectric power generated from?",

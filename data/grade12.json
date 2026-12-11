@@ -44524,6 +44524,7 @@
         "summary": "Grade 12 English strand: a rhetorical question is posed not to elicit a genuine answer but to make a point emphatically, drawing the audience into apparent agreement by implying that the answer is obvious, a device widely used across persuasive writing and oratory.",
         "resourceLabel": "TVO Learn: Grade 12 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-12-english",
+        "videoUrl": "https://www.youtube.com/watch?v=B7XamkYd_2w",
         "quiz": [
           {
             "q": "What is the primary purpose of a rhetorical question?",
@@ -44585,6 +44586,7 @@
         "resourceLabel": "YouTube: Solving Trigonometric Equations over a Given Interval",
         "resourceUrl": "https://www.youtube.com/results?search_query=Solving%20Trigonometric%20Equations%20over%20a%20Given%20Interval%20grade%2012%20educational",
         "topic": "Functions: Trigonometric",
+        "videoUrl": "https://www.youtube.com/watch?v=h7trDHjKCYc",
         "quiz": [
           {
             "q": "Solve 2sinx - 1 = 0 for 0 ≤ x < 2π.",
@@ -44644,6 +44646,7 @@
         "summary": "Grade 9 Math strand: the shortest distance from a point to a line in space can be found using vectors by constructing a vector from a known point on the line to the external point, then applying the cross product with the lines direction vector to calculate the perpendicular distance.",
         "resourceLabel": "YouTube: Geometry: The Distance from a Point to a Line Using Vectors",
         "resourceUrl": "https://www.youtube.com/results?search_query=Geometry%3A%20The%20Distance%20from%20a%20Point%20to%20a%20Line%20Using%20Vectors%20grade%2012%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=Uf_nDXzs2EA",
         "quiz": [
           {
             "q": "What does the shortest distance from a point to a line represent geometrically?",
@@ -44704,6 +44707,7 @@
         "summary": "Students learn that when a photon scatters off a loosely bound electron, both energy and momentum are conserved, causing the scattered photon to have a longer wavelength than the incident photon, a result explainable only by treating light as a particle. They apply the Compton shift equation to calculate the change in wavelength as a function of scattering angle.",
         "resourceLabel": "YouTube: The Compton Effect: Photon-Electron Scattering and Conservation of Momentum",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20Compton%20Effect%3A%20Photon-Electron%20Scattering%20and%20Conservation%20of%20Momentum%20grade%2012%20physics%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=3UgjB1RuXCI",
         "quiz": [
           {
             "q": "In the Compton effect, when a photon scatters off an electron, the scattered photon's wavelength compared to the incident photon's wavelength is:",

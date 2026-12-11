@@ -55195,6 +55195,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Language strand: chunking means breaking a long word into smaller parts, or syllables, to make it easier to read and sound out.",
         "resourceLabel": "YouTube: Chunking: Breaking Big Words into Smaller Parts",
         "resourceUrl": "https://www.youtube.com/results?search_query=Chunking%3A%20Breaking%20Big%20Words%20into%20Smaller%20Parts%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=D8VjQLAOUWk",
         "quiz": [
           {
             "q": "What does chunking a word mean?",
@@ -55278,6 +55279,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Comparison Subtraction: How Many More?",
         "resourceUrl": "https://www.youtube.com/results?search_query=Comparison%20Subtraction%3A%20How%20Many%20More%3F%20grade%201%20educational",
         "topic": "Addition & Subtraction",
+        "videoUrl": "https://www.youtube.com/watch?v=pKndauI1cjA",
         "quiz": [
           {
             "q": "Mia has 8 stickers and Leo has 5 stickers. How many more stickers does Mia have than Leo?",
@@ -55337,6 +55339,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Science strand: black bears are large forest mammals with a strong sense of smell that forage for berries, plants, and insects, and sleep through much of the winter.",
         "resourceLabel": "YouTube: Black Bears: Foragers of the Forest",
         "resourceUrl": "https://www.youtube.com/results?search_query=Black%20Bears%3A%20Foragers%20of%20the%20Forest%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=hDiKSdfyVTo",
         "quiz": [
           {
             "q": "Where do black bears mostly live?",

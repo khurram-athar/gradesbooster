@@ -44577,6 +44577,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 English strand: sentence combining joins two or more short, related sentences into a single, more sophisticated sentence using coordination strategies such as coordinating conjunctions, semicolons, or subordinating structures, improving flow and reducing choppy, repetitive writing.",
         "resourceLabel": "TVO Learn: Grade 10 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-english",
+        "videoUrl": "https://www.youtube.com/watch?v=GkVbD6mKP3w",
         "quiz": [
           {
             "q": "What does sentence combining do?",
@@ -44638,6 +44639,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Geometry: Similar Triangles in Scale Drawings and Maps",
         "resourceUrl": "https://www.youtube.com/results?search_query=Geometry%3A%20Similar%20Triangles%20in%20Scale%20Drawings%20and%20Maps%20grade%2010%20educational",
         "topic": "2D/3D Geometry & Shapes",
+        "videoUrl": "https://www.youtube.com/watch?v=6XpBX-7cDPE",
         "quiz": [
           {
             "q": "A scale drawing uses a scale of 1 cm : 4 m. If a wall measures 3 cm on the drawing, what is its actual length?",
@@ -44697,6 +44699,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 Science strand: many salmon species hatch in freshwater streams, migrate to the ocean to mature, and then return to the same freshwater stream where they hatched to spawn, a demanding life cycle known as the salmon run that plays a vital ecological role in many Canadian watersheds.",
         "resourceLabel": "TVO Learn: Grade 10 Science",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-science",
+        "videoUrl": "https://www.youtube.com/watch?v=hoijdbcNG1U",
         "quiz": [
           {
             "q": "Where do many salmon species hatch?",

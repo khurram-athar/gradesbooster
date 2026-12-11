@@ -44831,6 +44831,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Language strand: exposition is the opening stage of a plot that introduces the characters, setting, and initial situation, while rising action consists of the connected events that build tension and develop the central conflict on the way toward the storys climax.",
         "resourceLabel": "TVO Learn: Grade 9 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-english",
+        "videoUrl": "https://www.youtube.com/watch?v=DGuPCEVjOKA",
         "quiz": [
           {
             "q": "What does the exposition of a plot typically introduce?",
@@ -44892,6 +44893,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Scientific Notation: Reading and Writing Very Large and Small Numbers",
         "resourceUrl": "https://www.youtube.com/results?search_query=Scientific%20Notation%3A%20Reading%20and%20Writing%20Very%20Large%20and%20Small%20Numbers%20grade%209%20educational",
         "topic": "Number Sense",
+        "videoUrl": "https://www.youtube.com/watch?v=3MDrVMU_cc4",
         "quiz": [
           {
             "q": "Write 45,000,000 in scientific notation.",
@@ -44951,6 +44953,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Science strand: animal migration is the seasonal movement of a species between different regions, often to find food, breeding grounds, or more favourable climate conditions, and many migratory species navigate using cues such as the position of the sun, Earths magnetic field, or landmarks.",
         "resourceLabel": "TVO Learn: Grade 9 Science",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-science",
+        "videoUrl": "https://www.youtube.com/watch?v=Q-mMMpl_T80",
         "quiz": [
           {
             "q": "What is animal migration?",
@@ -45011,6 +45014,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Social Studies (Geography) strand: urban waterfront redevelopment transforms formerly industrial harbour, dock, or riverfront land into new residential, commercial, or public spaces, often revitalizing a citys economy while raising questions about affordability and access for long-time residents.",
         "resourceLabel": "TVO Learn: Grade 9 Geography",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-geography",
+        "videoUrl": "https://www.youtube.com/watch?v=n_2S7Mmmo8I",
         "quiz": [
           {
             "q": "What does urban waterfront redevelopment typically involve?",

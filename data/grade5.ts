@@ -45686,6 +45686,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 5 Language strand: oral storytelling traditions pass down stories, history, and values through spoken word rather than writing, often using repetition, rhythm, and voice to help engage listeners and preserve memory.",
         "resourceLabel": "TVO Learn: Grade 5 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-5-language",
+        "videoUrl": "https://www.youtube.com/watch?v=97_mjR92xNQ",
         "quiz": [
           {
             "q": "What defines an oral storytelling tradition?",
@@ -45746,6 +45747,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 5 Math strand: a perfect number is a whole number that equals the sum of its proper divisors, meaning all the numbers that divide it evenly except itself, such as 6, whose divisors 1, 2, and 3 add up to 6.",
         "resourceLabel": "TVO Learn: Grade 5 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-5-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=ZfKTD5lvToE",
         "quiz": [
           {
             "q": "What is a perfect number?",
@@ -45806,6 +45808,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 5 Science strand: water treatment removes harmful substances and organisms from water through steps such as filtration and disinfection, making it safe for people to drink.",
         "resourceLabel": "TVO Learn: Grade 5 Science and Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-5-science-and-technology",
+        "videoUrl": "https://www.youtube.com/watch?v=SYia4zqcE4g",
         "quiz": [
           {
             "q": "What is the main purpose of water treatment?",
@@ -45866,6 +45869,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: The Underground Railroad and Black Canadian History",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20Underground%20Railroad%20and%20Black%20Canadian%20History%20grade%205%20educational",
         "topic": "History: 19th Century Canada",
+        "videoUrl": "https://www.youtube.com/watch?v=4DfzMcemtXs",
         "quiz": [
           {
             "q": "What was the Underground Railroad?",

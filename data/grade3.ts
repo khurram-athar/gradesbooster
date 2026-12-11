@@ -47933,6 +47933,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Science: Gravity — Why Everything Falls Down",
         "resourceUrl": "https://www.youtube.com/results?search_query=Science%3A%20Gravity%20%E2%80%94%20Why%20Everything%20Falls%20Down%20grade%203%20educational",
         "topic": "Forces & Motion",
+        "videoUrl": "https://www.youtube.com/watch?v=H9YMgx5T9Sk",
         "quiz": [
           {
             "q": "Gravity is best described as a force that:",
@@ -47992,6 +47993,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 3 Social Studies strand: translators help people who speak different languages understand one another, supporting communication in Canadas many multilingual communities.",
         "resourceLabel": "TVO Learn: Grade 3 Social Studies",
         "resourceUrl": "https://tvolearn.com/pages/grade-3-social-studies",
+        "videoUrl": "https://www.youtube.com/watch?v=MUKQiqT7rSw",
         "quiz": [
           {
             "q": "What does a translator do?",

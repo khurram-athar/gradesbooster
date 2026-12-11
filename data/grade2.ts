@@ -53267,6 +53267,7 @@ const curriculum: DayContent[] = [
         "summary": "Kindergarten Language strand: the -ub word family shares the same ending sound, as in cub, rub, tub, and sub.",
         "resourceLabel": "YouTube: Word Families: -ub Words",
         "resourceUrl": "https://www.youtube.com/results?search_query=Word%20Families%3A%20-ub%20Words%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=CNPhvp2QoGQ",
         "quiz": [
           {
             "q": "Which word belongs to the -ub family?",
@@ -53352,6 +53353,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 2 Math strand: skip counting means counting forward by a number other than one, and skip counting by 6s, 7s, 8s, or 9s helps build a foundation for multiplication facts.",
         "resourceLabel": "YouTube: Number Sense: Skip Counting by 6s, 7s, 8s, and 9s",
         "resourceUrl": "https://www.youtube.com/results?search_query=Number%20Sense%3A%20Skip%20Counting%20by%206s%2C%207s%2C%208s%2C%20and%209s%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=deVYbxmDCvU",
         "quiz": [
           {
             "q": "What does skip counting mean?",
@@ -53412,6 +53414,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 2 Science strand: frogs and toads are both amphibians, but frogs usually have smooth, moist skin and long legs for jumping, while toads usually have dry, bumpy skin and shorter legs for hopping.",
         "resourceLabel": "YouTube: Frogs and Toads: Spotting the Differences",
         "resourceUrl": "https://www.youtube.com/results?search_query=Frogs%20and%20Toads%3A%20Spotting%20the%20Differences%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=K3oG6lyqZDI",
         "quiz": [
           {
             "q": "What type of animal are both frogs and toads?",
@@ -53472,6 +53475,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 2 Social Studies strand: a border crossing is an official place where people and goods travel between two countries, often with officers who check documents like passports.",
         "resourceLabel": "YouTube: Canadian Border Crossings: Moving Between Countries",
         "resourceUrl": "https://www.youtube.com/results?search_query=Canadian%20Border%20Crossings%3A%20Moving%20Between%20Countries%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=-WD4Ju4_58I",
         "quiz": [
           {
             "q": "What is a border crossing?",

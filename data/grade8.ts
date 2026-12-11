@@ -44737,6 +44737,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 8 Language strand: an epigraph is a short quotation or phrase placed at the beginning of a text, chapter, or section that can hint at a central theme, set a tone, or offer a lens through which to interpret what follows.",
         "resourceLabel": "TVO Learn: Grade 8 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-8-language",
+        "videoUrl": "https://www.youtube.com/watch?v=wJKibUWUib0",
         "quiz": [
           {
             "q": "What is an epigraph?",
@@ -44798,6 +44799,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Volume of Pyramids",
         "resourceUrl": "https://www.youtube.com/results?search_query=Volume%20of%20Pyramids%20grade%208%20educational",
         "topic": "Measurement: Perimeter & Area",
+        "videoUrl": "https://www.youtube.com/watch?v=JQD__LQTrYA",
         "quiz": [
           {
             "q": "A square pyramid has a base with area 36 cm² and a height of 9 cm. What is its volume?",
@@ -44858,6 +44860,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Types of Structures: Beams, Arches, and Suspension Designs",
         "resourceUrl": "https://www.youtube.com/results?search_query=Types%20of%20Structures%3A%20Beams%2C%20Arches%2C%20and%20Suspension%20Designs%20grade%208%20educational",
         "topic": "Structures, Materials & Engineering",
+        "videoUrl": "https://www.youtube.com/watch?v=Fv7gOdkN-Gk",
         "quiz": [
           {
             "q": "A beam structure, such as a simple flat bridge, mainly resists load by:",
@@ -44918,6 +44921,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: The London Conference of 1866",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20London%20Conference%20of%201866%20grade%208%20educational",
         "topic": "Confederation & Government Formation",
+        "videoUrl": "https://www.youtube.com/watch?v=YBBbaoVew4A",
         "quiz": [
           {
             "q": "The London Conference of 1866 was held in:",

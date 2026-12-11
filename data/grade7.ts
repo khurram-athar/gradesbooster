@@ -44809,6 +44809,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Language strand: a radio drama script tells a story using only dialogue, sound effects, and music, since there is no visual element, so writers must rely on descriptive dialogue and carefully chosen sound cues to help listeners imagine the setting and action.",
         "resourceLabel": "TVO Learn: Grade 7 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-language",
+        "videoUrl": "https://www.youtube.com/watch?v=TFKmaceuV5k",
         "quiz": [
           {
             "q": "What three elements does a radio drama primarily rely on to tell its story?",
@@ -44869,6 +44870,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Math strand: modular arithmetic involves counting in a cycle that wraps back to zero after reaching a fixed number called the modulus, much like a 12-hour clock wraps back to 1 after reaching 12, and this wrap-around pattern is written using the phrase mod, as in 15 mod 12 equals 3.",
         "resourceLabel": "TVO Learn: Grade 7 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=-zEcHLdABfo",
         "quiz": [
           {
             "q": "What is modular arithmetic based on?",
@@ -44929,6 +44931,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Science strand: a keystone species is a species that has a disproportionately large effect on its ecosystem relative to its population size, such that removing it can cause dramatic changes or even collapse in the structure of the entire ecosystem.",
         "resourceLabel": "TVO Learn: Grade 7 Science and Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-science-and-technology",
+        "videoUrl": "https://www.youtube.com/watch?v=JGcIp4YEKrc",
         "quiz": [
           {
             "q": "What is a keystone species?",
@@ -44989,6 +44992,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 4 Social Studies strand: ancient Carthage was a powerful trading city founded by the Phoenicians, known for its skilled sailors, extensive trade routes, and influence across the Mediterranean Sea.",
         "resourceLabel": "YouTube: Social Studies: Ancient Carthage and the Phoenician Traders",
         "resourceUrl": "https://www.youtube.com/results?search_query=Social%20Studies%3A%20Ancient%20Carthage%20and%20the%20Phoenician%20Traders%20grade%207%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=GCTtySnuJvA",
         "quiz": [
           {
             "q": "Who founded the ancient city of Carthage?",
