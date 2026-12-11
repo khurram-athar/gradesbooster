@@ -44007,6 +44007,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 12 English strand: an internet meme compresses a cultural reference, image, and short text into a highly shareable, rapidly mutating unit of communication, relying on shared context and irony to convey meaning far beyond what its brief surface content states directly.",
         "resourceLabel": "TVO Learn: Grade 12 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-12-english",
+        "videoUrl": "https://www.youtube.com/watch?v=EUhBS-i_dXI",
         "quiz": [
           {
             "q": "What elements does an internet meme typically compress into a single unit?",
@@ -44066,6 +44067,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 12 Advanced Functions strand: the Monty Hall problem is a classic probability puzzle in which a contestant chooses one of three doors, one door is revealed to be empty, and switching to the remaining unopened door counterintuitively doubles the contestants probability of winning, illustrating how new information changes conditional probability.",
         "resourceLabel": "TVO Learn: Grade 12 Advanced Functions",
         "resourceUrl": "https://tvolearn.com/pages/grade-12-advanced-functions",
+        "videoUrl": "https://www.youtube.com/watch?v=i7OY7CZUdIY",
         "quiz": [
           {
             "q": "In the classic setup of the Monty Hall problem, how many doors does a contestant initially choose from?",
@@ -44126,6 +44128,7 @@ const curriculum: DayContent[] = [
         "summary": "This lesson solves related-rates problems involving more than one changing quantity, such as expanding shapes and moving objects, by differentiating an equation connecting the variables with respect to time.",
         "resourceLabel": "YouTube: Related Rates: Applied Problems with Multiple Variables",
         "resourceUrl": "https://www.youtube.com/results?search_query=Related%20Rates%3A%20Applied%20Problems%20with%20Multiple%20Variables%20grade%2012%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=wV59XWLmv0c",
         "quiz": [
           {
             "q": "A spherical balloon's volume increases at 100 cm³/s. Using V = (4/3)πr³, find dr/dt when r = 5 cm.",

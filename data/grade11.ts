@@ -44353,6 +44353,13 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Chemistry strand: a chemical sensor converts the presence or concentration of a target substance into a measurable signal, so a pH sensor typically measures the voltage generated across a special glass membrane sensitive to hydrogen ion concentration, while a gas sensor may rely on a chemical reaction at its surface that changes electrical resistance in the presence of a specific gas.",
         "resourceLabel": "TVO Learn: Grade 11 Chemistry",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-chemistry",
+        "videoUrl": "https://www.youtube.com/watch?v=aIn4D2QXUy4",
+        "videoUrls": [
+          {
+            "label": "How MQ2 Gas Sensor Works",
+            "url": "https://www.youtube.com/watch?v=SqONrFwa4PA"
+          }
+        ],
         "quiz": [
           {
             "q": "What does a chemical sensor convert the presence of a target substance into?",
