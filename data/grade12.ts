@@ -44268,6 +44268,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 12 English strand: kitchen sink realism is a mid-twentieth-century British dramatic movement that staged the everyday domestic lives of working-class characters in gritty, unglamorous detail, closely associated with a group of writers dubbed the angry young men for their frustration with established social convention.",
         "resourceLabel": "TVO Learn: Grade 12 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-12-english",
+        "videoUrl": "https://www.youtube.com/watch?v=JqNx0-j3dxM",
         "quiz": [
           {
             "q": "What kind of setting and characters does kitchen sink realism typically depict?",
@@ -44328,6 +44329,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Double Angle Formulas",
         "resourceUrl": "https://www.youtube.com/results?search_query=Double%20Angle%20Formulas%20grade%2012%20educational",
         "topic": "Functions: Trigonometric",
+        "videoUrl": "https://www.youtube.com/watch?v=f-kGtZlUpX4",
         "quiz": [
           {
             "q": "Which is the standard double angle formula for sin(2θ)?",
@@ -44458,6 +44460,7 @@ const curriculum: DayContent[] = [
         "summary": "Students are introduced to the wave function ψ as the central mathematical object of quantum mechanics, and to the Born interpretation that |ψ|² gives the probability density of finding a particle at a given location. The lesson covers normalization, the role of the time-dependent Schrödinger equation in evolving ψ, and the concept of wave function collapse upon measurement. This bridges classical wave ideas to the probabilistic nature of quantum theory.",
         "resourceLabel": "YouTube: The Wave Function and Probability in Quantum Mechanics",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20Wave%20Function%20and%20Probability%20in%20Quantum%20Mechanics%20grade%2012%20physics%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=OFwskHrtYQ4",
         "quiz": [
           {
             "q": "According to the Born interpretation, the physical significance of the wave function ψ(x) is that:",

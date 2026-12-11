@@ -44425,6 +44425,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 English strand: a campus novel is set within the enclosed world of a college or university, often using the tension between intellectual ambition and personal or institutional politics to satirize academic life, following students or faculty as they navigate rivalry, status, and the pressure to succeed within that self-contained community.",
         "resourceLabel": "TVO Learn: Grade 11 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-english",
+        "videoUrl": "https://www.youtube.com/watch?v=GslWYXOS9Sc",
         "quiz": [
           {
             "q": "Where is a campus novel typically set?",
@@ -44485,6 +44486,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Functions: Composition of Functions",
         "resourceUrl": "https://www.youtube.com/results?search_query=Functions%3A%20Composition%20of%20Functions%20grade%2011%20educational",
         "topic": "Functions: General/Intro",
+        "videoUrl": "https://www.youtube.com/watch?v=lSRehCwoxs8",
         "quiz": [
           {
             "q": "If f(x) = x + 3 and g(x) = 2x, what is f(g(2))?",
@@ -44544,6 +44546,13 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Biology strand: a genomic library is a collection of DNA fragments from an organisms entire genome, each fragment inserted into a separate vector such as a plasmid and introduced into host bacteria, so that as the bacteria multiply they produce many identical copies of each fragment, preserving the complete genome in a form that researchers can search and retrieve piece by piece.",
         "resourceLabel": "TVO Learn: Grade 11 Biology",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-biology",
+        "videoUrl": "https://www.youtube.com/watch?v=srqqt5LSD5c",
+        "videoUrls": [
+          {
+            "label": "DNA Cloning and Recombinant DNA",
+            "url": "https://www.youtube.com/watch?v=5ffl-0OYVQU"
+          }
+        ],
         "quiz": [
           {
             "q": "What is a genomic library?",
@@ -44604,6 +44613,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Chemistry strand: enzymes are biological catalysts that speed up specific reactions inside living cells by lowering activation energy through a precisely shaped active site, and comparing them with industrial catalysts such as those used in the Haber process highlights how enzymes achieve remarkable specificity and efficiency at the mild temperatures and pressures found in living organisms.",
         "resourceLabel": "TVO Learn: Grade 11 Chemistry",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-chemistry",
+        "videoUrl": "https://www.youtube.com/watch?v=5Tw9Yp-YuVU",
         "quiz": [
           {
             "q": "What are enzymes classified as?",

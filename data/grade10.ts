@@ -44329,6 +44329,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 English strand: film editing shapes how a story is told by determining the order, pacing, and juxtaposition of shots, and montage is a specific editing technique that assembles a rapid sequence of images to condense time, build emotion, or suggest a relationship between ideas.",
         "resourceLabel": "TVO Learn: Grade 10 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-english",
+        "videoUrl": "https://www.youtube.com/watch?v=-ebgV__D3Oc",
         "quiz": [
           {
             "q": "What does film editing shape?",
@@ -44390,6 +44391,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Geometry: Similar Triangles and Proportional Sides",
         "resourceUrl": "https://www.youtube.com/results?search_query=Geometry%3A%20Similar%20Triangles%20and%20Proportional%20Sides%20grade%2010%20educational",
         "topic": "2D/3D Geometry & Shapes",
+        "videoUrl": "https://www.youtube.com/watch?v=DZL3MyEV3-k",
         "quiz": [
           {
             "q": "Triangle ABC is similar to triangle DEF, with AB corresponding to DE. If AB = 6, DE = 9, and BC = 8, what is EF?",
@@ -44449,6 +44451,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 Science strand: a river delta forms where a river slows and deposits sediment as it enters a larger body of water such as a lake or ocean, building a fan-shaped or branching landform over time and creating fertile, biologically productive habitats at the rivers mouth.",
         "resourceLabel": "TVO Learn: Grade 10 Science",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-science",
+        "videoUrl": "https://www.youtube.com/watch?v=A47ythEcz74",
         "quiz": [
           {
             "q": "Where does a river delta typically form?",
@@ -44508,6 +44511,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 History strand: the Great Flag Debate was a lengthy and often contentious parliamentary dispute in 1964 over adopting a new, distinctly Canadian national flag to replace the Red Ensign, resolved when the maple leaf design proposed by Lester Pearson was adopted, with the new flag raised for the first time in February 1965.",
         "resourceLabel": "TVO Learn: Grade 10 History",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-history",
+        "videoUrl": "https://www.youtube.com/watch?v=vcV9oi0fhwM",
         "quiz": [
           {
             "q": "What was the Great Flag Debate about?",

@@ -47714,6 +47714,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 3 Social Studies strand: lighthouse keepers historically maintained lights along Canadas coastlines to warn ships of dangerous rocks and guide them safely into harbour.",
         "resourceLabel": "TVO Learn: Grade 3 Social Studies",
         "resourceUrl": "https://tvolearn.com/pages/grade-3-social-studies",
+        "videoUrl": "https://www.youtube.com/watch?v=072wpvM7aS8",
         "quiz": [
           {
             "q": "What was a lighthouse keeper job?",
