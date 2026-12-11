@@ -55592,6 +55592,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn to use the greater than (>) and less than (<) symbols to compare two numbers, building on earlier comparison language with formal math notation.",
         "resourceLabel": "YouTube: Using the Symbols > and < to Compare Numbers",
         "resourceUrl": "https://www.youtube.com/results?search_query=Using%20the%20Symbols%20%3E%20and%20%3C%20to%20Compare%20Numbers%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=tFNoEHnxPvM",
         "topic": "Number Sense",
         "quiz": [
           {

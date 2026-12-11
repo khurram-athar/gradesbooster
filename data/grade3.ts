@@ -48200,6 +48200,7 @@ const curriculum: DayContent[] = [
         "summary": "Students examine samples of sandy, silty, and clay soil under a magnifier, comparing particle size and texture to understand how soils differ from one another.",
         "resourceLabel": "YouTube: Science: Types of Soil — Comparing Sand, Silt, and Clay",
         "resourceUrl": "https://www.youtube.com/results?search_query=Science%3A%20Types%20of%20Soil%20%E2%80%94%20Comparing%20Sand%2C%20Silt%2C%20and%20Clay%20grade%203%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=G0JcVe_-yu0",
         "topic": "Earth Materials & Land (Basic)",
         "quiz": [
           {

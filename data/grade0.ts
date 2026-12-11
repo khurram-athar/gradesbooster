@@ -50348,6 +50348,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn to identify and name Canadian penny, nickel, and dime coins, noticing differences in their color and size.",
         "resourceLabel": "YouTube: Money: Recognizing the Penny, Nickel, and Dime",
         "resourceUrl": "https://www.youtube.com/results?search_query=Money%3A%20Recognizing%20the%20Penny%2C%20Nickel%2C%20and%20Dime%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=MhBzx2G2d1U",
         "topic": "Time & Money",
         "quiz": [
           {
@@ -50408,6 +50409,7 @@ const curriculum: DayContent[] = [
         "summary": "Kindergarten Science strand: a firefly is a small flying insect that makes its own light using a special part of its body, glowing to attract other fireflies at night.",
         "resourceLabel": "YouTube: Fireflies: Bugs That Glow in the Dark",
         "resourceUrl": "https://www.youtube.com/results?search_query=Fireflies%3A%20Bugs%20That%20Glow%20in%20the%20Dark%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=Y7RI1qjB2r8",
         "quiz": [
           {
             "q": "What is special about a firefly?",

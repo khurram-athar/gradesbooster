@@ -53660,6 +53660,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 2 Science strand: a wedge is a simple machine shaped like a triangle used to cut or split things apart, and a screw is a simple machine made of an inclined plane wrapped around a pole, used to hold things together.",
         "resourceLabel": "YouTube: Wedges and Screws: Simple Machines That Cut and Hold",
         "resourceUrl": "https://www.youtube.com/results?search_query=Wedges%20and%20Screws%3A%20Simple%20Machines%20That%20Cut%20and%20Hold%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=tk9iUjMEnaY",
         "quiz": [
           {
             "q": "What shape is a wedge?",
