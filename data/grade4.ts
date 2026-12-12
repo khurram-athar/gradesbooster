@@ -23000,7 +23000,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 4 Social Studies strand: Canadian currency has changed over time, from early trade using items like fur pelts, to coins and paper bills, to today’s polymer bank notes.",
         "resourceLabel": "TVO Learn: Grade 4 Social Studies",
         "resourceUrl": "https://tvolearn.com/pages/grade-4-social-studies",
-        "videoUrl": "https://www.youtube.com/watch?v=oHEF5CGlCkU",
+        "videoUrl": "https://www.youtube.com/watch?v=pzhBY3F_3Sg",
         "quiz": [
           {
             "q": "Name one early form of trade used before coins existed, such as fur pelts.",
@@ -32376,7 +32376,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 4 Science strand: humans perceive the world through five senses -- sight, hearing, smell, taste, and touch -- each detected by a specialized sensory organ.",
         "resourceLabel": "TVO Learn: Grade 4 Science and Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-4-science-and-technology",
-        "videoUrl": "https://www.youtube.com/watch?v=LSOvevsM3aY",
+        "videoUrl": "https://www.youtube.com/watch?v=q1xNuU7gaAQ",
         "quiz": [
           {
             "q": "How many main senses do humans have?",
@@ -33262,7 +33262,7 @@ const curriculum: DayContent[] = [
             "answer": 1
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=qqQxa68XQcc"
+        "videoUrl": "https://www.youtube.com/watch?v=oSSIBM1nEsE"
       }
     ]
   },

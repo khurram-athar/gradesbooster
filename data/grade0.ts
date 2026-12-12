@@ -21018,7 +21018,7 @@ const curriculum: DayContent[] = [
             "answer": 1
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=RY9kFJ55uno"
+        "videoUrl": "https://www.youtube.com/watch?v=aVUXV5LG5O4"
       },
       {
         "subject": "SocialStudies",

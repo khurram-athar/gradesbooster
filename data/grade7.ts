@@ -13013,7 +13013,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Social Studies strand: Canada’s immigration policy has changed significantly over time, shifting from restrictive and discriminatory practices to a points-based system aimed at welcoming diverse newcomers.",
         "resourceLabel": "TVO Learn: Grade 7 Social Studies",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-social-studies",
-        "videoUrl": "https://www.youtube.com/watch?v=KY4eYH3Uer0",
+        "videoUrl": "https://www.youtube.com/watch?v=cX02bJ1pyw4",
         "quiz": [
           {
             "q": "Canada’s early immigration policies were often ___.",
@@ -14650,7 +14650,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Math strand: adding or subtracting polynomials involves combining like terms while keeping unlike terms separate.",
         "resourceLabel": "TVO Learn: Grade 7 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-mathematics",
-        "videoUrl": "https://www.youtube.com/watch?v=zB16KWrb1KU",
+        "videoUrl": "https://www.youtube.com/watch?v=nJPPYdkU35E",
         "quiz": [
           {
             "q": "To add polynomials, you ___.",
@@ -34197,7 +34197,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Language strand: reported speech restates what someone said without using their exact words in quotation marks, often shifting the verb tense and changing pronouns to fit the perspective of the person reporting it.",
         "resourceLabel": "TVO Learn: Grade 7 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-language",
-        "videoUrl": "https://www.youtube.com/watch?v=cW3pdeTYFZc",
+        "videoUrl": "https://www.youtube.com/watch?v=eplQBhE0-Hg",
         "quiz": [
           {
             "q": "What is reported speech?",

@@ -22358,7 +22358,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 8 Science strand: batteries store chemical energy and convert it into electrical energy through a chemical reaction between two different materials, called electrodes, separated by an electrolyte.",
         "resourceLabel": "TVO Learn: Grade 8 Science and Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-8-science-and-technology",
-        "videoUrl": "https://www.youtube.com/watch?v=PXNKkcB0pI4",
+        "videoUrl": "https://www.youtube.com/watch?v=9OVtk6G2TnQ",
         "quiz": [
           {
             "q": "What type of energy do batteries store?",

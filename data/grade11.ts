@@ -14200,7 +14200,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Chemistry strand: electroplating uses an electrolytic cell to coat an object with a thin layer of metal, a process closely related to methods like cathodic protection that are used to prevent corrosion in structures such as pipelines and ships.",
         "resourceLabel": "TVO Learn: Grade 11 Chemistry",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-chemistry",
-        "videoUrl": "https://www.youtube.com/watch?v=PQS_xFG7lpw",
+        "videoUrl": "https://www.youtube.com/watch?v=i1DQVUcOE3c",
         "quiz": [
           {
             "q": "Electroplating uses an electrolytic cell to ___.",
@@ -14985,7 +14985,7 @@ const curriculum: DayContent[] = [
           },
           {
             "label": "Applied Chemistry",
-            "url": "https://www.youtube.com/watch?v=PQS_xFG7lpw"
+            "url": "https://www.youtube.com/watch?v=i1DQVUcOE3c"
           }
         ],
         "quiz": [
@@ -18526,7 +18526,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Biology strand: a keystone species has a disproportionately large effect on its ecosystem relative to its abundance, and removing it can trigger a trophic cascade, a chain reaction of population changes that ripples through multiple feeding levels of the food web.",
         "resourceLabel": "YouTube: Ecology: Keystone Species and Trophic Cascades",
         "resourceUrl": "https://www.youtube.com/results?search_query=Ecology%3A%20Keystone%20Species%20and%20Trophic%20Cascades%20grade%2011%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=hRGg5it5FMI",
+        "videoUrl": "https://www.youtube.com/watch?v=EoIwD6aiMWo",
         "quiz": [
           {
             "q": "A keystone species is best described as a species that has ___.",
@@ -20061,7 +20061,7 @@ const curriculum: DayContent[] = [
           },
           {
             "label": "Ecology: Keystone Species and Trophic Cascades",
-            "url": "https://www.youtube.com/watch?v=hRGg5it5FMI"
+            "url": "https://www.youtube.com/watch?v=EoIwD6aiMWo"
           }
         ],
         "quiz": [
