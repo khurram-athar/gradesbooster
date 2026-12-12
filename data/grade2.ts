@@ -53541,6 +53541,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 2 Language strand: a trigraph is three letters that work together to make one sound, such as tch in catch and dge in bridge.",
         "resourceLabel": "YouTube: Trigraphs: The Sounds of tch and dge",
         "resourceUrl": "https://www.youtube.com/results?search_query=Trigraphs%3A%20The%20Sounds%20of%20tch%20and%20dge%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=_514taz2auE",
         "quiz": [
           {
             "q": "What is a trigraph?",
@@ -53600,6 +53601,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 2 Math strand: a Carroll diagram sorts objects into a grid based on two different attributes, showing whether each object does or does not have each attribute.",
         "resourceLabel": "YouTube: Data: Sorting Objects with a Carroll Diagram",
         "resourceUrl": "https://www.youtube.com/results?search_query=Data%3A%20Sorting%20Objects%20with%20a%20Carroll%20Diagram%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=WSB7AbLPomw",
         "quiz": [
           {
             "q": "What does a Carroll diagram help you do?",
@@ -53721,6 +53723,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 2 Social Studies strand: the Royal Canadian Mint is the organization responsible for producing all of Canadas coins, using metal, machines, and careful designs.",
         "resourceLabel": "YouTube: The Royal Canadian Mint: Where Our Coins Are Made",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20Royal%20Canadian%20Mint%3A%20Where%20Our%20Coins%20Are%20Made%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=vOfAlAWMuy8",
         "quiz": [
           {
             "q": "What does the Royal Canadian Mint produce?",

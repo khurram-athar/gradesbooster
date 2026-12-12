@@ -45141,6 +45141,7 @@ const curriculum: DayContent[] = [
         "summary": "Students use simple pseudocode and loop structures to generate and describe numeric patterns, connecting the idea of iteration to arithmetic sequences studied in math class.",
         "resourceLabel": "YouTube: Introduction to Coding for Math: Using Loops to Generate Number Patterns",
         "resourceUrl": "https://www.youtube.com/results?search_query=Introduction%20to%20Coding%20for%20Math%3A%20Using%20Loops%20to%20Generate%20Number%20Patterns%20grade%209%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=Bi02U4AwxOU",
         "topic": "Mathematical Modelling & Coding",
         "quiz": [
           {
@@ -45201,6 +45202,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Science strand: light pollution is excessive or misdirected artificial light, especially from urban areas at night, that can disrupt the natural behaviours of nocturnal animals, interfere with bird migration, and reduce the visibility of stars in the night sky.",
         "resourceLabel": "TVO Learn: Grade 9 Science",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-science",
+        "videoUrl": "https://www.youtube.com/watch?v=8gE6wLi5y_w",
         "quiz": [
           {
             "q": "What is light pollution?",

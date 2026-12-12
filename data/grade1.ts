@@ -55509,6 +55509,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Language strand: revising means rereading our writing and making changes to add details, fix confusing parts, or use stronger words, so our writing is clearer for readers.",
         "resourceLabel": "YouTube: Revising: Making Our Writing Even Better",
         "resourceUrl": "https://www.youtube.com/results?search_query=Revising%3A%20Making%20Our%20Writing%20Even%20Better%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=jg1XEz_1pVU",
         "quiz": [
           {
             "q": "What does revising mean?",
@@ -55653,6 +55654,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Science strand: deer are graceful mammals with slender legs that live in forests and fields, eating plants and grasses, and some males grow antlers each year.",
         "resourceLabel": "YouTube: Deer: Graceful Animals of the Forest",
         "resourceUrl": "https://www.youtube.com/results?search_query=Deer%3A%20Graceful%20Animals%20of%20the%20Forest%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=4LXVQnZKl6Y",
         "quiz": [
           {
             "q": "Where do deer usually live?",
@@ -55735,6 +55737,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Social Studies strand: Halloween is an October holiday when many families dress in costumes and visit neighbours for treats, while also following safety rules like staying with an adult and using flashlights.",
         "resourceLabel": "YouTube: Halloween: Community Safety and Fun",
         "resourceUrl": "https://www.youtube.com/results?search_query=Halloween%3A%20Community%20Safety%20and%20Fun%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=JBsGw5KYFlE",
         "quiz": [
           {
             "q": "In which month is Halloween celebrated?",

@@ -44775,6 +44775,7 @@ const curriculum: DayContent[] = [
         "summary": "Teaches the precis as a distinct form of summary writing that preserves a source text's structure and reasoning, not just its content, and gives students practice compressing dense academic or opinion writing into a fraction of its original length while staying faithful to the author's argument.",
         "resourceLabel": "YouTube: Writing: The Precis -- Condensing Argument Without Losing Its Logic",
         "resourceUrl": "https://www.youtube.com/results?search_query=Writing%3A%20The%20Precis%20--%20Condensing%20Argument%20Without%20Losing%20Its%20Logic%20grade%2012%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=tS0c6Ixteao",
         "topic": "Writing: Process & Editing",
         "quiz": [
           {
@@ -44835,6 +44836,7 @@ const curriculum: DayContent[] = [
         "summary": "Students define the reciprocal trigonometric functions secant, cosecant, and cotangent in terms of sine, cosine, and tangent, evaluate them at special angles, and determine their domains based on where the reciprocal is undefined.",
         "resourceLabel": "YouTube: Reciprocal Trigonometric Functions: Secant, Cosecant, Cotangent",
         "resourceUrl": "https://www.youtube.com/results?search_query=Reciprocal%20Trigonometric%20Functions%3A%20Secant%2C%20Cosecant%2C%20Cotangent%20grade%2012%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=fKQJP_QKAcE",
         "topic": "Functions: Trigonometric",
         "quiz": [
           {
@@ -44955,6 +44957,7 @@ const curriculum: DayContent[] = [
         "summary": "This lesson recreates Robert Millikan's famous oil-drop experiment, in which charged oil droplets are suspended by balancing gravity against an electric force between charged plates. Students learn to apply mg = qE to determine the charge on a drop and understand how Millikan's measurements revealed that electric charge is quantized in multiples of the elementary charge e. The experiment's careful handling of buoyancy corrections is also discussed.",
         "resourceLabel": "YouTube: The Millikan Experiment: Balancing Gravity and Electric Force",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20Millikan%20Experiment%3A%20Balancing%20Gravity%20and%20Electric%20Force%20grade%2012%20physics%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=nwnjYERS66U",
         "quiz": [
           {
             "q": "In the Millikan oil-drop experiment, a charged oil drop is held stationary between charged plates when:",

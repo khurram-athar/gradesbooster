@@ -46527,6 +46527,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 4 Language strand: its and its are commonly confused homophones, where its shows possession and its is a short form of it is or it has.",
         "resourceLabel": "TVO Learn: Grade 4 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-4-language",
+        "videoUrl": "https://www.youtube.com/watch?v=M1gUGL1ejyA",
         "quiz": [
           {
             "q": "Which word shows possession, meaning belonging to it?",
@@ -46587,6 +46588,7 @@ const curriculum: DayContent[] = [
         "summary": "Students compare two related sets of data by calculating and interpreting their range and mode, deciding what these measures reveal about spread and typical values.",
         "resourceLabel": "YouTube: Comparing Data Sets Using Range and Mode",
         "resourceUrl": "https://www.youtube.com/results?search_query=Comparing%20Data%20Sets%20Using%20Range%20and%20Mode%20grade%204%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=e3uY2LraXts",
         "topic": "Statistics & Data",
         "quiz": [
           {
@@ -46647,6 +46649,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 4 Science strand: examining a specific local marsh in detail builds on the general concept of wetlands, showing how plants such as cattails and animals such as herons rely on the shallow water and rich soil found there.",
         "resourceLabel": "TVO Learn: Grade 4 Science and Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-4-science-and-technology",
+        "videoUrl": "https://www.youtube.com/watch?v=IVqPLZpZOSg",
         "quiz": [
           {
             "q": "What kind of plant commonly grows in a marsh?",
@@ -46707,6 +46710,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 4 Social Studies strand: laws in Canada exist at the federal, provincial, and municipal levels, with each level of government responsible for different areas, from national laws down to local community bylaws.",
         "resourceLabel": "TVO Learn: Grade 4 Social Studies",
         "resourceUrl": "https://tvolearn.com/pages/grade-4-social-studies",
+        "videoUrl": "https://www.youtube.com/watch?v=uwcMDuSGym4",
         "quiz": [
           {
             "q": "Which level of government creates laws for the entire country?",

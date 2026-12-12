@@ -45058,6 +45058,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Language strand: understatement deliberately makes something seem less important or smaller than it really is, often for ironic or humorous effect, while hyperbole is an extreme exaggeration used for emphasis, and skilled writers use both devices to shape how a reader reacts to an idea.",
         "resourceLabel": "TVO Learn: Grade 7 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-language",
+        "videoUrl": "https://www.youtube.com/watch?v=6BI0UU0lxik",
         "quiz": [
           {
             "q": "What is understatement?",
@@ -45118,6 +45119,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 5 Math strand: similar triangles have the same shape but may differ in size, with corresponding sides that are proportional, or in the same ratio, to each other.",
         "resourceLabel": "YouTube: Geometry: Similar Triangles and Proportional Sides",
         "resourceUrl": "https://www.youtube.com/results?search_query=Geometry%3A%20Similar%20Triangles%20and%20Proportional%20Sides%20grade%207%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=YiFwvAFk-xs",
         "quiz": [
           {
             "q": "What does it mean for two triangles to be similar?",
@@ -45178,6 +45180,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Science strand: karst landscapes form when slightly acidic water gradually dissolves soluble bedrock such as limestone, creating underground caves, and when a cave roof becomes too weak to support the ground above, the surface can suddenly collapse, forming a sinkhole.",
         "resourceLabel": "TVO Learn: Grade 7 Science and Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-science-and-technology",
+        "videoUrl": "https://www.youtube.com/watch?v=XMgattdqc_I",
         "quiz": [
           {
             "q": "What type of bedrock is commonly associated with the formation of karst landscapes?",
