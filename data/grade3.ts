@@ -48327,6 +48327,7 @@ const curriculum: DayContent[] = [
         "summary": "Kindergarten Language strand: the -ay word family shares the same ending sound, as in day, play, way, and say.",
         "resourceLabel": "YouTube: Word Families: -ay Words",
         "resourceUrl": "https://www.youtube.com/results?search_query=Word%20Families%3A%20-ay%20Words%20grade%203%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=oz9p2sK11gQ",
         "quiz": [
           {
             "q": "Which word belongs to the -ay family?",
@@ -48485,6 +48486,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn how wind, water, ice, and plant roots slowly break large rocks into smaller and smaller pieces over long periods of time, eventually forming soil.",
         "resourceLabel": "YouTube: Science: How Soil Forms — Weathering Breaks Down Rock",
         "resourceUrl": "https://www.youtube.com/results?search_query=Science%3A%20How%20Soil%20Forms%20%E2%80%94%20Weathering%20Breaks%20Down%20Rock%20grade%203%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=mQAOe-0vxdc",
         "topic": "Earth Materials & Land (Basic)",
         "quiz": [
           {

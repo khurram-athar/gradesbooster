@@ -50634,6 +50634,7 @@ const curriculum: DayContent[] = [
         "summary": "Children learn to name and describe the four seasons of the year, spring, summer, fall, and winter, and how they repeat in a yearly pattern.",
         "resourceLabel": "YouTube: Seasons: The Four Seasons of the Year",
         "resourceUrl": "https://www.youtube.com/results?search_query=Seasons%3A%20The%20Four%20Seasons%20of%20the%20Year%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=TBLFMXU8FLI",
         "topic": "Time & Money",
         "quiz": [
           {
@@ -50774,6 +50775,7 @@ const curriculum: DayContent[] = [
         "summary": "Connects seasonal weather changes to how community members dress and prepare, from winter coats to summer sun hats, to stay safe and comfortable.",
         "resourceLabel": "YouTube: Weather and Community: Dressing for the Seasons",
         "resourceUrl": "https://www.youtube.com/results?search_query=Weather%20and%20Community%3A%20Dressing%20for%20the%20Seasons%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=7cCy2xHdzGk",
         "topic": "World Geography & Cultures",
         "quiz": [
           {

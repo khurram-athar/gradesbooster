@@ -45150,6 +45150,7 @@ const curriculum: DayContent[] = [
         "summary": "Students calculate the surface area of square-based pyramids and cones using base area and lateral (slant) surface area formulas.",
         "resourceLabel": "YouTube: Measurement: Surface Area of Pyramids and Cones",
         "resourceUrl": "https://www.youtube.com/results?search_query=Measurement%3A%20Surface%20Area%20of%20Pyramids%20and%20Cones%20grade%2010%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=YsvKutwQtnU",
         "topic": "2D/3D Geometry & Shapes",
         "quiz": [
           {

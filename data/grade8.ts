@@ -45310,6 +45310,7 @@ const curriculum: DayContent[] = [
         "summary": "Students perform and describe translations (slides) and reflections (flips) of shapes on the coordinate plane, using coordinate rules to find the image points.",
         "resourceLabel": "YouTube: Transformations on the Coordinate Plane: Translations and Reflections",
         "resourceUrl": "https://www.youtube.com/results?search_query=Transformations%20on%20the%20Coordinate%20Plane%3A%20Translations%20and%20Reflections%20grade%208%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=XiAoUDfrar0",
         "topic": "2D/3D Geometry & Shapes",
         "quiz": [
           {
@@ -45444,6 +45445,7 @@ const curriculum: DayContent[] = [
         "summary": "Students examine the 1874 March West, in which the newly formed North-West Mounted Police travelled overland from Manitoba to what is now Alberta to establish law and order and assert Canadian authority in the region.",
         "resourceLabel": "YouTube: The North-West Mounted Police March West of 1874",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20North-West%20Mounted%20Police%20March%20West%20of%201874%20grade%208%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=vcS2eNJaC3Q",
         "topic": "Government & Civics",
         "quiz": [
           {

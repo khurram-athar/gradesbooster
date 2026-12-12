@@ -45388,6 +45388,7 @@ const curriculum: DayContent[] = [
         "summary": "Students design and interpret flowcharts that break multi-step mathematical procedures into clear, ordered steps, reinforcing algorithmic thinking used throughout the course.",
         "resourceLabel": "YouTube: Using Flowcharts and Algorithms to Solve Multi-Step Problems",
         "resourceUrl": "https://www.youtube.com/results?search_query=Using%20Flowcharts%20and%20Algorithms%20to%20Solve%20Multi-Step%20Problems%20grade%209%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=PdD1FIYFdTg",
         "topic": "Mathematical Modelling & Coding",
         "quiz": [
           {
@@ -45448,6 +45449,7 @@ const curriculum: DayContent[] = [
         "summary": "Students explain how gravitational force keeps planets, moons, and satellites in orbit, and explore the relationship between orbital distance and orbital speed.",
         "resourceLabel": "YouTube: Gravity and Orbital Motion",
         "resourceUrl": "https://www.youtube.com/results?search_query=Gravity%20and%20Orbital%20Motion%20grade%209%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=zPHnZFoiO0E",
         "topic": "Space & Astronomy",
         "quiz": [
           {

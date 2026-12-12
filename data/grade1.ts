@@ -55904,6 +55904,7 @@ const curriculum: DayContent[] = [
         "summary": "Students practice counting backwards by ones starting from twenty down to zero, strengthening number order and preparing for subtraction strategies.",
         "resourceLabel": "YouTube: Counting Backwards from Twenty",
         "resourceUrl": "https://www.youtube.com/results?search_query=Counting%20Backwards%20from%20Twenty%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=8TIjoLW5oRw",
         "topic": "Number Sense",
         "quiz": [
           {

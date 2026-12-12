@@ -45554,6 +45554,7 @@ const curriculum: DayContent[] = [
         "summary": "Students explore distinctive elements of Métis culture, including the woven Métis sash and lively fiddle music and jigging, and discuss how these traditions reflect the Métis Nation's mixed First Nations and European heritage.",
         "resourceLabel": "YouTube: Métis Culture: The Sash and the Fiddle",
         "resourceUrl": "https://www.youtube.com/results?search_query=M%C3%A9tis%20Culture%3A%20The%20Sash%20and%20the%20Fiddle%20grade%206%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=g_BrMW1SIkc",
         "topic": "Indigenous Peoples & First Nations",
         "quiz": [
           {
