@@ -38878,6 +38878,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 English strand: satirical news outlets use exaggeration and irony to mock real events for comic or critical effect, but when a satirical headline is shared without its original context, readers may mistake parody for genuine reporting, raising questions about how a text signals its own satirical intent.",
         "resourceLabel": "TVO Learn: Grade 11 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-english",
+        "videoUrl": "https://www.youtube.com/watch?v=AD7N-1Mj-DU",
         "quiz": [
           {
             "q": "What technique do satirical news outlets rely on to mock real events?",
