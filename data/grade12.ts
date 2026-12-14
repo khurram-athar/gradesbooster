@@ -19220,7 +19220,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 Geometry strand (extension): a vector represents a quantity with both magnitude and direction, often used to describe things like velocity or force in two-dimensional space.",
         "resourceLabel": "YouTube: Vectors in Two Dimensions",
         "resourceUrl": "https://www.youtube.com/results?search_query=Vectors%20in%20Two%20Dimensions%20grade%2012%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=iXdMpXMuEGI",
+        "videoUrl": "https://www.youtube.com/watch?v=fNk_zzaMoSs",
         "quiz": [
           {
             "q": "A vector represents a quantity with ___.",
@@ -21006,7 +21006,7 @@ const curriculum: DayContent[] = [
             "answer": 2
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=Vw-RwPBWS8g"
+        "videoUrl": "https://www.youtube.com/watch?v=UdwRwdLvfMI"
       },
       {
         "subject": "Calculus",
@@ -26319,7 +26319,7 @@ const curriculum: DayContent[] = [
             "answer": 0
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=qwyg5NzJvoI"
+        "videoUrl": "https://www.youtube.com/watch?v=KBSCMTYaH1s"
       },
       {
         "subject": "Physics",
@@ -36503,7 +36503,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 12 Advanced Functions strand: combinatorial game theory analyzes two-player games of perfect information with no chance element, and the game of Nim, in which players remove objects from piles, provides a classic example whose winning strategy is determined using the binary XOR of pile sizes.",
         "resourceLabel": "TVO Learn: Grade 12 Advanced Functions",
         "resourceUrl": "https://tvolearn.com/pages/grade-12-advanced-functions",
-        "videoUrl": "https://www.youtube.com/watch?v=H-SyB0NK3H8",
+        "videoUrl": "https://www.youtube.com/watch?v=wP-VpBbgF1g",
         "quiz": [
           {
             "q": "What kind of games does combinatorial game theory study?",

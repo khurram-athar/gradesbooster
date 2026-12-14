@@ -132,7 +132,7 @@ const curriculum: DayContent[] = [
         "summary": "Students examine the development of atomic theory (Dalton, Thomson, Rutherford, Bohr) and how the periodic table organises elements by atomic structure.",
         "resourceLabel": "YouTube: Chemistry: Atomic Theory and the Periodic Table",
         "resourceUrl": "https://www.youtube.com/results?search_query=Chemistry%3A%20Atomic%20Theory%20and%20the%20Periodic%20Table%20grade%2010%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=xTtV61KPV3s",
+        "videoUrl": "https://www.youtube.com/watch?v=t_f8bB1kf6M",
         "quiz": [
           {
             "q": "Rutherford's gold foil experiment showed ___.",

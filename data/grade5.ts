@@ -32853,7 +32853,7 @@ const curriculum: DayContent[] = [
             ]
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=3hpNona8M4g"
+        "videoUrl": "https://www.youtube.com/watch?v=zGtemTLAjCw"
       }
     ]
   },
