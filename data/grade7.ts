@@ -41523,6 +41523,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Language strand: a travel brochure or itinerary blends persuasive and descriptive writing to highlight a destinations attractions, using vivid sensory details and a clear structure, such as a day-by-day itinerary or organized thematic sections, to inform and persuade readers.",
         "resourceLabel": "TVO Learn: Grade 7 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-language",
+        "videoUrl": "https://www.youtube.com/watch?v=8LiDJQvHav8",
         "quiz": [
           {
             "q": "What two writing styles does a travel brochure typically blend?",
