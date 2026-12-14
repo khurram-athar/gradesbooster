@@ -10240,7 +10240,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 12 English strand: metafiction is a literary technique in which a work self-consciously draws attention to its own status as fiction, often blurring the line between the story and its own construction.",
         "resourceLabel": "TVO Learn: Grade 12 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-12-english",
-        "videoUrl": "https://www.youtube.com/watch?v=aGEODO2_48E",
+        "videoUrl": "https://www.youtube.com/watch?v=nApNpiQJXJs",
         "quiz": [
           {
             "q": "Metafiction is a technique in which a work draws attention to its own status as ___.",
@@ -12524,7 +12524,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 12 English strand: existentialist literature explores themes of individual freedom, absurdity, and the necessity of creating meaning in a universe without inherent purpose, often through protagonists confronting difficult choices.",
         "resourceLabel": "TVO Learn: Grade 12 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-12-english",
-        "videoUrl": "https://www.youtube.com/watch?v=MZ_6u7JbvU0",
+        "videoUrl": "https://www.youtube.com/watch?v=YaDvRdLMkHs",
         "quiz": [
           {
             "q": "Existentialist literature explores themes of individual freedom and the necessity of creating ___ in a universe without inherent purpose.",

@@ -2503,7 +2503,7 @@ const curriculum: DayContent[] = [
         "summary": "Analyze how a short story's central conflict drives its theme — the underlying message about human experience (ENL1W Strand A).",
         "resourceLabel": "YouTube: Theme and Conflict in a Short Story",
         "resourceUrl": "https://www.youtube.com/results?search_query=Theme%20and%20Conflict%20in%20a%20Short%20Story%20grade%209%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=ir7I_dbJCqo",
+        "videoUrl": "https://www.youtube.com/watch?v=4RKXKregWXc",
         "quiz": [
           {
             "q": "The theme of a story is best described as...",
