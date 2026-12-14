@@ -39513,6 +39513,17 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Social Studies (Geography) strand: a small number of countries produce and export the majority of the worlds staple grains, and when a major exporter restricts or bans grain exports during a crisis, the resulting supply shock can sharply raise food prices and threaten food security in countries that depend on imports.",
         "resourceLabel": "TVO Learn: Grade 9 Geography",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-geography",
+        "videoUrl": "https://www.youtube.com/watch?v=H7zbmIav9i0",
+        "videoUrls": [
+          {
+            "label": "Global Food Trade and Supply Chains",
+            "url": "https://www.youtube.com/watch?v=H7zbmIav9i0"
+          },
+          {
+            "label": "Food Export Restrictions: The Black Sea Initiative",
+            "url": "https://www.youtube.com/watch?v=iRpG2L9Ol_U"
+          }
+        ],
         "quiz": [
           {
             "q": "Why is the global grain trade often described as geographically concentrated?",
