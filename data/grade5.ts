@@ -41600,6 +41600,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 5 Language strand: a weather report presents current conditions and a forecast using clear, precise language and relevant details such as temperature, precipitation, and wind.",
         "resourceLabel": "TVO Learn: Grade 5 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-5-language",
+        "videoUrl": "https://www.youtube.com/watch?v=uPeBd7Dv_3M",
         "quiz": [
           {
             "q": "What is the main purpose of a weather report?",
