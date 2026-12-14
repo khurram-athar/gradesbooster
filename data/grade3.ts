@@ -38502,6 +38502,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Social Studies strand: the Canadian military includes the army, navy, and air force, who work to protect Canada and help during emergencies.",
         "resourceLabel": "YouTube: Our Military: Protecting Our Country",
         "resourceUrl": "https://www.youtube.com/results?search_query=Our%20Military%3A%20Protecting%20Our%20Country%20grade%203%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=A8gHX8vUk8c",
         "quiz": [
           {
             "q": "Which of these is part of the Canadian military?",

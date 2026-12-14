@@ -37677,6 +37677,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 3 Social Studies strand: the Canadian Armed Forces work to defend Canada and support Canadians during emergencies, both within the country and alongside allies abroad.",
         "resourceLabel": "YouTube: Social Studies: The Canadian Armed Forces and National Defence",
         "resourceUrl": "https://www.youtube.com/results?search_query=Social%20Studies%3A%20The%20Canadian%20Armed%20Forces%20and%20National%20Defence%20grade%205%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=A8gHX8vUk8c",
         "quiz": [
           {
             "q": "What is a main role of the Canadian Armed Forces?",
