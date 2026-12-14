@@ -34233,7 +34233,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Social Studies (Geography) strand: global air travel connects distant regions through networks of hub airports and flight routes, shaping patterns of trade, tourism, and migration while raising questions about accessibility and environmental impact.",
         "resourceLabel": "TVO Learn: Grade 9 Geography",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-geography",
-        "videoUrl": "https://www.youtube.com/watch?v=cdfjLng90dI",
+        "videoUrl": "https://www.youtube.com/watch?v=IBrIUdbzUTM",
         "quiz": [
           {
             "q": "What role do hub airports play in global flight networks?",

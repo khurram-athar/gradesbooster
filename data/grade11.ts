@@ -29971,7 +29971,7 @@ const curriculum: DayContent[] = [
           }
         ],
         "topic": "Ecosystems & Environment",
-        "videoUrl": "https://www.youtube.com/watch?v=ECBbAjoEHWI"
+        "videoUrl": "https://www.youtube.com/watch?v=DkR4FXCNBXs"
       },
       {
         "subject": "Chemistry",

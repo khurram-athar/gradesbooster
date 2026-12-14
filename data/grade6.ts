@@ -20519,7 +20519,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 6 Language strand: modal verbs, such as can, should, must, and might, express ability, permission, obligation, or possibility, changing the meaning of the main verb in a sentence.",
         "resourceLabel": "TVO Learn: Grade 6 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-6-language",
-        "videoUrl": "https://www.youtube.com/watch?v=36wG9pSYu7Q",
+        "videoUrl": "https://www.youtube.com/watch?v=hp9T-7on2Ow",
         "quiz": [
           {
             "q": "Name one modal verb, such as can or should.",
