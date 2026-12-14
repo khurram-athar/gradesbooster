@@ -46091,6 +46091,7 @@ const curriculum: DayContent[] = [
         "summary": "Kindergarten Science strand: an octopus is a soft-bodied ocean animal with eight arms covered in suckers, and it can change colour to hide from other animals.",
         "resourceLabel": "YouTube: Octopus: Eight Arms in the Ocean",
         "resourceUrl": "https://www.youtube.com/results?search_query=Octopus%3A%20Eight%20Arms%20in%20the%20Ocean%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=Rok4WuSHi1w",
         "quiz": [
           {
             "q": "How many arms does an octopus have?",

@@ -50490,6 +50490,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Social Studies strand: the loon is a Canadian bird known for its call on northern lakes, and its picture appears on the Canadian one dollar coin, often called the loonie.",
         "resourceLabel": "YouTube: The Loon: A Canadian Symbol on Our Coins",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20Loon%3A%20A%20Canadian%20Symbol%20on%20Our%20Coins%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=ivd_ek1axao",
         "quiz": [
           {
             "q": "What kind of animal is a loon?",

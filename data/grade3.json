@@ -43824,6 +43824,17 @@
         "summary": "Students place the life cycle stages of a bean plant and a sunflower side by side to see how the two plants share the same basic stages but grow at different sizes and speeds.",
         "resourceLabel": "YouTube: Science: Comparing Life Cycles — Bean Plant vs. Sunflower",
         "resourceUrl": "https://www.youtube.com/results?search_query=Science%3A%20Comparing%20Life%20Cycles%20%E2%80%94%20Bean%20Plant%20vs.%20Sunflower%20grade%203%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=Dcbbm9UuFJw",
+        "videoUrls": [
+          {
+            "label": "YouTube: Life Cycle of a Sunflower",
+            "url": "https://www.youtube.com/watch?v=Dcbbm9UuFJw"
+          },
+          {
+            "label": "YouTube: Life Cycle of a Bean",
+            "url": "https://www.youtube.com/watch?v=RFbBvffG26M"
+          }
+        ],
         "topic": "Life Cycles & Growth",
         "quiz": [
           {
@@ -44102,6 +44113,7 @@
         "summary": "Students sort everyday products by which part of a plant they come from, discovering how plants give us food, clothing materials, and even medicine.",
         "resourceLabel": "YouTube: Science: How People Use Plants — Food, Fibre, and Medicine",
         "resourceUrl": "https://www.youtube.com/results?search_query=Science%3A%20How%20People%20Use%20Plants%20%E2%80%94%20Food%2C%20Fibre%2C%20and%20Medicine%20grade%203%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=LO5I1mNvKdo",
         "topic": "Plants & Photosynthesis",
         "quiz": [
           {
@@ -45404,6 +45416,7 @@
         "summary": "Grade 3 Math strand: a budget lists expected costs for an event and compares them to the money available, helping planners decide what they can afford and where to adjust spending.",
         "resourceLabel": "TVO Learn: Grade 3 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-3-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=-ute78dR6K0",
         "quiz": [
           {
             "q": "What does a budget list?",
