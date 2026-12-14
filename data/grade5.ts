@@ -40365,6 +40365,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 5 Math strand: planning a school fundraiser budget involves estimating expected income from sales, subtracting expected costs, and calculating the projected profit to reach a fundraising goal.",
         "resourceLabel": "TVO Learn: Grade 5 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-5-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=-ute78dR6K0",
         "quiz": [
           {
             "q": "What does a fundraiser budget typically estimate?",
@@ -40985,6 +40986,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 5 Social Studies strand: civic volunteers and community associations are residents and groups who contribute time and effort to improve their neighbourhoods, organize events, and advocate for local needs.",
         "resourceLabel": "TVO Learn: Grade 5 Social Studies",
         "resourceUrl": "https://tvolearn.com/pages/grade-5-social-studies",
+        "videoUrl": "https://www.youtube.com/watch?v=3BMAW6eYRAA",
         "quiz": [
           {
             "q": "What do civic volunteers typically contribute to their community?",

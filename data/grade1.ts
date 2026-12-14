@@ -49180,6 +49180,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Social Studies strand: a conservation area is a piece of land near our community that is protected to keep plants, animals, and natural spaces safe.",
         "resourceLabel": "YouTube: Our Local Conservation Area: Protecting Nature Nearby",
         "resourceUrl": "https://www.youtube.com/results?search_query=Our%20Local%20Conservation%20Area%3A%20Protecting%20Nature%20Nearby%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=YeOaH_inDnw",
         "quiz": [
           {
             "q": "What is a conservation area?",

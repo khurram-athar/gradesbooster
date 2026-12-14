@@ -39969,6 +39969,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 History strand: the Canadian Womens Army Corps was formed in 1941 to allow women to serve in official non-combat roles such as clerical work, communications, and vehicle maintenance, freeing more men for combat duty and marking a significant expansion of womens participation in the Canadian war effort.",
         "resourceLabel": "TVO Learn: Grade 10 History",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-history",
+        "videoUrl": "https://www.youtube.com/watch?v=FGSl_LeMoq8",
         "quiz": [
           {
             "q": "In what year was the Canadian Womens Army Corps formed?",
@@ -40292,6 +40293,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 English strand: livestreaming and influencer culture involve content creators broadcasting in real time or building a personal brand across social platforms, often blurring the line between authentic personal expression and commercial promotion aimed at a following audience.",
         "resourceLabel": "TVO Learn: Grade 10 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-english",
+        "videoUrl": "https://www.youtube.com/watch?v=JLiKXW82tjE",
         "quiz": [
           {
             "q": "What is a defining feature of livestreaming?",

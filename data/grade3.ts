@@ -41916,6 +41916,7 @@ const curriculum: DayContent[] = [
         "summary": "Kindergarten Language strand: adding the suffix -less to the end of a word can mean without something, such as changing care into careless, meaning without care.",
         "resourceLabel": "YouTube: Suffixes: Adding -less to Change Meaning",
         "resourceUrl": "https://www.youtube.com/results?search_query=Suffixes%3A%20Adding%20-less%20to%20Change%20Meaning%20grade%203%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=KWbm829O34w",
         "quiz": [
           {
             "q": "What does the word careless mean?",
@@ -41998,6 +41999,7 @@ const curriculum: DayContent[] = [
         "summary": "Kindergarten Math strand: students use a number line to skip count by twos, jumping from 2 to 4 to 6 and beyond.",
         "resourceLabel": "YouTube: Number Lines: Skip Counting by Twos",
         "resourceUrl": "https://www.youtube.com/results?search_query=Number%20Lines%3A%20Skip%20Counting%20by%20Twos%20grade%203%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=RXL7Y5V84WA",
         "quiz": [
           {
             "q": "What comes next on a number line: 2, 4, 6, ___?",
@@ -43067,6 +43069,7 @@ const curriculum: DayContent[] = [
         "summary": "Students identify and research a landmark or monument in their own town or city -- such as a local statue, clock tower, or historic building -- and explain what it commemorates and why it matters to the community, distinct from Canada's national landmarks.",
         "resourceLabel": "YouTube: Social Studies: Local Landmarks and Monuments in My Community",
         "resourceUrl": "https://www.youtube.com/results?search_query=Social%20Studies%3A%20Local%20Landmarks%20and%20Monuments%20in%20My%20Community%20grade%203%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=u2_rKGEg318",
         "topic": "Canadian Places & Symbols (Basic)",
         "quiz": [
           {

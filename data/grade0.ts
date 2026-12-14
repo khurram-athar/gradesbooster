@@ -44531,6 +44531,7 @@ const curriculum: DayContent[] = [
         "summary": "Kindergarten Social Studies strand: a local council is a group of elected people who work together to make decisions and rules for a city or town.",
         "resourceLabel": "YouTube: Our Local Council: Making Decisions for Our City",
         "resourceUrl": "https://www.youtube.com/results?search_query=Our%20Local%20Council%3A%20Making%20Decisions%20for%20Our%20City%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=gs6lqZEe4Rk",
         "quiz": [
           {
             "q": "What is a local council?",
@@ -44802,6 +44803,7 @@ const curriculum: DayContent[] = [
         "summary": "Kindergarten Social Studies strand: ferry workers operate boats called ferries that carry people, cars, and goods safely across rivers, lakes, or the ocean.",
         "resourceLabel": "YouTube: Our Ferry Workers: Traveling Across the Water",
         "resourceUrl": "https://www.youtube.com/results?search_query=Our%20Ferry%20Workers%3A%20Traveling%20Across%20the%20Water%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=IwXleRUhfY0",
         "quiz": [
           {
             "q": "What is a ferry?",
@@ -45628,6 +45630,7 @@ const curriculum: DayContent[] = [
         "summary": "Introduces how Indigenous Peoples in Canada have long shared knowledge, history, and values through storytelling and oral traditions passed down through generations.",
         "resourceLabel": "YouTube: Indigenous Peoples: Storytelling and Traditions",
         "resourceUrl": "https://www.youtube.com/results?search_query=Indigenous%20Peoples%3A%20Storytelling%20and%20Traditions%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=Qx14LNK19wc",
         "topic": "Indigenous Peoples & First Nations",
         "quiz": [
           {
