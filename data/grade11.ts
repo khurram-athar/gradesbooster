@@ -9524,7 +9524,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Functions strand: a trigonometric identity is an equation involving trigonometric functions that is true for all values of the variable, and proving one involves manipulating one side to match the other.",
         "resourceLabel": "TVO Learn: Grade 11 Functions",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-functions",
-        "videoUrl": "https://www.youtube.com/watch?v=91O3vKGigDE",
+        "videoUrl": "https://www.youtube.com/watch?v=rS1T_b4WZzA",
         "quiz": [
           {
             "q": "A trigonometric identity is an equation that is true for ___.",
@@ -12896,7 +12896,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Biology strand: cells regulate the movement of water and solutes across their membranes through mechanisms including osmosis, diffusion, and active transport, each responding differently to concentration gradients.",
         "resourceLabel": "TVO Learn: Grade 11 Biology",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-biology",
-        "videoUrl": "https://www.youtube.com/watch?v=aubZU0iWtgI",
+        "videoUrl": "https://www.youtube.com/watch?v=mAfw4yHtr1k",
         "quiz": [
           {
             "q": "Osmosis specifically describes the movement of ___ across a selectively permeable membrane.",
@@ -23161,7 +23161,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Chemistry strand: sunscreens rely on chemical compounds that either absorb ultraviolet radiation and release it as heat or physically reflect and scatter it away from the skin.",
         "resourceLabel": "TVO Learn: Grade 11 Chemistry",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-chemistry",
-        "videoUrl": "https://www.youtube.com/watch?v=AfWG6avOR_E",
+        "videoUrl": "https://www.youtube.com/watch?v=JECJcqPdCis",
         "quiz": [
           {
             "q": "What do chemical sunscreen compounds primarily do with absorbed ultraviolet radiation?",
@@ -34087,7 +34087,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 English strand: astroturfing is a media manipulation tactic in which an organized, well-funded campaign is deliberately disguised as spontaneous grassroots public opinion, requiring readers to question who benefits from a message before accepting it as authentic.",
         "resourceLabel": "TVO Learn: Grade 11 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-english",
-        "videoUrl": "https://www.youtube.com/watch?v=9b6_j_mYF5E",
+        "videoUrl": "https://www.youtube.com/watch?v=-bYAQ-ZZtEU",
         "quiz": [
           {
             "q": "What is astroturfing?",

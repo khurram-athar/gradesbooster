@@ -28412,7 +28412,7 @@ const curriculum: DayContent[] = [
             "answer": 1
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=5hH5radPWHo"
+        "videoUrl": "https://www.youtube.com/watch?v=L0EEkF-aaVQ"
       },
       {
         "subject": "SocialStudies",
