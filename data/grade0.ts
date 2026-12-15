@@ -51201,6 +51201,7 @@ const curriculum: DayContent[] = [
         "summary": "Children use building blocks to construct towers and structures, discovering how 3D shapes like cubes and cylinders stack and balance together.",
         "resourceLabel": "YouTube: Building with Blocks: Exploring Shapes in Play",
         "resourceUrl": "https://www.youtube.com/results?search_query=Building%20with%20Blocks%3A%20Exploring%20Shapes%20in%20Play%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=z3_A-S8cbKU",
         "topic": "2D/3D Geometry & Shapes",
         "quiz": [
           {
@@ -51261,6 +51262,7 @@ const curriculum: DayContent[] = [
         "summary": "Kindergarten Science strand: a skunk is a small black-and-white mammal that sprays a strong-smelling liquid to defend itself when it feels scared or threatened.",
         "resourceLabel": "YouTube: Skunks: Animals with a Smelly Defence",
         "resourceUrl": "https://www.youtube.com/results?search_query=Skunks%3A%20Animals%20with%20a%20Smelly%20Defence%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=wF0DXYGybfo",
         "quiz": [
           {
             "q": "What colours is a skunks fur?",
@@ -51344,6 +51346,7 @@ const curriculum: DayContent[] = [
         "summary": "Kindergarten Social Studies strand: mechanics repair and maintain cars and trucks so that vehicles run safely and community members can travel where they need to go.",
         "resourceLabel": "YouTube: Our Mechanics: Fixing Cars and Trucks",
         "resourceUrl": "https://www.youtube.com/results?search_query=Our%20Mechanics%3A%20Fixing%20Cars%20and%20Trucks%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=PbDtwUX2EXo",
         "quiz": [
           {
             "q": "What is the main job of a mechanic?",

@@ -56464,6 +56464,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Language strand: speech bubbles are a text feature used in comics and graphic novels to show what a character is saying, helping readers follow the conversation.",
         "resourceLabel": "YouTube: Text Features: Speech Bubbles in Comics and Graphic Novels",
         "resourceUrl": "https://www.youtube.com/results?search_query=Text%20Features%3A%20Speech%20Bubbles%20in%20Comics%20and%20Graphic%20Novels%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=IZLh9XRxMUU",
         "quiz": [
           {
             "q": "What do speech bubbles usually show in a comic?",
@@ -56547,6 +56548,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn to record data using tally marks, including grouping tallies in fives, and to count tally marks to find totals.",
         "resourceLabel": "YouTube: Data: Collecting Data with Tally Marks",
         "resourceUrl": "https://www.youtube.com/results?search_query=Data%3A%20Collecting%20Data%20with%20Tally%20Marks%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=adaIPOILm88",
         "topic": "Data Literacy",
         "quiz": [
           {
