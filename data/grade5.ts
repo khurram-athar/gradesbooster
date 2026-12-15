@@ -6542,7 +6542,7 @@ const curriculum: DayContent[] = [
         "summary": "Comparing two texts on the same topic helps readers notice different perspectives, details, and ways of presenting information.",
         "resourceLabel": "YouTube: Comparing Two Texts on the Same Topic",
         "resourceUrl": "https://www.youtube.com/results?search_query=Comparing%20Two%20Texts%20on%20the%20Same%20Topic%20grade%205%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=TSPz9YOpLgU",
+        "videoUrl": "https://www.youtube.com/watch?v=J5midO3v0Nw",
         "quiz": [
           {
             "q": "Two articles describe the same wildfire — one focuses on economic losses, the other on environmental impact. What does this reveal?",
@@ -6663,7 +6663,7 @@ const curriculum: DayContent[] = [
         "summary": "A deeper look at how renewable resources like wind and solar are managed sustainably, while non-renewable resources like fossil fuels are limited and impact the environment.",
         "resourceLabel": "YouTube: Renewable vs. Non-Renewable Resources Revisited",
         "resourceUrl": "https://www.youtube.com/results?search_query=Renewable%20vs.%20Non-Renewable%20Resources%20Revisited%20grade%205%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=tUmZ9djDHh8",
+        "videoUrl": "https://www.youtube.com/watch?v=axCR3uIn3Vs",
         "quiz": [
           {
             "q": "Why might a country invest heavily in solar and wind energy despite higher upfront installation costs?",
@@ -7538,11 +7538,11 @@ const curriculum: DayContent[] = [
         "summary": "Mixed review of comparing texts, chronological order, revising/editing, and dictionary/thesaurus skills.",
         "resourceLabel": "YouTube: Final Review: Comparing Texts, Sequence, Editing, and Word Skills",
         "resourceUrl": "https://www.youtube.com/results?search_query=Final%20Review%3A%20Comparing%20Texts%2C%20Sequence%2C%20Editing%2C%20and%20Word%20Skills%20grade%205%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=TSPz9YOpLgU",
+        "videoUrl": "https://www.youtube.com/watch?v=J5midO3v0Nw",
         "videoUrls": [
           {
             "label": "Comparing Texts",
-            "url": "https://www.youtube.com/watch?v=TSPz9YOpLgU"
+            "url": "https://www.youtube.com/watch?v=J5midO3v0Nw"
           },
           {
             "label": "Sequence",
@@ -7686,11 +7686,11 @@ const curriculum: DayContent[] = [
         "summary": "Mixed review of renewable/non-renewable resources, environmental stewardship, moon phases, and energy pyramids.",
         "resourceLabel": "YouTube: Final Review: Resources, Stewardship, Moon Phases, and Ecosystems",
         "resourceUrl": "https://www.youtube.com/results?search_query=Final%20Review%3A%20Resources%2C%20Stewardship%2C%20Moon%20Phases%2C%20and%20Ecosystems%20grade%205%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=tUmZ9djDHh8",
+        "videoUrl": "https://www.youtube.com/watch?v=axCR3uIn3Vs",
         "videoUrls": [
           {
             "label": "Resources",
-            "url": "https://www.youtube.com/watch?v=tUmZ9djDHh8"
+            "url": "https://www.youtube.com/watch?v=axCR3uIn3Vs"
           },
           {
             "label": "Stewardship",
@@ -41262,11 +41262,11 @@ const curriculum: DayContent[] = [
             "answer": 3
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=tUmZ9djDHh8",
+        "videoUrl": "https://www.youtube.com/watch?v=axCR3uIn3Vs",
         "videoUrls": [
           {
             "label": "Ecosystems",
-            "url": "https://www.youtube.com/watch?v=tUmZ9djDHh8"
+            "url": "https://www.youtube.com/watch?v=axCR3uIn3Vs"
           },
           {
             "label": "Climate",
@@ -43841,7 +43841,7 @@ const curriculum: DayContent[] = [
           },
           {
             "label": "Ecosystems",
-            "url": "https://www.youtube.com/watch?v=tUmZ9djDHh8"
+            "url": "https://www.youtube.com/watch?v=axCR3uIn3Vs"
           }
         ]
       },
@@ -46384,7 +46384,7 @@ const curriculum: DayContent[] = [
           },
           {
             "label": "Ecosystems",
-            "url": "https://www.youtube.com/watch?v=tUmZ9djDHh8"
+            "url": "https://www.youtube.com/watch?v=axCR3uIn3Vs"
           },
           {
             "label": "Energy",

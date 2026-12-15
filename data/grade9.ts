@@ -22473,7 +22473,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn to multiply two binomials using the distributive property, often organized with the FOIL (First, Outer, Inner, Last) pattern, and simplify the resulting trinomial.",
         "resourceLabel": "YouTube: Multiplying Binomials Using the Distributive Property (FOIL)",
         "resourceUrl": "https://www.youtube.com/results?search_query=Multiplying%20Binomials%20Using%20the%20Distributive%20Property%20%28FOIL%29%20grade%209%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=nyk3UGwCAms",
+        "videoUrl": "https://www.youtube.com/watch?v=Zwx6HonBEFY",
         "topic": "Polynomials & Factoring",
         "quiz": [
           {

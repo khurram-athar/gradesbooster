@@ -25895,7 +25895,7 @@ const curriculum: DayContent[] = [
             "answer": 2
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=YXpZhN6iwXI"
+        "videoUrl": "https://www.youtube.com/watch?v=HxEQxS0QSwg"
       },
       {
         "subject": "Science",

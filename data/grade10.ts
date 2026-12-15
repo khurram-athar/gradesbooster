@@ -10349,7 +10349,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 Physics strand: Ohm’s Law describes the relationship between voltage, current, and resistance in an electric circuit, stating that voltage equals current multiplied by resistance.",
         "resourceLabel": "TVO Learn: Grade 10 Science",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-science",
-        "videoUrl": "https://www.youtube.com/watch?v=r-SCyD7f_zI",
+        "videoUrl": "https://www.youtube.com/watch?v=Wrx8j7839VI",
         "quiz": [
           {
             "q": "Ohm’s Law describes the relationship between ___.",
@@ -36109,7 +36109,7 @@ const curriculum: DayContent[] = [
           },
           {
             "label": "The Professional Email",
-            "url": "https://www.youtube.com/watch?v=rfZ6aTp5XuA"
+            "url": "https://www.youtube.com/watch?v=SMnjShkHCug"
           }
         ]
       },

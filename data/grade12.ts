@@ -1698,7 +1698,7 @@ const curriculum: DayContent[] = [
         "summary": "Students analyse DC electric circuits — current, voltage, resistance, Ohm's Law, series and parallel circuits, and power dissipation.",
         "resourceLabel": "Crash Course Physics: Electric Circuits",
         "resourceUrl": "https://www.youtube.com/watch?v=g-wjP1otQWI",
-        "videoUrl": "https://www.youtube.com/watch?v=r-SCyD7f_zI",
+        "videoUrl": "https://www.youtube.com/watch?v=Wrx8j7839VI",
         "quiz": [
           {
             "q": "Ohm's Law states ___.",
@@ -9919,7 +9919,7 @@ const curriculum: DayContent[] = [
           },
           {
             "label": "Circuits",
-            "url": "https://www.youtube.com/watch?v=r-SCyD7f_zI"
+            "url": "https://www.youtube.com/watch?v=Wrx8j7839VI"
           },
           {
             "label": "Modern Physics",
@@ -32667,7 +32667,7 @@ const curriculum: DayContent[] = [
           },
           {
             "label": "Circuits",
-            "url": "https://www.youtube.com/watch?v=r-SCyD7f_zI"
+            "url": "https://www.youtube.com/watch?v=Wrx8j7839VI"
           },
           {
             "label": "Optics",
@@ -42741,7 +42741,7 @@ const curriculum: DayContent[] = [
           },
           {
             "label": "Circuits",
-            "url": "https://www.youtube.com/watch?v=r-SCyD7f_zI"
+            "url": "https://www.youtube.com/watch?v=Wrx8j7839VI"
           },
           {
             "label": "Nuclear Physics",

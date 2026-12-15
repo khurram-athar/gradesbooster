@@ -10419,7 +10419,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Chemistry strand: half-life is the time required for half of a radioactive sample to decay, and half-life calculations are used in applications ranging from medicine to archaeological dating.",
         "resourceLabel": "TVO Learn: Grade 11 Chemistry",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-chemistry",
-        "videoUrl": "https://www.youtube.com/watch?v=WTQvfvoOF3g",
+        "videoUrl": "https://www.youtube.com/watch?v=OFpzGL3mCDs",
         "quiz": [
           {
             "q": "Half-life refers to the time required for ___.",
