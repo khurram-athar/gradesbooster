@@ -23738,7 +23738,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Language strand: an infographic combines images, charts, and brief text to present information visually, and analyzing one involves evaluating whether its design accurately and clearly represents the data.",
         "resourceLabel": "TVO Learn: Grade 7 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-language",
-        "videoUrl": "https://www.youtube.com/watch?v=5Zg-C8AAIGg",
+        "videoUrl": "https://www.youtube.com/watch?v=OiND50qfCek",
         "quiz": [
           {
             "q": "What does an infographic combine to present information?",

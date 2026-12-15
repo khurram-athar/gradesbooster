@@ -20321,7 +20321,7 @@ const curriculum: DayContent[] = [
           }
         ],
         "topic": "Functions: Exponential & Logarithmic",
-        "videoUrl": "https://www.youtube.com/watch?v=F3DMOyRoHUc"
+        "videoUrl": "https://www.youtube.com/watch?v=0hLOlZ5_GBM"
       },
       {
         "subject": "Biology",
@@ -21032,7 +21032,7 @@ const curriculum: DayContent[] = [
           },
           {
             "label": "Double-Angle Identities",
-            "url": "https://www.youtube.com/watch?v=SE5SBTgrwH8"
+            "url": "https://www.youtube.com/watch?v=sePxgAgrin4"
           }
         ],
         "quiz": [

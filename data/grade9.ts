@@ -26819,7 +26819,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Science strand: a convex lens curves outward and converges light rays to form an image, while a concave lens curves inward and diverges light rays, and a lens’s shape determines how it bends light.",
         "resourceLabel": "TVO Learn: Grade 9 Science",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-science",
-        "videoUrl": "https://www.youtube.com/watch?v=CJ6aB5ULqa0",
+        "videoUrl": "https://www.youtube.com/watch?v=0O3NdG0uWM4",
         "quiz": [
           {
             "q": "Does a convex lens curve outward?",
@@ -32341,7 +32341,7 @@ const curriculum: DayContent[] = [
           }
         ],
         "topic": "Vocabulary",
-        "videoUrl": "https://www.youtube.com/watch?v=6NkTobntycY"
+        "videoUrl": "https://www.youtube.com/watch?v=l4unPJv93vc"
       },
       {
         "subject": "Math",

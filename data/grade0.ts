@@ -25140,7 +25140,7 @@ const curriculum: DayContent[] = [
         "summary": "Students practise listening to pairs of words and deciding whether the words rhyme, meaning they end with the same sound, like cat and hat, or do not rhyme, like cat and dog.",
         "resourceLabel": "YouTube: Rhyming or Not: Does It Rhyme?",
         "resourceUrl": "https://www.youtube.com/results?search_query=Rhyming%20or%20Not%3A%20Does%20It%20Rhyme%3F%20kindergarten%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=cY7JggN5M-U",
+        "videoUrl": "https://www.youtube.com/watch?v=zCwnyCs4nVY",
         "quiz": [
           {
             "q": "Do the words sun and fun rhyme?",
@@ -38487,7 +38487,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Rhyming Words: Thinking of a Rhyme",
         "resourceUrl": "https://www.youtube.com/results?search_query=Rhyming%20Words%3A%20Thinking%20of%20a%20Rhyme%20kindergarten%20educational",
         "topic": "Phonics & Word Recognition",
-        "videoUrl": "https://www.youtube.com/watch?v=gmpF3tiWeN4",
+        "videoUrl": "https://www.youtube.com/watch?v=TTbO9kjoWDs",
         "quiz": [
           {
             "q": "Which word rhymes with 'cat'?",
