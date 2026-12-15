@@ -45459,6 +45459,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 English strand: pastoral poetry idealizes rural life and the natural landscape, often through the voice of a shepherd or countryside speaker, contrasting the simplicity and harmony of nature with the corruption or stress of urban and courtly life.",
         "resourceLabel": "TVO Learn: Grade 11 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-english",
+        "videoUrl": "https://www.youtube.com/watch?v=kgzhdD_NDM8",
         "quiz": [
           {
             "q": "What does pastoral poetry typically idealize?",
@@ -45519,6 +45520,7 @@ const curriculum: DayContent[] = [
         "summary": "Students find and interpret the points where a line and a parabola intersect, connecting the number of real solutions to the discriminant of the resulting quadratic equation and verifying intersection points graphically and algebraically.",
         "resourceLabel": "YouTube: Quadratic-Linear Systems: Finding Points of Intersection",
         "resourceUrl": "https://www.youtube.com/results?search_query=Quadratic-Linear%20Systems%3A%20Finding%20Points%20of%20Intersection%20grade%2011%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=M-3tInRGVBw",
         "quiz": [
           {
             "q": "Line y = 2x + 1 and parabola y = x² - x - 3 intersect where x² - x - 3 = 2x + 1, giving x² - 3x - 4 = 0. What are the points of intersection?",
@@ -45579,6 +45581,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Biology strand: a karyotype is an organized image of an individuals complete set of chromosomes, arranged by size and banding pattern, that geneticists use to detect structural abnormalities and changes in chromosome number that a standard genetic test might otherwise miss.",
         "resourceLabel": "TVO Learn: Grade 11 Biology",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-biology",
+        "videoUrl": "https://www.youtube.com/watch?v=c57rjL-30rs",
         "quiz": [
           {
             "q": "What is a karyotype?",
@@ -45638,6 +45641,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Chemistry strand: Grahams law states that the rate at which a gas effuses through a tiny opening is inversely proportional to the square root of its molar mass, meaning lighter gas molecules escape faster than heavier ones under the same conditions.",
         "resourceLabel": "TVO Learn: Grade 11 Chemistry",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-chemistry",
+        "videoUrl": "https://www.youtube.com/watch?v=urJI2RHZ42k",
         "quiz": [
           {
             "q": "What does Grahams law describe?",

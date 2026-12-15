@@ -45622,6 +45622,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 4 Language strand: in the active voice, the subject performs the action, such as The dog chased the ball, while in the passive voice, the subject receives the action, such as The ball was chased by the dog.",
         "resourceLabel": "YouTube: Grammar: Active and Passive Voice",
         "resourceUrl": "https://www.youtube.com/results?search_query=Grammar%3A%20Active%20and%20Passive%20Voice%20grade%206%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=xL0TxFD63ZM",
         "quiz": [
           {
             "q": "In the active voice, does the subject perform the action or receive it?",
@@ -45682,6 +45683,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 6 Math strand: modular arithmetic finds the remainder after dividing one number by another, often called clock math because a 12-hour clock cycles back to 1 after reaching 12, similar to counting modulo 12.",
         "resourceLabel": "TVO Learn: Grade 6 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-6-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=jj-ddEtXCwA",
         "quiz": [
           {
             "q": "What does modular arithmetic calculate?",
@@ -45742,6 +45744,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 6 Science strand: crystallization occurs when a dissolved substance separates from a solution and its particles arrange themselves into a repeating geometric pattern, forming a solid crystal, a process that can be sped up by cooling or evaporating a solution.",
         "resourceLabel": "TVO Learn: Grade 6 Science and Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-6-science-and-technology",
+        "videoUrl": "https://www.youtube.com/watch?v=060PtSh-moI",
         "quiz": [
           {
             "q": "What is crystallization?",
@@ -45802,6 +45805,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Volunteering and Civic Participation in Canada",
         "resourceUrl": "https://www.youtube.com/results?search_query=Volunteering%20and%20Civic%20Participation%20in%20Canada%20grade%206%20educational",
         "topic": "Government & Civics",
+        "videoUrl": "https://www.youtube.com/watch?v=aVR-SJbFeI0",
         "quiz": [
           {
             "q": "Besides voting, which of these is an example of civic participation?",

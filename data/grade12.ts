@@ -45290,6 +45290,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 12 English strand: a masque is a lavish, invitation-only Renaissance court entertainment that combines dance, music, elaborate costume and stage machinery, and allegorical poetry, typically staged once to mark a specific court occasion, with courtiers themselves often among the masked performers.",
         "resourceLabel": "TVO Learn: Grade 12 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-12-english",
+        "videoUrl": "https://www.youtube.com/watch?v=BrHN2OgakcU",
         "quiz": [
           {
             "q": "What combination of elements does a masque typically bring together?",
@@ -45350,6 +45351,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Sums, Differences, Products, and Quotients of Functions",
         "resourceUrl": "https://www.youtube.com/results?search_query=Sums%2C%20Differences%2C%20Products%2C%20and%20Quotients%20of%20Functions%20grade%2012%20educational",
         "topic": "Functions: Combining & Composing",
+        "videoUrl": "https://www.youtube.com/watch?v=9yCO2khkQwk",
         "quiz": [
           {
             "q": "If f(x) = x² and g(x) = x - 3, what is (f+g)(x)?",
@@ -45469,6 +45471,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 12 Physics strand: Keplers three laws of planetary motion describe orbits as ellipses with the Sun at one focus, state that a planet sweeps out equal areas in equal times, and relate the square of a planets orbital period to the cube of its average orbital distance.",
         "resourceLabel": "TVO Learn: Grade 12 Physics",
         "resourceUrl": "https://tvolearn.com/pages/grade-12-physics",
+        "videoUrl": "https://www.youtube.com/watch?v=GXvvkU8uSuY",
         "quiz": [
           {
             "q": "According to Keplers first law, what shape does a planets orbit take, and where is the Sun located?",

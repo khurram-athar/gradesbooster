@@ -45605,6 +45605,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Language strand: a prepositional phrase begins with a preposition and ends with a noun or pronoun called the object of the preposition, and the whole phrase can function as an adjective, describing a noun, or as an adverb, describing a verb, adjective, or another adverb.",
         "resourceLabel": "TVO Learn: Grade 7 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-language",
+        "videoUrl": "https://www.youtube.com/watch?v=Z5Z5Y-5_TtI",
         "quiz": [
           {
             "q": "What does a prepositional phrase begin with?",
@@ -45665,6 +45666,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Math strand: a sector of a circle is a pie-shaped region bounded by two radii and an arc, and its area and arc length can be found by taking the same fraction of the circles central angle out of 360 degrees and applying that fraction to the full circles area or circumference.",
         "resourceLabel": "TVO Learn: Grade 7 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=Wcv0f5PpTv0",
         "quiz": [
           {
             "q": "What is a sector of a circle?",
@@ -45725,6 +45727,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Science strand: because solar and wind power generation varies with weather and time of day, energy storage technologies such as large rechargeable batteries store surplus electricity when supply is high so it can be released back into the grid when demand rises or generation drops.",
         "resourceLabel": "TVO Learn: Grade 7 Science and Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-science-and-technology",
+        "videoUrl": "https://www.youtube.com/watch?v=kg1VYAaE-ZI",
         "quiz": [
           {
             "q": "Why is energy storage important for solar and wind power?",

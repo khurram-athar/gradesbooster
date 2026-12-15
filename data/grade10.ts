@@ -45357,6 +45357,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 English strand: a flashback interrupts the chronological order of a narrative to show an earlier event, and writers use flashbacks and other nonlinear timelines to reveal backstory, build suspense, or highlight a connection between past and present without following strict chronological order.",
         "resourceLabel": "TVO Learn: Grade 10 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-english",
+        "videoUrl": "https://www.youtube.com/watch?v=27swTdNKRy8",
         "quiz": [
           {
             "q": "What does a flashback do within a narrative?",
@@ -45418,6 +45419,13 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Circle Geometry: Circumference and Arc Length",
         "resourceUrl": "https://www.youtube.com/results?search_query=Circle%20Geometry%3A%20Circumference%20and%20Arc%20Length%20grade%2010%20educational",
         "topic": "2D/3D Geometry & Shapes",
+        "videoUrl": "https://www.youtube.com/watch?v=O-cawByg2aA",
+        "videoUrls": [
+          {
+            "label": "Arc Length",
+            "url": "https://www.youtube.com/watch?v=oL_Vf9fYCpg"
+          }
+        ],
         "quiz": [
           {
             "q": "What is the circumference of a circle with radius 7 cm, to the nearest tenth (π ≈ 3.14)?",
@@ -45477,6 +45485,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 Science strand: terminal velocity is the constant maximum speed a falling object reaches once the upward force of air resistance grows large enough to balance the downward force of gravity, after which the object stops accelerating and falls at a steady rate.",
         "resourceLabel": "TVO Learn: Grade 10 Science",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-science",
+        "videoUrl": "https://www.youtube.com/watch?v=ElpqPZd1RJU",
         "quiz": [
           {
             "q": "What is terminal velocity?",
@@ -45536,6 +45545,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 History strand: Trudeaumania describes the wave of enthusiasm surrounding Pierre Trudeau during the 1968 federal election, which the Liberals won decisively behind his charisma, media appeal, and vision of a Just Society, ushering in a new era of Canadian federal politics.",
         "resourceLabel": "TVO Learn: Grade 10 History",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-history",
+        "videoUrl": "https://www.youtube.com/watch?v=D_SknDC75-0",
         "quiz": [
           {
             "q": "What does the term Trudeaumania describe?",

@@ -56148,6 +56148,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Language strand: the vowel team oe can make the long o sound in words such as toe, hoe, and foe, helping readers recognize this less common way to spell long o.",
         "resourceLabel": "YouTube: Vowel Team oe: The Long O Sound in Toe and Hoe",
         "resourceUrl": "https://www.youtube.com/results?search_query=Vowel%20Team%20oe%3A%20The%20Long%20O%20Sound%20in%20Toe%20and%20Hoe%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=nlCG12T9HOA",
         "quiz": [
           {
             "q": "What sound does the vowel team oe make in the word toe?",
@@ -56232,6 +56233,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Place Value: Grouping Tens and Ones",
         "resourceUrl": "https://www.youtube.com/results?search_query=Place%20Value%3A%20Grouping%20Tens%20and%20Ones%20grade%201%20educational",
         "topic": "Number Sense",
+        "videoUrl": "https://www.youtube.com/watch?v=dTRRPQ8-p84",
         "quiz": [
           {
             "q": "The number 34 is made of how many tens and how many ones?",
@@ -56291,6 +56293,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Science strand: rabbits are small mammals with long ears and strong back legs that let them hop quickly, and they eat plants such as grass, clover, and garden vegetables.",
         "resourceLabel": "YouTube: Rabbits: Hopping Mammals of Meadows and Gardens",
         "resourceUrl": "https://www.youtube.com/results?search_query=Rabbits%3A%20Hopping%20Mammals%20of%20Meadows%20and%20Gardens%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=JELOU7kNVdg",
         "quiz": [
           {
             "q": "What helps a rabbit hop quickly?",
@@ -56373,6 +56376,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Social Studies strand: the CN Tower is a very tall tower in Toronto, Ontario, that people can visit to see far across the city and learn about Canadian engineering.",
         "resourceLabel": "YouTube: The CN Tower: A Famous Toronto Landmark",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20CN%20Tower%3A%20A%20Famous%20Toronto%20Landmark%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=gRBkwUWFj74",
         "quiz": [
           {
             "q": "In which city is the CN Tower located?",
