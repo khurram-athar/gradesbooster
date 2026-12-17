@@ -54346,6 +54346,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 2 Language strand: adding a silent e to the end of a word often changes a short vowel sound into a long vowel sound, such as turning cap into cape or kit into kite.",
         "resourceLabel": "YouTube: Silent e: How Adding e Changes a Vowel Sound",
         "resourceUrl": "https://www.youtube.com/results?search_query=Silent%20e%3A%20How%20Adding%20e%20Changes%20a%20Vowel%20Sound%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=zgdNAclckJg",
         "quiz": [
           {
             "q": "What does a silent e at the end of a word often do?",
@@ -54405,6 +54406,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn positional language, using the words left and right to describe the direction or side that an object or person is on.",
         "resourceLabel": "YouTube: Position Words: Left and Right",
         "resourceUrl": "https://www.youtube.com/results?search_query=Position%20Words%3A%20Left%20and%20Right%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=4Ia3xftuQO4",
         "quiz": [
           {
             "q": "A dog starts on the home square of a grid map and moves 3 squares right, then 2 squares up. How many squares did it move in total?",
@@ -54486,6 +54488,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 2 Science strand: wolves are wild relatives of dogs that live and hunt together in groups called packs, working as a team to find food and protect their territory.",
         "resourceLabel": "YouTube: Wolves: Pack Hunters of the Forest",
         "resourceUrl": "https://www.youtube.com/results?search_query=Wolves%3A%20Pack%20Hunters%20of%20the%20Forest%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=VKivzDA2_wM",
         "quiz": [
           {
             "q": "What is a group of wolves called?",
@@ -54545,6 +54548,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 2 Social Studies strand: the Arctic Ocean is the icy ocean that borders northern Canada, home to sea ice, unique wildlife, and northern communities.",
         "resourceLabel": "YouTube: The Arctic Ocean: Canadas Northern Coastline",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20Arctic%20Ocean%3A%20Canadas%20Northern%20Coastline%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=n-buTJDwyuI",
         "quiz": [
           {
             "q": "Which part of Canada does the Arctic Ocean border?",

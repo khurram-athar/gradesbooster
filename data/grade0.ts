@@ -51141,6 +51141,7 @@ const curriculum: DayContent[] = [
         "summary": "Kids practice asking clear questions to find out more information about a topic, a story, or something they are curious about.",
         "resourceLabel": "YouTube: Asking Questions to Learn More",
         "resourceUrl": "https://www.youtube.com/results?search_query=Asking%20Questions%20to%20Learn%20More%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=dYN1J-sFmXE",
         "topic": "Oral Communication & Presentation",
         "quiz": [
           {

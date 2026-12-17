@@ -45871,6 +45871,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 6 Language strand: a motif is a recurring image, symbol, or idea that appears repeatedly throughout a literary work, helping to reinforce its central themes.",
         "resourceLabel": "TVO Learn: Grade 6 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-6-language",
+        "videoUrl": "https://www.youtube.com/watch?v=isBKoIORntI",
         "quiz": [
           {
             "q": "What is a motif?",
@@ -45931,6 +45932,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 4 Math strand: to subtract fractions with unlike denominators, students find a common denominator, rewrite each fraction as an equivalent fraction, then subtract the numerators.",
         "resourceLabel": "YouTube: Fractions: Subtracting Fractions with Unlike Denominators",
         "resourceUrl": "https://www.youtube.com/results?search_query=Fractions%3A%20Subtracting%20Fractions%20with%20Unlike%20Denominators%20grade%206%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=jgGAJOe-Bgg",
         "quiz": [
           {
             "q": "What must fractions have before they can be subtracted directly?",
@@ -45991,6 +45993,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 6 Science strand: Earth behaves like a giant magnet with a magnetic field that stretches from pole to pole, and a compass needle aligns itself with this field to point toward magnetic north.",
         "resourceLabel": "TVO Learn: Grade 6 Science and Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-6-science-and-technology",
+        "videoUrl": "https://www.youtube.com/watch?v=OsQNHFlF8w4",
         "quiz": [
           {
             "q": "What does Earth behave like, according to scientists studying magnetism?",
@@ -46051,6 +46054,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn what the Paris Agreement is, why nearly every country in the world, including Canada, signed onto it in 2015, and what commitments Canada has made to help limit global climate change.",
         "resourceLabel": "YouTube: Canada and the Paris Climate Agreement",
         "resourceUrl": "https://www.youtube.com/results?search_query=Canada%20and%20the%20Paris%20Climate%20Agreement%20grade%206%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=LwQoMb4WHY8",
         "topic": "Environment & Sustainability (Social Studies)",
         "quiz": [
           {

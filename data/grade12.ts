@@ -45598,6 +45598,7 @@ const curriculum: DayContent[] = [
         "summary": "Students practice the reverse of function composition: given a composite function h(x), they identify component functions f(x) and g(x) such that h(x) = f(g(x)), recognizing the 'inner' and 'outer' functions.",
         "resourceLabel": "YouTube: Decomposing Composite Functions: Identifying Inner and Outer Functions",
         "resourceUrl": "https://www.youtube.com/results?search_query=Decomposing%20Composite%20Functions%3A%20Identifying%20Inner%20and%20Outer%20Functions%20grade%2012%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=NmfaC7etZms",
         "topic": "Functions: Combining & Composing",
         "quiz": [
           {
@@ -45658,6 +45659,7 @@ const curriculum: DayContent[] = [
         "summary": "Solve systems of parametric equations to determine whether two lines in 3D intersect, are parallel, or are skew, and find the point of intersection when one exists.",
         "resourceLabel": "YouTube: Vectors: Finding the Intersection of Two Lines in Three Dimensions",
         "resourceUrl": "https://www.youtube.com/results?search_query=Vectors%3A%20Finding%20the%20Intersection%20of%20Two%20Lines%20in%20Three%20Dimensions%20grade%2012%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=JJjbxL6NzD4",
         "quiz": [
           {
             "q": "Find the point of intersection of L1: (x,y,z) = (1,2,3) + t(1,1,2) and L2: (x,y,z) = (2,3,5) + s(2,1,3).",
@@ -45718,6 +45720,7 @@ const curriculum: DayContent[] = [
         "summary": "Students calculate the electric field strength and electric potential at a distance from a point charge using Coulomb's law relationships.",
         "resourceLabel": "YouTube: Electric Field and Electric Potential of a Point Charge",
         "resourceUrl": "https://www.youtube.com/results?search_query=Electric%20Field%20and%20Electric%20Potential%20of%20a%20Point%20Charge%20grade%2012%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=KzKsMZED1B4",
         "quiz": [
           {
             "q": "What does the electric field strength at a point represent?",

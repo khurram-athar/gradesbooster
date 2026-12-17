@@ -45854,6 +45854,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Language strand: a contronym is a single word that has two opposite meanings depending on context, such as the word dust, which can mean to remove fine particles or to sprinkle fine particles onto something, so a reader must rely on surrounding context to determine which meaning applies.",
         "resourceLabel": "TVO Learn: Grade 7 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-language",
+        "videoUrl": "https://www.youtube.com/watch?v=JP_b7Fs1vl0",
         "quiz": [
           {
             "q": "What is a contronym?",
@@ -45914,6 +45915,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Math strand: the Fibonacci sequence is a pattern of numbers in which each term is the sum of the two terms before it, beginning 0, 1, 1, 2, 3, 5, 8, 13, and this pattern appears repeatedly in nature, such as in the spiral arrangement of seeds in a sunflower head or the branching of certain plants.",
         "resourceLabel": "TVO Learn: Grade 7 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=LS6c9mXd77s",
         "quiz": [
           {
             "q": "How is each term in the Fibonacci sequence generated?",
@@ -45974,6 +45976,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Science strand: pollinators such as bees, butterflies, and some birds carry pollen between flowers, enabling many plants to reproduce, but declining pollinator populations, including sudden bee losses known as colony collapse disorder, threaten both wild ecosystems and the crops that depend on pollination for food production.",
         "resourceLabel": "TVO Learn: Grade 7 Science and Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-science-and-technology",
+        "videoUrl": "https://www.youtube.com/watch?v=Zgc5w-xyQa0",
         "quiz": [
           {
             "q": "What role do pollinators such as bees and butterflies play for many plants?",
@@ -46033,6 +46036,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Social Studies strand: after losing part of his leg to cancer, Canadian athlete Terry Fox began the Marathon of Hope in 1980, an attempt to run across Canada to raise money and awareness for cancer research, and although illness forced him to stop before completing the run, his effort inspired an ongoing annual fundraising run held in his name across Canada and the world.",
         "resourceLabel": "TVO Learn: Grade 7 Social Studies",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-social-studies",
+        "videoUrl": "https://www.youtube.com/watch?v=aRWu-9f6NOA",
         "quiz": [
           {
             "q": "Why did Terry Fox begin the Marathon of Hope in 1980?",

@@ -46773,6 +46773,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 5 Math strand: a prism is named according to the shape of its base, such as a triangular prism having triangular bases or a hexagonal prism having hexagonal bases, with rectangular faces connecting the two matching bases.",
         "resourceLabel": "TVO Learn: Grade 5 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-5-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=H2RUFKVZ7oQ",
         "quiz": [
           {
             "q": "How is a prism named?",
@@ -46833,6 +46834,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 3 Science strand: humans experience the world through five senses, sight, hearing, smell, taste, and touch, each linked to a specific sensory organ such as the eyes, ears, nose, tongue, and skin.",
         "resourceLabel": "YouTube: Science: The Five Senses and Sensory Organs",
         "resourceUrl": "https://www.youtube.com/results?search_query=Science%3A%20The%20Five%20Senses%20and%20Sensory%20Organs%20grade%205%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=QQFn3nosydw",
         "quiz": [
           {
             "q": "Which part of the eye controls how much light enters it?",
@@ -46893,6 +46895,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn about powwows and other contemporary Indigenous cultural celebrations, exploring their significance as gatherings that celebrate music, dance, regalia, and community connection.",
         "resourceLabel": "YouTube: Powwows and Indigenous Cultural Celebrations Today",
         "resourceUrl": "https://www.youtube.com/results?search_query=Powwows%20and%20Indigenous%20Cultural%20Celebrations%20Today%20grade%205%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=V8LRK4iRVPI",
         "topic": "Indigenous Peoples & First Nations",
         "quiz": [
           {

@@ -45671,6 +45671,7 @@ const curriculum: DayContent[] = [
         "summary": "Students calculate the area of a circular sector using the central angle as a fraction of the full circle's area, applying this to real-world contexts like pizza slices and pie charts.",
         "resourceLabel": "YouTube: Circle Geometry: Area of a Sector",
         "resourceUrl": "https://www.youtube.com/results?search_query=Circle%20Geometry%3A%20Area%20of%20a%20Sector%20grade%2010%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=u8JFdwmBvvQ",
         "topic": "2D/3D Geometry & Shapes",
         "quiz": [
           {
@@ -45731,6 +45732,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 Science strand: food spoilage occurs when microorganisms and chemical reactions such as oxidation break down the compounds in food, and preservation methods including refrigeration, drying, canning, and the addition of salt or acid work by slowing microbial growth or altering the chemical conditions food needs to spoil.",
         "resourceLabel": "TVO Learn: Grade 10 Science",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-science",
+        "videoUrl": "https://www.youtube.com/watch?v=MKHXFu9Wvoc",
         "quiz": [
           {
             "q": "What commonly causes food spoilage?",

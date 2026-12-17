@@ -48912,6 +48912,7 @@ const curriculum: DayContent[] = [
         "summary": "Kindergarten Language strand: the -oy word family shares the same ending sound, as in boy, toy, joy, and Roy.",
         "resourceLabel": "YouTube: Word Families: -oy Words",
         "resourceUrl": "https://www.youtube.com/results?search_query=Word%20Families%3A%20-oy%20Words%20grade%203%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=oZZ74JNXaCQ",
         "quiz": [
           {
             "q": "Which word belongs to the -oy family?",
@@ -48995,6 +48996,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 3 Math strand: a hundred chart can be used to multiply by skip counting, moving through the chart in equal jumps that match the multiplication facts being practised.",
         "resourceLabel": "TVO Learn: Grade 3 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-3-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=MgeDrMXT_Mo",
         "quiz": [
           {
             "q": "What does skip counting on a hundred chart involve?",
@@ -49055,6 +49057,7 @@ const curriculum: DayContent[] = [
         "summary": "Students plant identical seeds in sandy, clay, and mixed garden soil, keeping water and light the same, then observe and record which soil produces the healthiest seedlings.",
         "resourceLabel": "YouTube: Science Inquiry: Which Soil Grows the Best Plants?",
         "resourceUrl": "https://www.youtube.com/results?search_query=Science%20Inquiry%3A%20Which%20Soil%20Grows%20the%20Best%20Plants%3F%20grade%203%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=RlscZuGejis",
         "topic": "Earth Materials & Land (Basic)",
         "quiz": [
           {
@@ -49115,6 +49118,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 3 Social Studies strand: Canadian Thanksgiving is a holiday in October when families gather to share a meal and give thanks for the harvest and other good things in their lives.",
         "resourceLabel": "TVO Learn: Grade 3 Social Studies",
         "resourceUrl": "https://tvolearn.com/pages/grade-3-social-studies",
+        "videoUrl": "https://www.youtube.com/watch?v=75jdxIqMZTY",
         "quiz": [
           {
             "q": "In which month is Canadian Thanksgiving celebrated?",
