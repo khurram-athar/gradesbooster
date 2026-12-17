@@ -54614,6 +54614,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 2 Language strand: when a vowel is followed by the letter r, the r changes how the vowel sounds, as in the ar of car, the or of for, and the er of her.",
         "resourceLabel": "YouTube: R-Controlled Vowels: ar, or, and er",
         "resourceUrl": "https://www.youtube.com/results?search_query=R-Controlled%20Vowels%3A%20ar%2C%20or%2C%20and%20er%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=MAj5yKYRr8I",
         "quiz": [
           {
             "q": "What does an r-controlled vowel mean?",
@@ -54673,6 +54674,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 2 Math strand: benchmark fractions like zero, one-half, and one are useful reference points that help estimate whether another fraction is close to none, half, or a whole.",
         "resourceLabel": "YouTube: Fractions: Benchmark Fractions — Zero, One-Half, and One",
         "resourceUrl": "https://www.youtube.com/results?search_query=Fractions%3A%20Benchmark%20Fractions%20%E2%80%94%20Zero%2C%20One-Half%2C%20and%20One%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=vJXkxu7JIOo",
         "quiz": [
           {
             "q": "What are benchmark fractions used for?",
@@ -54733,6 +54735,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 2 Science strand: elephants are the largest land animals on Earth, known for their long trunks, large ears, and strong family bonds within their herds.",
         "resourceLabel": "YouTube: Elephants: The Largest Land Animals",
         "resourceUrl": "https://www.youtube.com/results?search_query=Elephants%3A%20The%20Largest%20Land%20Animals%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=LpzwxDqVDtc",
         "quiz": [
           {
             "q": "What are elephants known for being?",
@@ -54793,6 +54796,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 2 Social Studies strand: Indigenous peoples across Canada traditionally built different kinds of homes suited to their environment, including longhouses, tipis, and igloos.",
         "resourceLabel": "YouTube: Traditional Indigenous Homes: Longhouses, Tipis, and Igloos",
         "resourceUrl": "https://www.youtube.com/results?search_query=Traditional%20Indigenous%20Homes%3A%20Longhouses%2C%20Tipis%2C%20and%20Igloos%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=2BNkeqzSR5Y",
         "quiz": [
           {
             "q": "What is a longhouse?",
