@@ -13271,7 +13271,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Reading strand: a frame narrative is a story structure in which one story is told within the context of another, often using an outer story to introduce or provide perspective on an inner story.",
         "resourceLabel": "YouTube: Reading: Analyzing Frame Narratives",
         "resourceUrl": "https://www.youtube.com/results?search_query=Reading%3A%20Analyzing%20Frame%20Narratives%20grade%2011%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=e9_Ize7ZDwg",
+        "videoUrl": "https://www.youtube.com/watch?v=88A8FjsZHPk",
         "quiz": [
           {
             "q": "A frame narrative is best described as a structure in which ___.",

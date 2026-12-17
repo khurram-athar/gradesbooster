@@ -28683,7 +28683,7 @@ const curriculum: DayContent[] = [
           }
         ],
         "topic": "Reading: Fiction & Story Elements",
-        "videoUrl": "https://www.youtube.com/watch?v=e9_Ize7ZDwg"
+        "videoUrl": "https://www.youtube.com/watch?v=88A8FjsZHPk"
       },
       {
         "subject": "Math",

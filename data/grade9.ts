@@ -13971,7 +13971,7 @@ const curriculum: DayContent[] = [
         "summary": "Students examine how authors use a 'story within a story' structure, exploring how the outer frame shapes a reader's interpretation of the inner tale.",
         "resourceLabel": "YouTube: Reading: Analyzing Frame Narratives and Nested Stories",
         "resourceUrl": "https://www.youtube.com/results?search_query=Reading%3A%20Analyzing%20Frame%20Narratives%20and%20Nested%20Stories%20grade%209%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=e9_Ize7ZDwg",
+        "videoUrl": "https://www.youtube.com/watch?v=88A8FjsZHPk",
         "topic": "Reading Comprehension & Strategies",
         "quiz": [
           {
@@ -14982,7 +14982,7 @@ const curriculum: DayContent[] = [
           },
           {
             "label": "Frame Narratives",
-            "url": "https://www.youtube.com/watch?v=e9_Ize7ZDwg"
+            "url": "https://www.youtube.com/watch?v=88A8FjsZHPk"
           }
         ],
         "quiz": [
