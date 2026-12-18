@@ -41458,6 +41458,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 8 Language strand: online reviews and influencer endorsements can shape consumer opinions, but paid partnerships, fake reviews, and undisclosed sponsorships make it important for media consumers to evaluate the credibility of online recommendations.",
         "resourceLabel": "TVO Learn: Grade 8 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-8-language",
+        "videoUrl": "https://www.youtube.com/watch?v=S0MK_OUbKHw",
         "quiz": [
           {
             "q": "What can shape consumer opinions online?",

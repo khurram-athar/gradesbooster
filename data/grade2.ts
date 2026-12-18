@@ -50115,6 +50115,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 2 Language strand: a word sort is an activity where students group words that share a spelling pattern, sound, or meaning to notice patterns in language.",
         "resourceLabel": "YouTube: Word Sorts: Grouping Words by Spelling Pattern",
         "resourceUrl": "https://www.youtube.com/results?search_query=Word%20Sorts%3A%20Grouping%20Words%20by%20Spelling%20Pattern%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=27iazUclv44",
         "quiz": [
           {
             "q": "What is a word sort?",
