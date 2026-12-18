@@ -45903,6 +45903,7 @@ const curriculum: DayContent[] = [
         "summary": "Introduces well-known symbols of Canada, including the maple leaf and the beaver, and what they represent about the country.",
         "resourceLabel": "YouTube: Canadian Symbols: The Maple Leaf and the Beaver",
         "resourceUrl": "https://www.youtube.com/results?search_query=Canadian%20Symbols%3A%20The%20Maple%20Leaf%20and%20the%20Beaver%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=NPAkPxWBeko",
         "topic": "Famous Canadians & History (Basic)",
         "quiz": [
           {

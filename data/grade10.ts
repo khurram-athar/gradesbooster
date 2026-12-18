@@ -40731,6 +40731,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 History strand: the Veterans Charter was a package of federal programs introduced after the Second World War to help returning Canadian soldiers reintegrate into civilian life through education grants, job placement support, and assistance purchasing homes or farms.",
         "resourceLabel": "TVO Learn: Grade 10 History",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-history",
+        "videoUrl": "https://www.youtube.com/watch?v=pa0R6xWMczw",
         "quiz": [
           {
             "q": "What was the Veterans Charter?",
