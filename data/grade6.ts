@@ -46181,6 +46181,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 4 Math strand: the surface area of a rectangular prism is the total area of all six of its faces, found by calculating the area of each face and adding them together.",
         "resourceLabel": "YouTube: Geometry: Surface Area of Rectangular Prisms",
         "resourceUrl": "https://www.youtube.com/results?search_query=Geometry%3A%20Surface%20Area%20of%20Rectangular%20Prisms%20grade%206%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=dCD02kuobnY",
         "quiz": [
           {
             "q": "What is surface area?",
@@ -46241,6 +46242,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Science strand: after we eat, food travels through our body from the mouth to the stomach, where our body breaks it down for energy.",
         "resourceLabel": "YouTube: The Digestive System: Where Food Goes",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20Digestive%20System%3A%20Where%20Food%20Goes%20grade%206%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=Og5xAdC8EUI",
         "quiz": [
           {
             "q": "Where does food first enter the digestive system?",
@@ -46324,6 +46326,7 @@ const curriculum: DayContent[] = [
         "summary": "Students trace the journey of common grocery items from farm or fishery to the family table, learning about growing, processing, packaging, and transportation, and how climate and geography shape what foods come from where.",
         "resourceLabel": "YouTube: Where Our Food Comes From: Supply Chains",
         "resourceUrl": "https://www.youtube.com/results?search_query=Where%20Our%20Food%20Comes%20From%3A%20Supply%20Chains%20grade%206%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=WazK8e88axE",
         "topic": "Economy, Trade & Currency",
         "quiz": [
           {

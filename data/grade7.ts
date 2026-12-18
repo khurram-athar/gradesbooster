@@ -46103,6 +46103,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Language strand: setup and payoff is a storytelling principle, often summarized by the phrase Chekhovs Gun, which holds that a significant detail introduced early in a story, such as a gun mentioned in an early scene, should eventually play a meaningful role later in the plot, or it should not have been included at all.",
         "resourceLabel": "TVO Learn: Grade 7 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-language",
+        "videoUrl": "https://www.youtube.com/watch?v=hRNbPdKSkL4",
         "quiz": [
           {
             "q": "What does the storytelling principle known as Chekhov’s Gun suggest?",
@@ -46163,6 +46164,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Math strand: age and number word problems can be solved by assigning a variable to an unknown quantity, such as a persons current age, then translating the relationships described in words, such as being twice as old in a certain number of years, into an algebraic equation that can be solved for the variable.",
         "resourceLabel": "TVO Learn: Grade 7 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=b9YMbDH02rM",
         "quiz": [
           {
             "q": "What is the first general step in solving an age or number word problem algebraically?",
@@ -46223,6 +46225,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Science strand: a delta forms where a river deposits sediment as it slows down and meets a larger body of water, often spreading into fan-shaped land, while an estuary is the area where fresh river water mixes with salty ocean water, creating a unique, nutrient-rich habitat for many species.",
         "resourceLabel": "TVO Learn: Grade 7 Science and Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-science-and-technology",
+        "videoUrl": "https://www.youtube.com/watch?v=_UdYKNqXmeQ",
         "quiz": [
           {
             "q": "What causes a river delta to form?",
@@ -46283,6 +46286,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Social Studies strand: the Alberta oil sands contain one of the largest deposits of bitumen, a thick, heavy form of petroleum, in the world, and their development has made Canada a major energy exporter while also raising ongoing debates about environmental impact, Indigenous land rights, and the future of fossil fuel dependence.",
         "resourceLabel": "TVO Learn: Grade 7 Social Studies",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-social-studies",
+        "videoUrl": "https://www.youtube.com/watch?v=nJzseWUFE4g",
         "quiz": [
           {
             "q": "What resource is found in large quantities in the Alberta oil sands?",

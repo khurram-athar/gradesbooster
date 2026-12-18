@@ -45955,6 +45955,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 English strand: an epic is a long narrative poem that follows a hero of great cultural significance through a series of trials often spanning vast distances or timescales, traditionally opening with an invocation to a muse and employing an elevated, formal style suited to its grand subject matter.",
         "resourceLabel": "TVO Learn: Grade 11 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-english",
+        "videoUrl": "https://www.youtube.com/watch?v=7aAXNg87IjI",
         "quiz": [
           {
             "q": "What kind of narrative is an epic?",
@@ -46014,6 +46015,7 @@ const curriculum: DayContent[] = [
         "summary": "Students analyze scatter plots to describe the strength and direction of correlation between two variables and use a line of best fit to make predictions.",
         "resourceLabel": "YouTube: Statistics: Correlation and the Line of Best Fit",
         "resourceUrl": "https://www.youtube.com/results?search_query=Statistics%3A%20Correlation%20and%20the%20Line%20of%20Best%20Fit%20grade%2011%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=agqH84evpnk",
         "topic": "Statistics & Data",
         "quiz": [
           {
@@ -46074,6 +46076,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Biology strand: plants have evolved a range of seed dispersal strategies, from lightweight winged or feathery seeds carried by wind, to buoyant seeds that float on water, to fruits and burrs that attract or attach to animals, all of which reduce competition with the parent plant and help colonize new habitats.",
         "resourceLabel": "TVO Learn: Grade 11 Biology",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-biology",
+        "videoUrl": "https://www.youtube.com/watch?v=XElVeDsDpUw",
         "quiz": [
           {
             "q": "What is one strategy plants use to disperse seeds by wind?",
@@ -46134,6 +46137,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Chemistry strand: significant figures represent the digits in a measurement that carry meaningful information about its precision, and applying consistent rules for significant figures in calculations ensures that a final answer does not falsely imply more precision than the original measured data actually supports.",
         "resourceLabel": "TVO Learn: Grade 11 Chemistry",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-chemistry",
+        "videoUrl": "https://www.youtube.com/watch?v=Gn97hpEkTiM",
         "quiz": [
           {
             "q": "What do significant figures represent in a measurement?",

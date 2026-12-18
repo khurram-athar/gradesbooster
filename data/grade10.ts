@@ -45857,6 +45857,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 English strand: a split infinitive occurs when a word, usually an adverb, is placed between the word to and the verb that follows it, as in to boldly go, a construction once widely considered incorrect but now generally accepted in modern usage when it improves clarity or emphasis.",
         "resourceLabel": "TVO Learn: Grade 10 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-english",
+        "videoUrl": "https://www.youtube.com/watch?v=NatcZi3JvNE",
         "quiz": [
           {
             "q": "What is a split infinitive?",
@@ -45917,6 +45918,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 Math strand: a locus is the set of all points that satisfy a given geometric condition, such as a fixed distance from a point or an equal distance from two points, and locus problems ask students to describe or sketch the shape formed by all such points.",
         "resourceLabel": "TVO Learn: Grade 10 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=vNeR6CycdOQ",
         "quiz": [
           {
             "q": "What is a locus in geometry?",
@@ -45977,6 +45979,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 Science strand: ocean tides are the periodic rise and fall of sea level caused primarily by the gravitational pull of the moon and, to a lesser extent, the sun, producing predictable high and low tide cycles that vary with the relative positions of the Earth, moon, and sun.",
         "resourceLabel": "TVO Learn: Grade 10 Science",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-science",
+        "videoUrl": "https://www.youtube.com/watch?v=3RdkXs8BibE",
         "quiz": [
           {
             "q": "What primarily causes ocean tides?",
@@ -46037,6 +46040,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 History strand: in the 1970s the federal government began converting Canada from imperial to metric measurement in weather reporting, road signs, and consumer goods, a gradual process intended to align Canadian trade and daily life with the metric standard used by most of the world.",
         "resourceLabel": "TVO Learn: Grade 10 History",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-history",
+        "videoUrl": "https://www.youtube.com/watch?v=fzc8NG2rzmA",
         "quiz": [
           {
             "q": "What change did the federal government begin implementing in the 1970s?",

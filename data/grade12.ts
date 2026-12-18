@@ -45786,6 +45786,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 12 English strand: cyberpunk is a science fiction subgenre that combines advanced computer and biotechnology with a gritty, high-tech-low-life urban setting, typically depicting powerful corporations, decaying social order, and characters navigating a world where technology has outpaced its ethical or political control.",
         "resourceLabel": "TVO Learn: Grade 12 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-12-english",
+        "videoUrl": "https://www.youtube.com/watch?v=MyMl0mhCuCM",
         "quiz": [
           {
             "q": "What two elements does cyberpunk combine as central features of its setting?",
@@ -45845,6 +45846,7 @@ const curriculum: DayContent[] = [
         "summary": "Students find the inverse of a function algebraically by switching x and y and solving, verify that two functions are inverses using composition, and relate the graphs of a function and its inverse as reflections in the line y = x.",
         "resourceLabel": "YouTube: Inverse Functions: Finding and Verifying",
         "resourceUrl": "https://www.youtube.com/results?search_query=Inverse%20Functions%3A%20Finding%20and%20Verifying%20grade%2012%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=8GEGnSEJA2s",
         "topic": "Functions: Combining & Composing",
         "quiz": [
           {
@@ -45966,6 +45968,7 @@ const curriculum: DayContent[] = [
         "summary": "Students study how circular apertures diffract light, producing an Airy pattern of concentric bright and dark rings rather than simple slit fringes. The Rayleigh criterion is introduced as the standard for determining when two point sources can just be resolved, using θ = 1.22λ/D. This lesson connects diffraction theory to the practical resolving power of telescopes and other optical instruments.",
         "resourceLabel": "YouTube: Diffraction from Circular Apertures and the Rayleigh Criterion",
         "resourceUrl": "https://www.youtube.com/results?search_query=Diffraction%20from%20Circular%20Apertures%20and%20the%20Rayleigh%20Criterion%20grade%2012%20physics%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=ef211FCxlfs",
         "quiz": [
           {
             "q": "For light passing through a circular aperture of diameter D, the angular position of the first diffraction minimum is given by:",
