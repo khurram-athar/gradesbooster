@@ -2324,7 +2324,7 @@ const curriculum: DayContent[] = [
         "summary": "Students examine mathematical proof — direct proof, proof by contradiction, and mathematical induction — developing the formal reasoning skills required for university mathematics.",
         "resourceLabel": "Organic Chemistry Tutor: Mathematical Induction Practice Problems",
         "resourceUrl": "https://www.youtube.com/watch?v=tHNVX3e9zd0",
-        "videoUrl": "https://www.youtube.com/watch?v=tHNVX3e9zd0",
+        "videoUrl": "https://www.youtube.com/watch?v=0YqZIHFmVzg",
         "quiz": [
           {
             "q": "A direct proof establishes a theorem by ___.",
@@ -4242,7 +4242,7 @@ const curriculum: DayContent[] = [
         "summary": "Students apply feminist, Marxist, and psychoanalytic critical lenses to literary texts, understanding how theory shapes interpretation.",
         "resourceLabel": "TED-Ed: Literature",
         "resourceUrl": "https://www.youtube.com/watch?v=J8rU-NmCjLA",
-        "videoUrl": "https://www.youtube.com/watch?v=_Vh2miANqUA",
+        "videoUrl": "https://www.youtube.com/watch?v=dTdnKs-cpgQ",
         "quiz": [
           {
             "q": "Applying a critical lens to a text means ___.",
@@ -6104,7 +6104,7 @@ const curriculum: DayContent[] = [
         "summary": "Practice computing repeated derivatives of a function to discover a pattern that predicts a higher-order derivative, using polynomial, trigonometric, and exponential examples.",
         "resourceLabel": "YouTube: Derivatives: Finding a Pattern in Higher-Order Derivatives",
         "resourceUrl": "https://www.youtube.com/results?search_query=Derivatives%3A%20Finding%20a%20Pattern%20in%20Higher-Order%20Derivatives%20grade%2012%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=WaMvWIay8QQ",
+        "videoUrl": "https://www.youtube.com/watch?v=BLkz5LGWihw",
         "quiz": [
           {
             "q": "For f(x) = x^5, find f''(x), the second derivative.",
@@ -14774,7 +14774,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 12 English strand review: this lesson revisits existentialist philosophy in the novel, media literacy around synthetic media, diasporic identity, and the stylistic use of semicolons and colons from Days 51-59.",
         "resourceLabel": "TVO Learn: Grade 12 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-12-english",
-        "videoUrl": "https://www.youtube.com/watch?v=MZ_6u7JbvU0",
+        "videoUrl": "https://www.youtube.com/watch?v=O_-XAcdzb6Y",
         "videoUrls": [
           {
             "label": "Existentialist Philosophy",
@@ -27458,7 +27458,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 12 Advanced Functions strand: the inclusion-exclusion principle counts the size of a union of overlapping sets by adding the sizes of the individual sets, then subtracting the sizes of their pairwise intersections, and adding back higher-order intersections to correct for overcounting.",
         "resourceLabel": "TVO Learn: Grade 12 Advanced Functions",
         "resourceUrl": "https://tvolearn.com/pages/grade-12-advanced-functions",
-        "videoUrl": "https://www.youtube.com/watch?v=GS7dIWA6Hpo",
+        "videoUrl": "https://www.youtube.com/watch?v=oOlsnz5aCm0",
         "quiz": [
           {
             "q": "What problem does the inclusion-exclusion principle solve when counting the elements in a union of overlapping sets?",
@@ -29931,11 +29931,11 @@ const curriculum: DayContent[] = [
             "answer": 0
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=_Vh2miANqUA",
+        "videoUrl": "https://www.youtube.com/watch?v=hsSL6kr7Cs4",
         "videoUrls": [
           {
             "label": "Literary Theory",
-            "url": "https://www.youtube.com/watch?v=_Vh2miANqUA"
+            "url": "https://www.youtube.com/watch?v=hsSL6kr7Cs4"
           },
           {
             "label": "Poetic Form",
@@ -45075,11 +45075,11 @@ const curriculum: DayContent[] = [
             "answer": 2
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=_Vh2miANqUA",
+        "videoUrl": "https://www.youtube.com/watch?v=hsSL6kr7Cs4",
         "videoUrls": [
           {
             "label": "Theory",
-            "url": "https://www.youtube.com/watch?v=_Vh2miANqUA"
+            "url": "https://www.youtube.com/watch?v=hsSL6kr7Cs4"
           },
           {
             "label": "Public Rhetoric",

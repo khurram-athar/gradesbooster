@@ -3635,7 +3635,7 @@ const curriculum: DayContent[] = [
         "summary": "Students synthesise their learning about cells, reproduction, genetics, and body systems, connecting ideas across the strand.",
         "resourceLabel": "YouTube: Cells: Review and Synthesis",
         "resourceUrl": "https://www.youtube.com/results?search_query=Cells%3A%20Review%20and%20Synthesis%20grade%208%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=LiR0wNi1JHg",
+        "videoUrl": "https://www.youtube.com/watch?v=6mgkoqcm6Sg",
         "quiz": [
           {
             "q": "Which correctly shows the flow of genetic information?",
@@ -25016,7 +25016,7 @@ const curriculum: DayContent[] = [
             "answer": 0
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=BCCA1n-AoPs"
+        "videoUrl": "https://www.youtube.com/watch?v=6qnIBOnJZpE"
       }
     ]
   },
