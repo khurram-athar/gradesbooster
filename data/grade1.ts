@@ -36330,7 +36330,7 @@ const curriculum: DayContent[] = [
           }
         ],
         "topic": "Canadian Identity & Symbols",
-        "videoUrl": "https://www.youtube.com/watch?v=BhO9RkR77AA"
+        "videoUrl": "https://www.youtube.com/watch?v=aRWu-9f6NOA"
       }
     ]
   },
@@ -53438,6 +53438,7 @@ const curriculum: DayContent[] = [
         "summary": "Students use positional vocabulary -- inside, outside, left, and right -- to describe where objects are located relative to themselves and to other objects.",
         "resourceLabel": "YouTube: Position Words: Inside, Outside, Left, and Right",
         "resourceUrl": "https://www.youtube.com/results?search_query=Position%20Words%3A%20Inside%2C%20Outside%2C%20Left%2C%20and%20Right%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=ykmFyHJq6FY",
         "topic": "Spatial Sense",
         "quiz": [
           {

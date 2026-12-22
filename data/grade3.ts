@@ -1072,7 +1072,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn and practise multiplication facts with factors up to 5.",
         "resourceLabel": "YouTube: Multiplication: Facts to 5",
         "resourceUrl": "https://www.youtube.com/results?search_query=Multiplication%3A%20Facts%20to%205%20grade%203%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=vmQgOqE8r_Y",
+        "videoUrl": "https://www.youtube.com/watch?v=NGs-j7AV1FY",
         "quiz": [
           {
             "q": "2 × 5 = ?",
@@ -4447,7 +4447,7 @@ const curriculum: DayContent[] = [
         "summary": "Students explore the difference between goods (physical products) and services (activities that meet needs), and how they are exchanged.",
         "resourceLabel": "YouTube: Economy: Goods and Services",
         "resourceUrl": "https://www.youtube.com/results?search_query=Economy%3A%20Goods%20and%20Services%20grade%203%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=2Nf1tNQlPYw",
+        "videoUrl": "https://www.youtube.com/watch?v=W6rx-fxJeVs",
         "quiz": [
           {
             "q": "Goods are ___.",
@@ -17249,7 +17249,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 3 Social Studies strand: Canada’s currency includes coins, like the loonie and toonie, and paper bills, each showing important Canadian symbols and images.",
         "resourceLabel": "TVO Learn: Grade 3 Social Studies",
         "resourceUrl": "https://tvolearn.com/pages/grade-3-social-studies",
-        "videoUrl": "https://www.youtube.com/watch?v=qY5kN665hsg",
+        "videoUrl": "https://www.youtube.com/watch?v=5CoUuOTHv4Y",
         "quiz": [
           {
             "q": "Canada’s currency includes coins and ___.",
@@ -17566,7 +17566,7 @@ const curriculum: DayContent[] = [
           },
           {
             "label": "Canada's Currency",
-            "url": "https://www.youtube.com/watch?v=qY5kN665hsg"
+            "url": "https://www.youtube.com/watch?v=5CoUuOTHv4Y"
           }
         ],
         "quiz": [
@@ -47888,8 +47888,9 @@ const curriculum: DayContent[] = [
         "subject": "Math",
         "title": "Financial Literacy: Splitting a Bill Fairly Among Friends",
         "summary": "Grade 3 Math strand: when a group of friends shares a cost, such as a pizza, the total amount can be divided evenly among everyone to figure out how much each person should pay.",
-        "resourceLabel": "TVO Learn: Grade 3 Mathematics",
-        "resourceUrl": "https://tvolearn.com/pages/grade-3-mathematics",
+        "resourceLabel": "YouTube: Financial Literacy: Splitting a Bill Fairly Among Friends",
+        "resourceUrl": "https://www.youtube.com/results?search_query=Financial%20Literacy%3A%20Splitting%20a%20Bill%20Fairly%20Among%20Friends%20grade%203%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=hwJjE9On510",
         "quiz": [
           {
             "q": "If a pizza costs 12 dollars and is shared evenly among 4 friends, how much does each friend pay?",

@@ -3822,7 +3822,7 @@ const curriculum: DayContent[] = [
         "summary": "Students multiply polynomials: monomial × polynomial and binomial × binomial using the distributive property and FOIL.",
         "resourceLabel": "YouTube: Algebra: Multiplying Polynomials",
         "resourceUrl": "https://www.youtube.com/results?search_query=Algebra%3A%20Multiplying%20Polynomials%20grade%208%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=ZvL9aDGNHqA",
+        "videoUrl": "https://www.youtube.com/watch?v=cEI8DFTe1zc",
         "quiz": [
           {
             "q": "To multiply 3x(2x + 5), you apply ___.",
@@ -5795,7 +5795,7 @@ const curriculum: DayContent[] = [
         "summary": "Students closely analyse poems from different traditions and periods. They examine structure, diction, imagery, figurative language, and theme.",
         "resourceLabel": "YouTube: Reading: Poetry Analysis",
         "resourceUrl": "https://www.youtube.com/results?search_query=Reading%3A%20Poetry%20Analysis%20grade%208%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=-RqwPj_J_IU",
+        "videoUrl": "https://www.youtube.com/watch?v=o3x-g5qRCYw",
         "quiz": [
           {
             "q": "Close reading of a poem means ___.",
@@ -13744,7 +13744,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 6 Social Studies strand: the Industrial Revolution was a period of rapid technological and economic change, beginning in the late 1700s, that transformed how goods were produced and how people lived and worked.",
         "resourceLabel": "YouTube: The Industrial Revolution: Causes and Effects",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20Industrial%20Revolution%3A%20Causes%20and%20Effects%20grade%208%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=zjK7PWmRRyg",
+        "videoUrl": "https://www.youtube.com/watch?v=xLhNP0qp38Q",
         "quiz": [
           {
             "q": "The Industrial Revolution brought major changes to how ___.",
@@ -16532,11 +16532,11 @@ const curriculum: DayContent[] = [
         "summary": "Grade 6 Social Studies strand: this review lesson revisits key ideas from Days 51-60, including the Industrial Revolution, women’s suffrage, the Berlin Wall, apartheid, and post-war reconstruction.",
         "resourceLabel": "YouTube: Review: Revolutions, Rights, and Global Change",
         "resourceUrl": "https://www.youtube.com/results?search_query=Review%3A%20Revolutions%2C%20Rights%2C%20and%20Global%20Change%20grade%208%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=zjK7PWmRRyg",
+        "videoUrl": "https://www.youtube.com/watch?v=xLhNP0qp38Q",
         "videoUrls": [
           {
             "label": "Industrial Revolution",
-            "url": "https://www.youtube.com/watch?v=zjK7PWmRRyg"
+            "url": "https://www.youtube.com/watch?v=xLhNP0qp38Q"
           },
           {
             "label": "Human Rights",
@@ -30132,7 +30132,7 @@ const curriculum: DayContent[] = [
           },
           {
             "label": "Reading Analysis",
-            "url": "https://www.youtube.com/watch?v=-RqwPj_J_IU"
+            "url": "https://www.youtube.com/watch?v=o3x-g5qRCYw"
           }
         ]
       },
@@ -33434,7 +33434,7 @@ const curriculum: DayContent[] = [
         "summary": "Students calculate the area of a circle using A = πr² and solve problems involving circular regions, including finding the radius from a given area.",
         "resourceLabel": "YouTube: Area of a Circle",
         "resourceUrl": "https://www.youtube.com/results?search_query=Area%20of%20a%20Circle%20grade%208%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=D4nGkWOPb6M",
+        "videoUrl": "https://www.youtube.com/watch?v=YokKp3pwVFc",
         "topic": "Measurement: Perimeter & Area",
         "quiz": [
           {

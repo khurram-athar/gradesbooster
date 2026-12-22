@@ -19413,7 +19413,7 @@
         "summary": "Grade 9 Number Sense strand: rational numbers can be expressed as a ratio of two integers, irrational numbers cannot, and together rational and irrational numbers make up the set of real numbers.",
         "resourceLabel": "TVO Learn: Grade 9 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-mathematics",
-        "videoUrl": "https://www.youtube.com/watch?v=Th9mT4TxvOI",
+        "videoUrl": "https://www.youtube.com/watch?v=hNk2xr4MUS8",
         "quiz": [
           {
             "q": "A rational number can always be expressed as ___.",
@@ -19785,7 +19785,7 @@
         "summary": "Ontario Grade 7 Social Studies Heritage and Identity strand: Canada played a significant role in World War II, contributing troops, resources, and industrial production, which also led to major social changes at home.",
         "resourceLabel": "YouTube: Canada in World War II",
         "resourceUrl": "https://www.youtube.com/results?search_query=Canada%20in%20World%20War%20II%20grade%209%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=9wRAk6Oq0-I",
+        "videoUrl": "https://www.youtube.com/watch?v=HMxmEI8R4Bo",
         "quiz": [
           {
             "q": "Canada contributed to World War II through ___.",
@@ -26560,7 +26560,7 @@
           }
         ],
         "topic": "Fractions",
-        "videoUrl": "https://www.youtube.com/watch?v=50lGnME56I4"
+        "videoUrl": "https://www.youtube.com/watch?v=GYNK6NDNEFk"
       },
       {
         "subject": "Science",
@@ -42843,8 +42843,27 @@
         "subject": "Language",
         "title": "Language Review: Elliptical Constructions, Antagonists, Obituaries, and Complaint Letters",
         "summary": "Grade 9 Language strand review: students revisit elliptical constructions, antagonists and their narrative function, writing an obituary, subject complements and predicate adjectives, and writing a formal complaint letter from Days 161-169.",
-        "resourceLabel": "TVO Learn: Grade 9 English",
-        "resourceUrl": "https://tvolearn.com/pages/grade-9-english",
+        "resourceLabel": "YouTube: Language Review: Elliptical Constructions, Antagonists, Obituaries, and Complaint Letters",
+        "resourceUrl": "https://www.youtube.com/results?search_query=Language%20Review%3A%20Elliptical%20Constructions%2C%20Antagonists%2C%20Obituaries%2C%20and%20Complaint%20Letters%20grade%209%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=64-uoP3Vce0",
+        "videoUrls": [
+          {
+            "label": "Elliptical Constructions",
+            "url": "https://www.youtube.com/watch?v=64-uoP3Vce0"
+          },
+          {
+            "label": "Antagonists",
+            "url": "https://www.youtube.com/watch?v=5wGAZfnwAyk"
+          },
+          {
+            "label": "Writing an Obituary",
+            "url": "https://www.youtube.com/watch?v=ACxIG9--jcs"
+          },
+          {
+            "label": "Formal Complaint Letter",
+            "url": "https://www.youtube.com/watch?v=BFQkURu1yPk"
+          }
+        ],
         "quiz": [
           {
             "q": "What is an elliptical construction?",
@@ -43024,8 +43043,27 @@
         "subject": "SocialStudies",
         "title": "Social Studies Review: Congestion Pricing, Cruise Tourism, High-Speed Rail, and Company Towns",
         "summary": "Grade 9 Social Studies (Geography) strand review: students revisit urban congestion pricing, cruise tourism and port cities, high-speed rail networks, desert agriculture and irrigation, and company towns from Days 161-169.",
-        "resourceLabel": "TVO Learn: Grade 9 Geography",
-        "resourceUrl": "https://tvolearn.com/pages/grade-9-geography",
+        "resourceLabel": "YouTube: Social Studies Review: Congestion Pricing, Cruise Tourism, High-Speed Rail, and Company Towns",
+        "resourceUrl": "https://www.youtube.com/results?search_query=Social%20Studies%20Review%3A%20Congestion%20Pricing%2C%20Cruise%20Tourism%2C%20High-Speed%20Rail%2C%20and%20Company%20Towns%20grade%209%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=hgurrvho_Ug",
+        "videoUrls": [
+          {
+            "label": "Congestion Pricing",
+            "url": "https://www.youtube.com/watch?v=hgurrvho_Ug"
+          },
+          {
+            "label": "Cruise Tourism",
+            "url": "https://www.youtube.com/watch?v=EZlgM_u4Ghg"
+          },
+          {
+            "label": "High-Speed Rail",
+            "url": "https://www.youtube.com/watch?v=e8rTMumc6i8"
+          },
+          {
+            "label": "Company Towns",
+            "url": "https://www.youtube.com/watch?v=ppzwh9B3_0k"
+          }
+        ],
         "quiz": [
           {
             "q": "What is congestion pricing?",
@@ -45088,8 +45126,9 @@
         "subject": "Language",
         "title": "Writing: Writing a Press Release",
         "summary": "Grade 9 Language strand: a press release is a concise, factual document written to announce newsworthy information to media outlets, typically following an inverted pyramid structure that presents the most important information first, followed by supporting details.",
-        "resourceLabel": "TVO Learn: Grade 9 English",
-        "resourceUrl": "https://tvolearn.com/pages/grade-9-english",
+        "resourceLabel": "YouTube: Writing: Writing a Press Release",
+        "resourceUrl": "https://www.youtube.com/results?search_query=Writing%3A%20Writing%20a%20Press%20Release%20grade%209%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=OYcWVdiwhZU",
         "quiz": [
           {
             "q": "What is the main purpose of a press release?",
@@ -45270,8 +45309,9 @@
         "subject": "SocialStudies",
         "title": "Social Studies: The Geography of Micronations and Unrecognized States",
         "summary": "Grade 9 Social Studies (Geography) strand: a micronation is a small entity that claims independence but lacks widespread international recognition, while an unrecognized state controls territory and functions similarly to a country but is not officially recognized as sovereign by most of the international community.",
-        "resourceLabel": "TVO Learn: Grade 9 Geography",
-        "resourceUrl": "https://tvolearn.com/pages/grade-9-geography",
+        "resourceLabel": "YouTube: Social Studies: The Geography of Micronations and Unrecognized States",
+        "resourceUrl": "https://www.youtube.com/results?search_query=Social%20Studies%3A%20The%20Geography%20of%20Micronations%20and%20Unrecognized%20States%20grade%209%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=YXjWGXsMvys",
         "quiz": [
           {
             "q": "What is a micronation?",
@@ -45336,8 +45376,27 @@
         "subject": "Language",
         "title": "Language Review: Misinformation, Acronyms, Red Herrings, and Press Releases",
         "summary": "Grade 9 Language strand review: students revisit analyzing misinformation and verification techniques, acronyms and initialisms, analyzing red herrings and misdirection in plot, double negatives, and writing a press release from Days 171-179.",
-        "resourceLabel": "TVO Learn: Grade 9 English",
-        "resourceUrl": "https://tvolearn.com/pages/grade-9-english",
+        "resourceLabel": "YouTube: Language Review: Misinformation, Acronyms, Red Herrings, and Press Releases",
+        "resourceUrl": "https://www.youtube.com/results?search_query=Language%20Review%3A%20Misinformation%2C%20Acronyms%2C%20Red%20Herrings%2C%20and%20Press%20Releases%20grade%209%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=Fm0MpfKIs5w",
+        "videoUrls": [
+          {
+            "label": "Misinformation",
+            "url": "https://www.youtube.com/watch?v=Fm0MpfKIs5w"
+          },
+          {
+            "label": "Acronyms",
+            "url": "https://www.youtube.com/watch?v=nzLPhbVFqCk"
+          },
+          {
+            "label": "Red Herrings",
+            "url": "https://www.youtube.com/watch?v=vHJeUqGOr6c"
+          },
+          {
+            "label": "Press Release",
+            "url": "https://www.youtube.com/watch?v=OYcWVdiwhZU"
+          }
+        ],
         "quiz": [
           {
             "q": "What is misinformation?",
@@ -45517,8 +45576,27 @@
         "subject": "SocialStudies",
         "title": "Social Studies Review: Colonial Boundaries, Fair Trade, Wildlife Trade, and Micronations",
         "summary": "Grade 9 Social Studies (Geography) strand review: students revisit colonial boundaries in Africa, fair trade and ethical sourcing, illegal wildlife trade, global courier and logistics networks, and micronations from Days 171-179.",
-        "resourceLabel": "TVO Learn: Grade 9 Geography",
-        "resourceUrl": "https://tvolearn.com/pages/grade-9-geography",
+        "resourceLabel": "YouTube: Social Studies Review: Colonial Boundaries, Fair Trade, Wildlife Trade, and Micronations",
+        "resourceUrl": "https://www.youtube.com/results?search_query=Social%20Studies%20Review%3A%20Colonial%20Boundaries%2C%20Fair%20Trade%2C%20Wildlife%20Trade%2C%20and%20Micronations%20grade%209%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=KNxPdkSGFPM",
+        "videoUrls": [
+          {
+            "label": "Colonial Boundaries",
+            "url": "https://www.youtube.com/watch?v=KNxPdkSGFPM"
+          },
+          {
+            "label": "Fair Trade",
+            "url": "https://www.youtube.com/watch?v=qhBjf-_PBKE"
+          },
+          {
+            "label": "Wildlife Trade",
+            "url": "https://www.youtube.com/watch?v=cv388lsBy2U"
+          },
+          {
+            "label": "Micronations",
+            "url": "https://www.youtube.com/watch?v=YXjWGXsMvys"
+          }
+        ],
         "quiz": [
           {
             "q": "How were many national borders in Africa originally established?",
@@ -46823,8 +46901,9 @@
         "subject": "Language",
         "title": "Grammar: Varying Sentence Openers for Style and Flow",
         "summary": "Grade 9 Language strand: varying sentence openers, such as beginning with a prepositional phrase, an -ing phrase, an adverb, or a subordinate clause instead of always starting with the subject, helps a writer create rhythm, avoid monotony, and emphasize different elements of a sentence.",
-        "resourceLabel": "TVO Learn: Grade 9 English",
-        "resourceUrl": "https://tvolearn.com/pages/grade-9-english",
+        "resourceLabel": "YouTube: Grammar: Varying Sentence Openers for Style and Flow",
+        "resourceUrl": "https://www.youtube.com/results?search_query=Grammar%3A%20Varying%20Sentence%20Openers%20for%20Style%20and%20Flow%20grade%209%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=hQ1OwYu4GsY",
         "quiz": [
           {
             "q": "Why might a writer vary the way sentences begin throughout a paragraph?",
@@ -47069,8 +47148,27 @@
         "subject": "Language",
         "title": "Language Review: Conditionals, Collocations, Bathos, and Sentence Openers",
         "summary": "Grade 9 Language strand review: students revisit conditional sentences and if-clauses, collocations and natural word pairings, analyzing bathos and anticlimax, analyzing bias in photojournalism, and varying sentence openers from Days 181-186. This review closes out the full 187-day Grade 9 Language curriculum.",
-        "resourceLabel": "TVO Learn: Grade 9 English",
-        "resourceUrl": "https://tvolearn.com/pages/grade-9-english",
+        "resourceLabel": "YouTube: Language Review: Conditionals, Collocations, Bathos, and Sentence Openers",
+        "resourceUrl": "https://www.youtube.com/results?search_query=Language%20Review%3A%20Conditionals%2C%20Collocations%2C%20Bathos%2C%20and%20Sentence%20Openers%20grade%209%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=eVMi7X7k_Es",
+        "videoUrls": [
+          {
+            "label": "Conditionals",
+            "url": "https://www.youtube.com/watch?v=eVMi7X7k_Es"
+          },
+          {
+            "label": "Collocations",
+            "url": "https://www.youtube.com/watch?v=ZLjewHXBj_E"
+          },
+          {
+            "label": "Bathos",
+            "url": "https://www.youtube.com/watch?v=P-OqTf3hvPo"
+          },
+          {
+            "label": "Sentence Openers",
+            "url": "https://www.youtube.com/watch?v=hQ1OwYu4GsY"
+          }
+        ],
         "quiz": [
           {
             "q": "What does a conditional sentence express?",
@@ -47263,8 +47361,19 @@
         "subject": "SocialStudies",
         "title": "Social Studies Review: Cemeteries, Lighthouses, Watersheds, and Skyscrapers",
         "summary": "Grade 9 Social Studies (Geography) strand review: students revisit urban cemeteries and land use, lighthouse networks and maritime navigation, river basin management and watersheds, postal codes and spatial data, and vertical city growth from Days 181-186. This final review closes out the full 187-day Grade 9 Social Studies curriculum, completing the entire K-12 Grade 9 course build.",
-        "resourceLabel": "TVO Learn: Grade 9 Geography",
-        "resourceUrl": "https://tvolearn.com/pages/grade-9-geography",
+        "resourceLabel": "YouTube: Social Studies Review: Cemeteries, Lighthouses, Watersheds, and Skyscrapers",
+        "resourceUrl": "https://www.youtube.com/results?search_query=Social%20Studies%20Review%3A%20Cemeteries%2C%20Lighthouses%2C%20Watersheds%2C%20and%20Skyscrapers%20grade%209%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=aO0Q1K9BgJw",
+        "videoUrls": [
+          {
+            "label": "Lighthouses",
+            "url": "https://www.youtube.com/watch?v=aO0Q1K9BgJw"
+          },
+          {
+            "label": "Watersheds",
+            "url": "https://www.youtube.com/watch?v=x7lBi6OaFMo"
+          }
+        ],
         "quiz": [
           {
             "q": "Why can urban cemeteries present a land use challenge in growing cities?",

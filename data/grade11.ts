@@ -1131,7 +1131,7 @@ const curriculum: DayContent[] = [
         "summary": "Students examine the two stages of photosynthesis — the light reactions in the thylakoid and the Calvin cycle in the stroma — in biochemical detail.",
         "resourceLabel": "YouTube: Photosynthesis: Light-Dependent and Light-Independent Reactions",
         "resourceUrl": "https://www.youtube.com/results?search_query=Photosynthesis%3A%20Light-Dependent%20and%20Light-Independent%20Reactions%20grade%2011%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=D2Y_eEaxrYo",
+        "videoUrl": "https://www.youtube.com/watch?v=Le7KOX91w7U",
         "quiz": [
           {
             "q": "The light-dependent reactions of photosynthesis occur in ___.",
@@ -13769,7 +13769,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 English strand: comics and graphic novels build meaning through sequential art, using techniques like panel-to-panel transitions and the reader-supplied “closure” between images to construct narrative in ways unique to the visual medium.",
         "resourceLabel": "TVO Learn: Grade 11 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-english",
-        "videoUrl": "https://www.youtube.com/watch?v=fXYckRgsdjI",
+        "videoUrl": "https://www.youtube.com/watch?v=CMW041AgSnM",
         "quiz": [
           {
             "q": "Comics create meaning through ___ — a sequence of images placed in deliberate order.",
@@ -14139,7 +14139,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Biology strand: animal species have evolved diverse reproductive strategies, from producing many offspring with little parental care to producing few offspring with extensive care, each adapted to different environmental pressures.",
         "resourceLabel": "TVO Learn: Grade 11 Biology",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-biology",
-        "videoUrl": "https://www.youtube.com/watch?v=fhiqKZCT6OA",
+        "videoUrl": "https://www.youtube.com/watch?v=cTTt_lcbA58",
         "quiz": [
           {
             "q": "A reproductive strategy involving many offspring with relatively little parental care is often associated with species that ___.",
@@ -14638,7 +14638,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Biology strand: Charles Darwin and Alfred Russel Wallace independently developed the theory of evolution by natural selection, drawing on observations from their travels, and their combined work fundamentally reshaped the scientific understanding of how species change over time.",
         "resourceLabel": "TVO Learn: Grade 11 Biology",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-biology",
-        "videoUrl": "https://www.youtube.com/watch?v=8X5aDyGUKjE",
+        "videoUrl": "https://www.youtube.com/watch?v=dfsUz2O2jww",
         "quiz": [
           {
             "q": "Charles Darwin and Alfred Russel Wallace independently developed the theory of ___.",
@@ -14911,7 +14911,7 @@ const curriculum: DayContent[] = [
           },
           {
             "label": "Evolutionary History",
-            "url": "https://www.youtube.com/watch?v=8X5aDyGUKjE"
+            "url": "https://www.youtube.com/watch?v=dfsUz2O2jww"
           }
         ],
         "quiz": [
@@ -21653,7 +21653,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Science Chemistry strand: a mole is a unit used to count extremely large numbers of particles, such as atoms or molecules, and molar mass relates the mass of a substance to the number of moles present.",
         "resourceLabel": "YouTube: The Mole Concept and Molar Mass",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20Mole%20Concept%20and%20Molar%20Mass%20grade%2011%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=74-X94OP2XI",
+        "videoUrl": "https://www.youtube.com/watch?v=H3VKLRNAQuY",
         "quiz": [
           {
             "q": "A mole is a unit used to ___.",
@@ -22715,7 +22715,7 @@ const curriculum: DayContent[] = [
             "answer": 2
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=74-X94OP2XI"
+        "videoUrl": "https://www.youtube.com/watch?v=681nX33wfLI"
       }
     ]
   },
@@ -30227,11 +30227,11 @@ const curriculum: DayContent[] = [
             "answer": 3
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=fhiqKZCT6OA",
+        "videoUrl": "https://www.youtube.com/watch?v=cTTt_lcbA58",
         "videoUrls": [
           {
             "label": "Adaptations",
-            "url": "https://www.youtube.com/watch?v=fhiqKZCT6OA"
+            "url": "https://www.youtube.com/watch?v=cTTt_lcbA58"
           },
           {
             "label": "Cell Biology",

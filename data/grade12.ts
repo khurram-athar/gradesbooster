@@ -5047,7 +5047,7 @@ const curriculum: DayContent[] = [
         "summary": "Students apply 3D vector techniques to navigation, structural problems, and multi-step applied problems.",
         "resourceLabel": "Khan Academy",
         "resourceUrl": "https://www.youtube.com/watch?v=ml4NSzCQobk",
-        "videoUrl": "https://www.youtube.com/watch?v=Ej3ZVxljJfo",
+        "videoUrl": "https://www.youtube.com/watch?v=jdD_xwECxEk",
         "quiz": [
           {
             "q": "A boat travels at 20 km/h in a river with current 5 km/h perpendicular. Its actual speed is ___.",
@@ -7598,7 +7598,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 12 Calculus strand: the Intermediate Value Theorem states that if a function is continuous on a closed interval, it must take on every value between its endpoint values at least once within that interval.",
         "resourceLabel": "TVO Learn: Grade 12 Calculus",
         "resourceUrl": "https://tvolearn.com/pages/grade-12-calculus",
-        "videoUrl": "https://www.youtube.com/watch?v=5kh7uMeOFaU",
+        "videoUrl": "https://www.youtube.com/watch?v=0I4Dy6XAH4I",
         "quiz": [
           {
             "q": "The Intermediate Value Theorem applies to a function that is ___.",
@@ -8903,7 +8903,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 12 Physics strand: an RC circuit contains a resistor and a capacitor, and its time constant describes how quickly the capacitor charges or discharges through the resistor.",
         "resourceLabel": "TVO Learn: Grade 12 Physics",
         "resourceUrl": "https://tvolearn.com/pages/grade-12-physics",
-        "videoUrl": "https://www.youtube.com/watch?v=PLQrPqYlPmI",
+        "videoUrl": "https://www.youtube.com/watch?v=eiIB-MDvRhM",
         "quiz": [
           {
             "q": "An RC circuit contains a resistor and a ___.",
@@ -10052,7 +10052,7 @@ const curriculum: DayContent[] = [
         "summary": "Use logarithms to solve for unknown time values in exponential growth and decay models, including population growth, radioactive decay with half-life, and continuous compound growth.",
         "resourceLabel": "YouTube: Logarithmic Functions: Modelling Exponential Growth and Decay",
         "resourceUrl": "https://www.youtube.com/results?search_query=Logarithmic%20Functions%3A%20Modelling%20Exponential%20Growth%20and%20Decay%20grade%2012%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=rTtFRs_ygG8",
+        "videoUrl": "https://www.youtube.com/watch?v=k4LLdFFLRmQ",
         "quiz": [
           {
             "q": "A population grows according to P(t) = 500(1.08)^t. Using logarithms, about how many years, t, will it take to reach 1000?",
@@ -11295,7 +11295,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 12 Advanced Functions strand: a function can be classified as even, odd, or neither based on how its graph behaves under reflection, which reveals useful structural properties about the function.",
         "resourceLabel": "TVO Learn: Grade 12 Advanced Functions",
         "resourceUrl": "https://tvolearn.com/pages/grade-12-advanced-functions",
-        "videoUrl": "https://www.youtube.com/watch?v=fKyBOLsqRlo",
+        "videoUrl": "https://www.youtube.com/watch?v=D5KAAebZeYU",
         "quiz": [
           {
             "q": "A function can be classified as even, odd, or ___.",
@@ -16994,7 +16994,7 @@ const curriculum: DayContent[] = [
           }
         ],
         "topic": "Calculus: Optimization",
-        "videoUrl": "https://www.youtube.com/watch?v=bDvLCB8eRBQ"
+        "videoUrl": "https://www.youtube.com/watch?v=Z6ttmZUiXH8"
       },
       {
         "subject": "Physics",
@@ -24520,7 +24520,7 @@ const curriculum: DayContent[] = [
             "answer": 0
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=YaU5JTe3cPU"
+        "videoUrl": "https://www.youtube.com/watch?v=2w1lXuM6pbA"
       },
       {
         "subject": "Calculus",
@@ -37071,7 +37071,7 @@ const curriculum: DayContent[] = [
         "summary": "Calculate the work done by a constant force acting through a displacement using the dot product formula W = F·d, including cases where force and displacement are given as vectors or as magnitude-and-angle pairs.",
         "resourceLabel": "YouTube: Vectors: Work Done by a Force Along a Displacement",
         "resourceUrl": "https://www.youtube.com/results?search_query=Vectors%3A%20Work%20Done%20by%20a%20Force%20Along%20a%20Displacement%20grade%2012%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=p9938IIEhXU",
+        "videoUrl": "https://www.youtube.com/watch?v=rkqCiu6pQCY",
         "quiz": [
           {
             "q": "A force F = (10, 5) N acts on an object as it moves through displacement d = (3, 4) m. Find the work done.",

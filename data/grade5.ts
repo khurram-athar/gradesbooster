@@ -10313,7 +10313,7 @@ const curriculum: DayContent[] = [
         "summary": "Ontario Grade 5 Science Inquiry strand: the scientific method involves asking a question, forming a hypothesis, testing it through a fair experiment, and analyzing results to draw a conclusion.",
         "resourceLabel": "TVO Learn: Grade 5 Science & Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-5-science-and-technology",
-        "videoUrl": "https://www.youtube.com/watch?v=uxxCUe3z2n8",
+        "videoUrl": "https://www.youtube.com/watch?v=qQBZbinoOrI",
         "quiz": [
           {
             "q": "The scientific method typically begins with ___.",
@@ -10813,7 +10813,7 @@ const curriculum: DayContent[] = [
         "summary": "Ontario Grade 5 Science Human Body Systems strand: the excretory system, including the kidneys and bladder, removes waste products and excess water from the blood to keep the body’s internal environment balanced.",
         "resourceLabel": "TVO Learn: Grade 5 Science & Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-5-science-and-technology",
-        "videoUrl": "https://www.youtube.com/watch?v=DChTODOdjPg",
+        "videoUrl": "https://www.youtube.com/watch?v=0blQELys9ck",
         "quiz": [
           {
             "q": "The main organs of the excretory system include the ___.",
@@ -24266,7 +24266,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 5 Math strand: a tree diagram lists all possible outcomes of an event, called the sample space, such as showing all combinations when flipping a coin and rolling a die.",
         "resourceLabel": "YouTube: Data Management: Tree Diagrams and Sample Space",
         "resourceUrl": "https://www.youtube.com/results?search_query=Data%20Management%3A%20Tree%20Diagrams%20and%20Sample%20Space%20grade%205%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=SkidyDQuupA",
+        "videoUrl": "https://www.youtube.com/watch?v=0MRaSj2OZoA",
         "quiz": [
           {
             "q": "What do we call the list of all possible outcomes of an event?",
@@ -43040,8 +43040,9 @@ const curriculum: DayContent[] = [
         "subject": "SocialStudies",
         "title": "Canadian Passports and International Travel",
         "summary": "Grade 5 Social Studies strand: a Canadian passport is an official government document that confirms a persons identity and citizenship, allowing them to travel internationally and receive consular assistance abroad.",
-        "resourceLabel": "TVO Learn: Grade 5 Social Studies",
-        "resourceUrl": "https://tvolearn.com/pages/grade-5-social-studies",
+        "resourceLabel": "YouTube: Canadian Passports and International Travel",
+        "resourceUrl": "https://www.youtube.com/results?search_query=Canadian%20Passports%20and%20International%20Travel%20grade%205%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=v8mrA-S9GcE",
         "quiz": [
           {
             "q": "What does a Canadian passport confirm about its holder?",

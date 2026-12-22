@@ -7616,7 +7616,7 @@ const curriculum: DayContent[] = [
         "summary": "Ontario Grade 7 Algebra strand: simplifying an expression means combining like terms, while expanding involves using the distributive property to remove parentheses, such as 2(x + 3) becoming 2x + 6.",
         "resourceLabel": "TVO Learn: Grade 7 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-mathematics",
-        "videoUrl": "https://www.youtube.com/watch?v=BqOf_1PI_lo",
+        "videoUrl": "https://www.youtube.com/watch?v=1MmhAq-XVN0",
         "quiz": [
           {
             "q": "Simplify: 3x + 5x.",
@@ -16432,7 +16432,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Math strand: solving equations involving fractions or decimals often involves multiplying through by a common denominator or power of ten to clear the fractions or decimals before isolating the variable.",
         "resourceLabel": "TVO Learn: Grade 7 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-mathematics",
-        "videoUrl": "https://www.youtube.com/watch?v=NDytTAJX6RM",
+        "videoUrl": "https://www.youtube.com/watch?v=K3mwDRYrVW0",
         "quiz": [
           {
             "q": "One strategy for solving an equation with fractions is to ___.",
@@ -41964,6 +41964,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 5 Social Studies strand: a government budget outlines planned spending and expected revenue for the year, and it must typically be proposed, debated, and approved before it can take effect.",
         "resourceLabel": "YouTube: How Government Budgets Are Planned and Passed",
         "resourceUrl": "https://www.youtube.com/results?search_query=How%20Government%20Budgets%20Are%20Planned%20and%20Passed%20grade%207%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=K_KUZODr3NA",
         "quiz": [
           {
             "q": "What does a government budget outline?",
@@ -42906,8 +42907,31 @@ const curriculum: DayContent[] = [
         "subject": "Science",
         "title": "Science Review: Eclipses, Atmosphere, and Conservation Laws",
         "summary": "Grade 7 Science strand review: students revisit solar and lunar eclipses, the layers of the atmosphere, the law of conservation of mass, the law of conservation of energy, and gravity and free fall.",
-        "resourceLabel": "TVO Learn: Grade 7 Science and Technology",
-        "resourceUrl": "https://tvolearn.com/pages/grade-7-science-and-technology",
+        "resourceLabel": "YouTube: Science Review: Eclipses, Atmosphere, and Conservation Laws",
+        "resourceUrl": "https://www.youtube.com/results?search_query=Science%20Review%3A%20Eclipses%2C%20Atmosphere%2C%20and%20Conservation%20Laws%20grade%207%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=Cca5DaNs98w",
+        "videoUrls": [
+          {
+            "label": "Solar and Lunar Eclipses",
+            "url": "https://www.youtube.com/watch?v=Cca5DaNs98w"
+          },
+          {
+            "label": "Layers of the Atmosphere",
+            "url": "https://www.youtube.com/watch?v=8OzwUnopXRA"
+          },
+          {
+            "label": "Conservation of Mass",
+            "url": "https://www.youtube.com/watch?v=2S6e11NBwiw"
+          },
+          {
+            "label": "Conservation of Energy",
+            "url": "https://www.youtube.com/watch?v=Tf4A93763Bw"
+          },
+          {
+            "label": "Gravity and Free Fall",
+            "url": "https://www.youtube.com/watch?v=uyVXcE7k9kU"
+          }
+        ],
         "quiz": [
           {
             "q": "What happens during a solar eclipse?",
@@ -47363,8 +47387,19 @@ const curriculum: DayContent[] = [
         "subject": "SocialStudies",
         "title": "Social Studies Capstone Review: Arctic History, Canadian Icons, and Economic Geography (Days 181-186)",
         "summary": "Grade 7 Social Studies strand review: this final review of the 187-day Grade 7 curriculum revisits the Franklin Expedition, Terry Fox and the Marathon of Hope, the Alberta oil sands, the Atlantic cod moratorium, Expo 86, and Inuit traditional knowledge, closing out the complete Grade 7 social studies program and the full K-12 Grade 7 curriculum build.",
-        "resourceLabel": "TVO Learn: Grade 7 Social Studies",
-        "resourceUrl": "https://tvolearn.com/pages/grade-7-social-studies",
+        "resourceLabel": "YouTube: Social Studies Capstone Review: Arctic History, Canadian Icons, and Economic Geography (Days 181-186)",
+        "resourceUrl": "https://www.youtube.com/results?search_query=Social%20Studies%20Capstone%20Review%3A%20Arctic%20History%2C%20Canadian%20Icons%2C%20and%20Economic%20Geography%20%28Days%20181-186%29%20grade%207%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=aRWu-9f6NOA",
+        "videoUrls": [
+          {
+            "label": "Terry Fox and the Marathon of Hope",
+            "url": "https://www.youtube.com/watch?v=aRWu-9f6NOA"
+          },
+          {
+            "label": "The Alberta Oil Sands",
+            "url": "https://www.youtube.com/watch?v=nJzseWUFE4g"
+          }
+        ],
         "quiz": [
           {
             "q": "What was the goal of the Franklin Expedition when it set out in 1845?",

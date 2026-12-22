@@ -4814,7 +4814,7 @@ const curriculum: DayContent[] = [
         "summary": "Students compare fractions with different denominators by finding common denominators or using benchmarks, then order sets of fractions from least to greatest.",
         "resourceLabel": "YouTube: Comparing and Ordering Fractions",
         "resourceUrl": "https://www.youtube.com/results?search_query=Comparing%20and%20Ordering%20Fractions%20grade%206%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=YEzqPnE-XZA",
+        "videoUrl": "https://www.youtube.com/watch?v=KNdUJQ_qd4U",
         "quiz": [
           {
             "q": "Which fraction is greater, 3/4 or 5/8?",
@@ -20444,7 +20444,7 @@ const curriculum: DayContent[] = [
           }
         ],
         "topic": "Rocks, Fossils & Earth's History",
-        "videoUrl": "https://www.youtube.com/watch?v=6_BGHy4sfMs"
+        "videoUrl": "https://www.youtube.com/watch?v=Giek094C_l4"
       },
       {
         "subject": "SocialStudies",
@@ -29928,7 +29928,7 @@ const curriculum: DayContent[] = [
           }
         ],
         "topic": "Writing",
-        "videoUrl": "https://www.youtube.com/watch?v=0SNaOisC2II"
+        "videoUrl": "https://www.youtube.com/watch?v=vNqliKXZQGY"
       },
       {
         "subject": "Math",

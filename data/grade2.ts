@@ -21083,7 +21083,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn and practice basic multiplication facts for the 2 times table, 5 times table, and 10 times table, such as 2 times 3 equals 6.",
         "resourceLabel": "YouTube: Multiplication Facts: 2s, 5s, and 10s",
         "resourceUrl": "https://www.youtube.com/results?search_query=Multiplication%20Facts%3A%202s%2C%205s%2C%20and%2010s%20grade%202%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=dkWvwUheqfY",
+        "videoUrl": "https://www.youtube.com/watch?v=XNKSqYkpEGc",
         "quiz": [
           {
             "q": "What is 2 times 3?",
@@ -21458,7 +21458,7 @@ const curriculum: DayContent[] = [
           },
           {
             "label": "Multiplication Facts",
-            "url": "https://www.youtube.com/watch?v=dkWvwUheqfY"
+            "url": "https://www.youtube.com/watch?v=XNKSqYkpEGc"
           }
         ],
         "quiz": [

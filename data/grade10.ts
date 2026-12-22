@@ -6008,7 +6008,7 @@ const curriculum: DayContent[] = [
         "summary": "Students master advanced grammar for academic writing: subordination, parallelism, active vs. passive voice, avoiding wordiness, and punctuation (semicolons, colons, dashes).",
         "resourceLabel": "YouTube: Language Conventions: Grammar for Academic Writing",
         "resourceUrl": "https://www.youtube.com/results?search_query=Language%20Conventions%3A%20Grammar%20for%20Academic%20Writing%20grade%2010%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=zVu-XvULZNg",
+        "videoUrl": "https://www.youtube.com/watch?v=tLmDYzhv6Z0",
         "quiz": [
           {
             "q": "A semicolon can join ___.",
@@ -8490,7 +8490,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 English strand: graphic novels combine text and visual images to tell a story, requiring readers to analyze both written language and visual elements, such as panel layout and imagery, to understand meaning.",
         "resourceLabel": "TVO Learn: Grade 10 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-english",
-        "videoUrl": "https://www.youtube.com/watch?v=l26IWC_8g3g",
+        "videoUrl": "https://www.youtube.com/watch?v=51dF5rP8AFg",
         "quiz": [
           {
             "q": "Graphic novels combine ___.",
@@ -12990,7 +12990,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 English strand: rhetorical devices, such as rhetorical questions, repetition, and the rule of three, are language techniques writers use to strengthen persuasion and emphasize key points in argumentative writing.",
         "resourceLabel": "TVO Learn: Grade 10 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-english",
-        "videoUrl": "https://www.youtube.com/watch?v=CC_7h6jHIzQ",
+        "videoUrl": "https://www.youtube.com/watch?v=jvN9PeIsKgU",
         "quiz": [
           {
             "q": "Rhetorical devices are language techniques used to ___.",
@@ -14770,7 +14770,7 @@ const curriculum: DayContent[] = [
           },
           {
             "label": "Rhetoric",
-            "url": "https://www.youtube.com/watch?v=CC_7h6jHIzQ"
+            "url": "https://www.youtube.com/watch?v=jvN9PeIsKgU"
           },
           {
             "label": "War Literature",
@@ -32344,7 +32344,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Primary Trigonometric Ratios: Sine, Cosine, and Tangent",
         "resourceUrl": "https://www.youtube.com/results?search_query=Primary%20Trigonometric%20Ratios%3A%20Sine%2C%20Cosine%2C%20and%20Tangent%20grade%2010%20educational",
         "topic": "Trigonometry",
-        "videoUrl": "https://www.youtube.com/watch?v=9-eHMMpQC2k",
+        "videoUrl": "https://www.youtube.com/watch?v=G09NhQchSko",
         "quiz": [
           {
             "q": "In a right triangle, what does SOH represent?",
