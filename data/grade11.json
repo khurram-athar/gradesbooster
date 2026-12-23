@@ -42659,6 +42659,21 @@
         "summary": "Grade 11 English strand review: students revisit the haiku and tanka, verbals, the family saga novel, photo manipulation ethics, the panel discussion, the proposal argument, blank verse, stage directions, and the serial novel.",
         "resourceLabel": "TVO Learn: Grade 11 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-english",
+        "videoUrl": "https://www.youtube.com/watch?v=I1XocsCD0Qk",
+        "videoUrls": [
+          {
+            "label": "Grammar: Verbals",
+            "url": "https://www.youtube.com/watch?v=R47OBLT4ze0"
+          },
+          {
+            "label": "Oral Communication: The Panel Discussion",
+            "url": "https://www.youtube.com/watch?v=Yqx2giqENUQ"
+          },
+          {
+            "label": "Writing: The Proposal Argument",
+            "url": "https://www.youtube.com/watch?v=pjDoMXc55MA"
+          }
+        ],
         "quiz": [
           {
             "q": "What structural feature defines a haiku?",
@@ -46933,6 +46948,17 @@
         "summary": "Grade 11 English strand review: students revisit the pastoral tradition, sentence fragments and run-ons, the epic, the comedy of manners, and the toast as a short celebratory speech, closing out the full 187-day Grade 11 English strand.",
         "resourceLabel": "TVO Learn: Grade 11 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-english",
+        "videoUrl": "https://www.youtube.com/watch?v=kgzhdD_NDM8",
+        "videoUrls": [
+          {
+            "label": "Grammar: Sentence Fragments and Run-Ons",
+            "url": "https://www.youtube.com/watch?v=GJZzAaexLd4"
+          },
+          {
+            "label": "Literature: The Epic",
+            "url": "https://www.youtube.com/watch?v=7aAXNg87IjI"
+          }
+        ],
         "quiz": [
           {
             "q": "What does pastoral poetry typically idealize?",
@@ -47052,6 +47078,17 @@
         "summary": "Grade 11 Biology strand review: students revisit karyotyping, allergies and hypersensitivity, plant seed dispersal, edge effects and habitat fragmentation, and protists, closing out the full 187-day Grade 11 Biology strand.",
         "resourceLabel": "TVO Learn: Grade 11 Biology",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-biology",
+        "videoUrl": "https://www.youtube.com/watch?v=c57rjL-30rs",
+        "videoUrls": [
+          {
+            "label": "Biology: Allergies and Hypersensitivity",
+            "url": "https://www.youtube.com/watch?v=uJjRcFSx1Hk"
+          },
+          {
+            "label": "Plant Biology: Seed Dispersal Strategies",
+            "url": "https://www.youtube.com/watch?v=XElVeDsDpUw"
+          }
+        ],
         "quiz": [
           {
             "q": "What is a karyotype?",
@@ -47111,6 +47148,17 @@
         "summary": "Grade 11 Chemistry strand review: students revisit Grahams law of effusion, net ionic equations, significant figures, boiling point elevation, and the exothermic chemistry of hand warmers, closing out the full 187-day Grade 11 Chemistry strand and this Grade 11 curriculum build.",
         "resourceLabel": "TVO Learn: Grade 11 Chemistry",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-chemistry",
+        "videoUrl": "https://www.youtube.com/watch?v=urJI2RHZ42k",
+        "videoUrls": [
+          {
+            "label": "Chemistry: Net Ionic Equations and Spectator Ions",
+            "url": "https://www.youtube.com/watch?v=iOCEYIbJYTk"
+          },
+          {
+            "label": "Chemistry: Significant Figures and Precision",
+            "url": "https://www.youtube.com/watch?v=Gn97hpEkTiM"
+          }
+        ],
         "quiz": [
           {
             "q": "What does Grahams law describe?",

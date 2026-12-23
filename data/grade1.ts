@@ -54967,6 +54967,7 @@ const curriculum: DayContent[] = [
         "summary": "Students build fluency with 'plus one' and 'minus one' addition and subtraction facts, recognizing that adding one gives the next number and subtracting one gives the number before.",
         "resourceLabel": "YouTube: Plus One and Minus One Facts",
         "resourceUrl": "https://www.youtube.com/results?search_query=Plus%20One%20and%20Minus%20One%20Facts%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=boNlsoTaFFI",
         "topic": "Addition & Subtraction",
         "quiz": [
           {
@@ -55426,6 +55427,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Social Studies strand: the Prairies are a large, mostly flat region in western Canada known for its wide fields, big skies, and important role in growing wheat and other crops.",
         "resourceLabel": "YouTube: The Prairies: Canadas Flat Farming Land",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20Prairies%3A%20Canadas%20Flat%20Farming%20Land%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=qEfTlvn32so",
         "quiz": [
           {
             "q": "What kind of land do the Prairies mostly have?",

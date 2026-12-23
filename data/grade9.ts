@@ -4612,7 +4612,7 @@ const curriculum: DayContent[] = [
         "summary": "Calculate the surface area and volume of rectangular prisms, triangular prisms, and cylinders using formulas (MTH1W Geometry strand).",
         "resourceLabel": "YouTube: Surface Area and Volume of Prisms and Cylinders",
         "resourceUrl": "https://www.youtube.com/results?search_query=Surface%20Area%20and%20Volume%20of%20Prisms%20and%20Cylinders%20grade%209%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=eBAq_caikJ4",
+        "videoUrl": "https://www.youtube.com/watch?v=PgxIad4c1ZI",
         "quiz": [
           {
             "q": "The volume of a rectangular prism is found using...",
@@ -29361,7 +29361,7 @@ const curriculum: DayContent[] = [
             "answer": 0
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=wh6bK-VGln8"
+        "videoUrl": "https://www.youtube.com/watch?v=RKTubSc0dII"
       },
       {
         "subject": "Science",
@@ -33801,7 +33801,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Writing: Writing a Historical Fiction Scene (Research-Informed Narrative)",
         "resourceUrl": "https://www.youtube.com/results?search_query=Writing%3A%20Writing%20a%20Historical%20Fiction%20Scene%20%28Research-Informed%20Narrative%29%20grade%209%20educational",
         "topic": "Writing",
-        "videoUrl": "https://www.youtube.com/watch?v=nkFhEfvtam0",
+        "videoUrl": "https://www.youtube.com/watch?v=VCilMOHr2HU",
         "quiz": [
           {
             "q": "What distinguishes historical fiction from a purely invented fantasy story?",
@@ -42781,6 +42781,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Social Studies (Geography) strand: event-based tourism draws visitors to a destination for a specific cultural festival or celebration, temporarily boosting local economic activity while also requiring careful planning to manage crowds, infrastructure, and the preservation of the traditions being celebrated.",
         "resourceLabel": "TVO Learn: Grade 9 Geography",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-geography",
+        "videoUrl": "https://www.youtube.com/watch?v=B47sqyvaMpk",
         "quiz": [
           {
             "q": "What is event-based tourism?",
