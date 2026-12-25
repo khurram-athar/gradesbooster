@@ -46395,6 +46395,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 6 Language strand: a malapropism occurs when a speaker mistakenly uses a word that sounds similar to the intended word but has a very different, often humorous, meaning.",
         "resourceLabel": "TVO Learn: Grade 6 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-6-language",
+        "videoUrl": "https://www.youtube.com/watch?v=vumX_3v_8FE",
         "quiz": [
           {
             "q": "What is a malapropism?",
@@ -46455,6 +46456,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 4 Math strand: the range of a data set is found by subtracting the smallest value from the largest value, showing how spread out the data is.",
         "resourceLabel": "YouTube: Data Management: Range as a Measure of Spread",
         "resourceUrl": "https://www.youtube.com/results?search_query=Data%20Management%3A%20Range%20as%20a%20Measure%20of%20Spread%20grade%206%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=vp1wqtfGJuk",
         "quiz": [
           {
             "q": "What is the range of a data set?",
@@ -46515,6 +46517,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 6 Science strand: sonar uses sound waves to detect objects and measure distances underwater, sending out a pulse of sound and calculating distance based on how long the echo takes to return.",
         "resourceLabel": "TVO Learn: Grade 6 Science and Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-6-science-and-technology",
+        "videoUrl": "https://www.youtube.com/watch?v=-fAAxEIFeLU",
         "quiz": [
           {
             "q": "What does sonar use to detect objects underwater?",

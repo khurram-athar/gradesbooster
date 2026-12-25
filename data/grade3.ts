@@ -49601,6 +49601,7 @@ const curriculum: DayContent[] = [
         "summary": "Students model a hillside with loose soil and use water and a fan to observe how erosion carries soil away, then test how plant roots can help hold soil in place.",
         "resourceLabel": "YouTube: Science: Soil Erosion — How Wind and Water Wear Soil Away",
         "resourceUrl": "https://www.youtube.com/results?search_query=Science%3A%20Soil%20Erosion%20%E2%80%94%20How%20Wind%20and%20Water%20Wear%20Soil%20Away%20grade%203%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=YETdZyZI6es",
         "topic": "Earth Materials & Land (Basic)",
         "quiz": [
           {

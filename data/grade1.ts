@@ -57104,6 +57104,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Language strand: an acrostic poem uses each letter of a chosen word, written down the page, as the first letter of a new line describing that word.",
         "resourceLabel": "YouTube: Acrostic Poems: Writing a Poem Using a Word",
         "resourceUrl": "https://www.youtube.com/results?search_query=Acrostic%20Poems%3A%20Writing%20a%20Poem%20Using%20a%20Word%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=kgr5tDh7Hkw",
         "quiz": [
           {
             "q": "What does an acrostic poem use to begin each line?",
@@ -57187,6 +57188,7 @@ const curriculum: DayContent[] = [
         "summary": "Students identify the rule in a simple number sequence and use it to find a missing number, applying their understanding of counting and skip counting patterns.",
         "resourceLabel": "YouTube: Number Patterns: Finding the Missing Number in a Sequence",
         "resourceUrl": "https://www.youtube.com/results?search_query=Number%20Patterns%3A%20Finding%20the%20Missing%20Number%20in%20a%20Sequence%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=GddAGHgH1IM",
         "topic": "Patterning",
         "quiz": [
           {
@@ -57247,6 +57249,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Science strand: chickens hatch from eggs, grow into fluffy baby chicks, and then grow into adult hens or roosters, part of the life cycle of this common farm bird.",
         "resourceLabel": "YouTube: Chickens: From Egg to Hen",
         "resourceUrl": "https://www.youtube.com/results?search_query=Chickens%3A%20From%20Egg%20to%20Hen%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=F_8BZQrAWbM",
         "quiz": [
           {
             "q": "What do baby chickens hatch from?",
@@ -57327,6 +57330,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Social Studies strand: ferries and ships are large boats that carry people, cars, and goods across lakes, rivers, and oceans, an important way to travel and transport items where there are no roads or bridges.",
         "resourceLabel": "YouTube: Ferries and Ships: Travelling on the Water",
         "resourceUrl": "https://www.youtube.com/results?search_query=Ferries%20and%20Ships%3A%20Travelling%20on%20the%20Water%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=Kl3NCi43Crs",
         "quiz": [
           {
             "q": "What do ferries and ships often carry?",

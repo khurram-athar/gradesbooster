@@ -13452,7 +13452,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Chemistry strand: solids can be classified by their crystal lattice type — ionic, molecular, covalent network, or metallic — and each type’s characteristic bonding gives rise to distinct physical properties like melting point and hardness.",
         "resourceLabel": "TVO Learn: Grade 11 Chemistry",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-chemistry",
-        "videoUrl": "https://www.youtube.com/watch?v=HCWwRh5CXYU",
+        "videoUrl": "https://www.youtube.com/watch?v=Rm-i1c7zr6Q",
         "quiz": [
           {
             "q": "A crystal lattice is best described as ___.",
@@ -15613,7 +15613,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Functions strand: when solving a triangle using the sine law with two sides and a non-included angle (SSA), the given information can sometimes produce two possible triangles, one possible triangle, or no triangle at all — a situation called the ambiguous case.",
         "resourceLabel": "TVO Learn: Grade 11 Functions",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-functions",
-        "videoUrl": "https://www.youtube.com/watch?v=AKyb4Y4k0ks",
+        "videoUrl": "https://www.youtube.com/watch?v=RCyjglaJo5w",
         "quiz": [
           {
             "q": "The ambiguous case of the sine law arises when a triangle is defined by ___.",
@@ -17415,11 +17415,11 @@ const curriculum: DayContent[] = [
         "summary": "This lesson reviews how the ambiguous case (SSA) can produce zero, one, or two possible triangles, and revisits patterns in arithmetic and geometric sequences.",
         "resourceLabel": "YouTube: Review: The Ambiguous Case of the Sine Law and Sequences",
         "resourceUrl": "https://www.youtube.com/results?search_query=Review%3A%20The%20Ambiguous%20Case%20of%20the%20Sine%20Law%20and%20Sequences%20grade%2011%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=AKyb4Y4k0ks",
+        "videoUrl": "https://www.youtube.com/watch?v=RCyjglaJo5w",
         "videoUrls": [
           {
             "label": "Ambiguous Case of the Sine Law",
-            "url": "https://www.youtube.com/watch?v=AKyb4Y4k0ks"
+            "url": "https://www.youtube.com/watch?v=RCyjglaJo5w"
           },
           {
             "label": "Sequences",
@@ -18338,7 +18338,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Chemistry strand: aromatic compounds are built around a benzene ring, a stable six-carbon ring with alternating bonds often represented as a delocalized system of electrons, giving these compounds distinct properties from other hydrocarbons and forming the basis of many dyes, medicines, and plastics.",
         "resourceLabel": "YouTube: Organic Chemistry: Aromatic Compounds and Benzene Derivatives",
         "resourceUrl": "https://www.youtube.com/results?search_query=Organic%20Chemistry%3A%20Aromatic%20Compounds%20and%20Benzene%20Derivatives%20grade%2011%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=d86lQloVCf0",
+        "videoUrl": "https://www.youtube.com/watch?v=92tr_Qd6OF0",
         "quiz": [
           {
             "q": "Aromatic compounds are built around a stable six-carbon ring structure known as a ___.",
@@ -18466,7 +18466,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Algebra strand (non-linear relations): a cubic function, such as y equals x cubed, produces a curved graph distinct from both linear and quadratic relations, often with an S-shaped or inflected pattern.",
         "resourceLabel": "YouTube: Introduction to Cubic Functions",
         "resourceUrl": "https://www.youtube.com/results?search_query=Introduction%20to%20Cubic%20Functions%20grade%2011%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=yOrXqvO2M1M",
+        "videoUrl": "https://www.youtube.com/watch?v=wCA1VskgTag",
         "quiz": [
           {
             "q": "A cubic function includes a variable raised to the power of ___.",
@@ -26000,7 +26000,7 @@ const curriculum: DayContent[] = [
           }
         ],
         "topic": "Energy",
-        "videoUrl": "https://www.youtube.com/watch?v=16fFjAcxJSc"
+        "videoUrl": "https://www.youtube.com/watch?v=4VfJ0LJ79co"
       }
     ]
   },
@@ -35154,7 +35154,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Math strand: a radical equation contains a variable inside a radical, and solving one typically involves isolating the radical, then raising both sides of the equation to a matching power to remove it, followed by checking for extraneous solutions.",
         "resourceLabel": "YouTube: Algebra: Solving Radical Equations",
         "resourceUrl": "https://www.youtube.com/results?search_query=Algebra%3A%20Solving%20Radical%20Equations%20grade%2011%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=0gicD4STzpg",
+        "videoUrl": "https://www.youtube.com/watch?v=97svwzwRb3c",
         "quiz": [
           {
             "q": "What defines a radical equation?",
@@ -46206,6 +46206,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 English strand: a comedy of manners satirizes the behaviour and pretensions of a particular social class, relying on witty, polished dialogue and characters obsessed with reputation and social status to expose the gap between how people present themselves and how they actually behave.",
         "resourceLabel": "TVO Learn: Grade 11 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-english",
+        "videoUrl": "https://www.youtube.com/watch?v=60wPWLfTc4g",
         "quiz": [
           {
             "q": "What does a comedy of manners satirize?",
@@ -46265,6 +46266,7 @@ const curriculum: DayContent[] = [
         "summary": "Students find the points of intersection between a line and a parabola algebraically by substitution, and interpret what the number of solutions means.",
         "resourceLabel": "YouTube: Solving Linear-Quadratic Systems of Equations",
         "resourceUrl": "https://www.youtube.com/results?search_query=Solving%20Linear-Quadratic%20Systems%20of%20Equations%20grade%2011%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=SYsf5hD30aQ",
         "quiz": [
           {
             "q": "To solve the system y = x^2 - 2x - 3 and y = x + 1, the first step is to ___.",
@@ -46324,6 +46326,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Biology strand: habitat fragmentation breaks a large, continuous habitat into smaller, isolated patches, increasing the amount of edge relative to interior habitat, and this edge effect exposes interior species to different light, wind, and predation conditions that can reduce biodiversity even when total habitat area seems only modestly reduced.",
         "resourceLabel": "TVO Learn: Grade 11 Biology",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-biology",
+        "videoUrl": "https://www.youtube.com/watch?v=b4WoeSTC5xM",
         "quiz": [
           {
             "q": "What does habitat fragmentation do to a large, continuous habitat?",
@@ -46384,6 +46387,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Chemistry strand: boiling point elevation occurs when dissolving a solute raises the boiling point of a solvent above its pure value, a colligative property that depends on the number of dissolved particles, which explains why adding salt to a pot of water raises the temperature at which it boils.",
         "resourceLabel": "TVO Learn: Grade 11 Chemistry",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-chemistry",
+        "videoUrl": "https://www.youtube.com/watch?v=oDW8SqjzOas",
         "quiz": [
           {
             "q": "What happens to a solvents boiling point when a solute is dissolved in it?",

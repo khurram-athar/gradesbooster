@@ -47788,6 +47788,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 4 Language strand: authors build suspense by withholding information, using pacing, and creating tension about what will happen next, keeping readers eager to continue.",
         "resourceLabel": "TVO Learn: Grade 4 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-4-language",
+        "videoUrl": "https://www.youtube.com/watch?v=Z8oinzJ185c",
         "quiz": [
           {
             "q": "What does it mean for an author to build suspense?",
@@ -47848,6 +47849,7 @@ const curriculum: DayContent[] = [
         "summary": "Students build and use ratio tables to organize equivalent ratios and solve problems involving recipes, mixing colours, and shopping quantities.",
         "resourceLabel": "YouTube: Using Ratio Tables to Solve Problems",
         "resourceUrl": "https://www.youtube.com/results?search_query=Using%20Ratio%20Tables%20to%20Solve%20Problems%20grade%204%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=s9XFvTkHQ9s",
         "topic": "Ratios & Rates",
         "quiz": [
           {
@@ -47908,6 +47910,7 @@ const curriculum: DayContent[] = [
         "summary": "Students practice organizing collected data, such as measurements from a class experiment, into a bar graph, and learn how to read bar graphs to compare results and draw conclusions.",
         "resourceLabel": "YouTube: Reading and Making Bar Graphs in Science",
         "resourceUrl": "https://www.youtube.com/results?search_query=Reading%20and%20Making%20Bar%20Graphs%20in%20Science%20grade%204%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=iCnh6EL1Lmo",
         "topic": "Scientific Inquiry & Skills",
         "quiz": [
           {
@@ -47968,6 +47971,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn to distinguish between needs, the things people must have to survive, and wants, the things people would like to have, and apply this idea to personal and community decision-making.",
         "resourceLabel": "YouTube: Social Studies: Needs vs. Wants: The Basics of Economics",
         "resourceUrl": "https://www.youtube.com/results?search_query=Social%20Studies%3A%20Needs%20vs.%20Wants%3A%20The%20Basics%20of%20Economics%20grade%204%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=FpNyTKgi1Io",
         "topic": "Economics & Trade",
         "quiz": [
           {

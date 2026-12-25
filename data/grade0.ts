@@ -51732,6 +51732,7 @@ const curriculum: DayContent[] = [
         "summary": "Kids use a simple story map to organize and retell a story by naming its character, setting, problem, and solution together.",
         "resourceLabel": "YouTube: Story Map: Retelling with a Map",
         "resourceUrl": "https://www.youtube.com/results?search_query=Story%20Map%3A%20Retelling%20with%20a%20Map%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=lcD6ijirN2g",
         "topic": "Reading: Fiction & Story Elements",
         "quiz": [
           {
@@ -51792,6 +51793,7 @@ const curriculum: DayContent[] = [
         "summary": "Children practice counting a scattered group of objects by moving or lining them up one at a time, ensuring each object is counted only once.",
         "resourceLabel": "YouTube: Counting Collections: Organizing Objects to Count",
         "resourceUrl": "https://www.youtube.com/results?search_query=Counting%20Collections%3A%20Organizing%20Objects%20to%20Count%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=fHpFaDPhdTY",
         "topic": "Number Sense: Basic Counting",
         "quiz": [
           {
@@ -51852,6 +51854,7 @@ const curriculum: DayContent[] = [
         "summary": "Kindergarten Science strand: a moose is a huge Canadian forest animal with long legs, a large nose, and wide antlers that only male moose grow.",
         "resourceLabel": "YouTube: Moose: Giants of the Canadian Forest",
         "resourceUrl": "https://www.youtube.com/results?search_query=Moose%3A%20Giants%20of%20the%20Canadian%20Forest%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=9MUCQwW2W7k",
         "quiz": [
           {
             "q": "Where does a moose usually live?",
@@ -51935,6 +51938,7 @@ const curriculum: DayContent[] = [
         "summary": "Kindergarten Social Studies strand: engineers plan and design things our community needs, such as bridges, roads, and buildings, making sure they are safe and built to last.",
         "resourceLabel": "YouTube: Our Engineers: Designing and Building for Our Community",
         "resourceUrl": "https://www.youtube.com/results?search_query=Our%20Engineers%3A%20Designing%20and%20Building%20for%20Our%20Community%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=pkVIk-RGPpw",
         "quiz": [
           {
             "q": "What is the main job of an engineer?",

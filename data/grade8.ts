@@ -46262,6 +46262,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 8 Language strand: a rebuttal responds directly to an opponents argument in a debate by identifying its weaknesses and offering counter-evidence or reasoning, strengthening a speakers own position without simply repeating it.",
         "resourceLabel": "TVO Learn: Grade 8 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-8-language",
+        "videoUrl": "https://www.youtube.com/watch?v=8UARKv_untI",
         "quiz": [
           {
             "q": "What is the purpose of a rebuttal in a debate?",
@@ -46322,6 +46323,7 @@ const curriculum: DayContent[] = [
         "summary": "Students convert data into percentages and central angles to construct circle graphs (pie charts), and interpret existing circle graphs to answer proportional questions.",
         "resourceLabel": "YouTube: Constructing and Interpreting Circle Graphs",
         "resourceUrl": "https://www.youtube.com/results?search_query=Constructing%20and%20Interpreting%20Circle%20Graphs%20grade%208%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=FXFSthJhkmk",
         "topic": "Statistics & Data",
         "quiz": [
           {
@@ -46382,6 +46384,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 8 Science strand: camouflage allows an animal to blend into its surroundings through colouration, pattern, or shape, serving as one of several defense mechanisms, alongside mimicry and warning colouration, that help animals avoid predators.",
         "resourceLabel": "TVO Learn: Grade 8 Science and Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-8-science-and-technology",
+        "videoUrl": "https://www.youtube.com/watch?v=baFjgrdmjq4",
         "quiz": [
           {
             "q": "What is camouflage?",
@@ -46442,6 +46445,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn how Canadian railway engineer Sandford Fleming proposed a worldwide system of standard time zones, an innovation driven partly by the scheduling challenges of Canada's growing railway network.",
         "resourceLabel": "YouTube: Sandford Fleming and the Creation of Standard Time",
         "resourceUrl": "https://www.youtube.com/results?search_query=Sandford%20Fleming%20and%20the%20Creation%20of%20Standard%20Time%20grade%208%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=PFrN9ZgbIAI",
         "topic": "Canadian Identity & Symbols",
         "quiz": [
           {
