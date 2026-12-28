@@ -52028,6 +52028,7 @@ const curriculum: DayContent[] = [
         "summary": "Kids practice comparing two different stories by noticing how their characters, settings, or problems are alike and different.",
         "resourceLabel": "YouTube: Comparing Two Stories",
         "resourceUrl": "https://www.youtube.com/results?search_query=Comparing%20Two%20Stories%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=QVyOeD2xg94",
         "topic": "Reading: Fiction & Story Elements",
         "quiz": [
           {
@@ -52088,6 +52089,7 @@ const curriculum: DayContent[] = [
         "summary": "Kindergarten Math strand: a loonie is a Canadian one-dollar coin and a toonie is a Canadian two-dollar coin, and students count groups of loonies and toonies to find a total.",
         "resourceLabel": "YouTube: Money: Counting Loonies and Toonies",
         "resourceUrl": "https://www.youtube.com/results?search_query=Money%3A%20Counting%20Loonies%20and%20Toonies%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=GayRX_u4G2Q",
         "quiz": [
           {
             "q": "How much is one loonie worth?",
@@ -52171,6 +52173,7 @@ const curriculum: DayContent[] = [
         "summary": "Kindergarten Science strand: an eagle is a powerful bird with sharp eyesight, strong talons, and a hooked beak that it uses to hunt other animals for food.",
         "resourceLabel": "YouTube: Eagles: Powerful Birds of Prey",
         "resourceUrl": "https://www.youtube.com/results?search_query=Eagles%3A%20Powerful%20Birds%20of%20Prey%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=OzyDTMB-9zU",
         "quiz": [
           {
             "q": "What does an eagle use its sharp talons for?",

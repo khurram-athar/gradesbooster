@@ -55140,6 +55140,7 @@ const curriculum: DayContent[] = [
         "summary": "Kindergarten Language strand: the -og word family shares the same ending sound, as in dog, log, fog, and jog.",
         "resourceLabel": "YouTube: Word Families: -og Words",
         "resourceUrl": "https://www.youtube.com/results?search_query=Word%20Families%3A%20-og%20Words%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=xKJ3BrF1A1Y",
         "quiz": [
           {
             "q": "Which word belongs to the -og family?",
@@ -55224,6 +55225,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 2 Math strand: rounding each item price to the nearest dollar before adding them together gives a quick estimate of the total cost of several items.",
         "resourceLabel": "YouTube: Money: Estimating Total Cost by Rounding to the Nearest Dollar",
         "resourceUrl": "https://www.youtube.com/results?search_query=Money%3A%20Estimating%20Total%20Cost%20by%20Rounding%20to%20the%20Nearest%20Dollar%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=VGqoitu8HdE",
         "quiz": [
           {
             "q": "What does rounding prices to the nearest dollar help you find quickly?",
@@ -55284,6 +55286,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 2 Science strand: ladybugs are small, round insects with spotted wing covers that help gardens by eating plant pests such as aphids.",
         "resourceLabel": "YouTube: Ladybugs: Helpful Garden Insects",
         "resourceUrl": "https://www.youtube.com/results?search_query=Ladybugs%3A%20Helpful%20Garden%20Insects%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=Yg1k8nly1ls",
         "quiz": [
           {
             "q": "What type of animal is a ladybug?",
@@ -55344,6 +55347,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 2 Social Studies strand: Canadian athletes compete at both the Winter and Summer Olympic Games, representing Canada in sports from hockey and skating to swimming and track.",
         "resourceLabel": "YouTube: Canada at the Olympics: Winter and Summer Games",
         "resourceUrl": "https://www.youtube.com/results?search_query=Canada%20at%20the%20Olympics%3A%20Winter%20and%20Summer%20Games%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=gUiOn_JCnRI",
         "quiz": [
           {
             "q": "In which two kinds of Olympic Games do Canadian athletes compete?",

@@ -49729,6 +49729,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Language strand: bullet points and lists organize information into short separate pieces, making facts easier for readers to find and understand.",
         "resourceLabel": "YouTube: Text Features: Bullet Points and Lists",
         "resourceUrl": "https://www.youtube.com/results?search_query=Text%20Features%3A%20Bullet%20Points%20and%20Lists%20grade%203%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=LgxqQNwLYwM",
         "quiz": [
           {
             "q": "What do bullet points and lists help organize?",
@@ -49812,6 +49813,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 3 Math strand: a pictograph uses pictures or symbols to represent data, and when a scale of two is used, each picture stands for two items instead of one.",
         "resourceLabel": "TVO Learn: Grade 3 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-3-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=yZJR2MzkBrU",
         "quiz": [
           {
             "q": "What does a pictograph use to represent data?",
@@ -49872,6 +49874,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn how litter, chemicals, and overuse can harm soil health, and explore simple conservation practices like composting and crop rotation that help protect soil for the future.",
         "resourceLabel": "YouTube: Science: Keeping Soil Healthy — Pollution and Soil Conservation",
         "resourceUrl": "https://www.youtube.com/results?search_query=Science%3A%20Keeping%20Soil%20Healthy%20%E2%80%94%20Pollution%20and%20Soil%20Conservation%20grade%203%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=GydKU01dfjQ",
         "topic": "Earth Materials & Land (Basic)",
         "quiz": [
           {
@@ -49932,6 +49935,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 3 Social Studies strand: food banks are community organizations that collect and distribute food to people who need extra support, helping ensure everyone has access to meals.",
         "resourceLabel": "TVO Learn: Grade 3 Social Studies",
         "resourceUrl": "https://tvolearn.com/pages/grade-3-social-studies",
+        "videoUrl": "https://www.youtube.com/watch?v=nIgKLdCdqBk",
         "quiz": [
           {
             "q": "What is the main purpose of a food bank?",

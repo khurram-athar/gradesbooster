@@ -47484,6 +47484,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 5 Language strand: parentheses are punctuation marks used to add extra information, an explanation, or a side comment to a sentence without changing its main meaning.",
         "resourceLabel": "TVO Learn: Grade 5 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-5-language",
+        "videoUrl": "https://www.youtube.com/watch?v=hJtaY-iZRvU",
         "quiz": [
           {
             "q": "What are parentheses used for in a sentence?",
@@ -47544,6 +47545,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 5 Math strand: multiplying a two-digit number by 11 can often be done mentally by adding the two digits together and placing the sum between them, a shortcut that builds flexible number sense.",
         "resourceLabel": "TVO Learn: Grade 5 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-5-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=NfhwUcJqjVk",
         "quiz": [
           {
             "q": "What mental math shortcut can help with multiplying a two-digit number by 11?",
@@ -47604,6 +47606,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 5 Science strand: fossilization is the slow process by which the remains or traces of an organism are preserved in rock over thousands or millions of years, usually after being quickly buried by sediment.",
         "resourceLabel": "TVO Learn: Grade 5 Science and Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-5-science-and-technology",
+        "videoUrl": "https://www.youtube.com/watch?v=zq_wDeTh0qg",
         "quiz": [
           {
             "q": "What is fossilization?",
@@ -47664,6 +47667,7 @@ const curriculum: DayContent[] = [
         "summary": "Students are introduced to Gross Domestic Product (GDP) as a way economists measure the total value of goods and services a country produces, and how it helps show whether an economy is growing.",
         "resourceLabel": "YouTube: Understanding GDP: Measuring Canada's Economy",
         "resourceUrl": "https://www.youtube.com/results?search_query=Understanding%20GDP%3A%20Measuring%20Canada%27s%20Economy%20grade%205%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=QhTogIfg7Hc",
         "topic": "Economics & Trade",
         "quiz": [
           {

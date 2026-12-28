@@ -46699,6 +46699,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Math strand: a polyhedron is a three-dimensional solid with flat polygonal faces, straight edges, and vertices where edges meet, and Eulers formula states that for many polyhedra, the number of faces plus the number of vertices minus the number of edges equals two.",
         "resourceLabel": "TVO Learn: Grade 7 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=6BtrWUft6Wo",
         "quiz": [
           {
             "q": "What is a polyhedron?",
@@ -46759,6 +46760,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Science strand: wastewater treatment plants clean used water from homes and businesses through stages such as removing large solids, using bacteria to break down organic waste, and disinfecting the water before it is safely released back into the environment or reused.",
         "resourceLabel": "TVO Learn: Grade 7 Science and Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-science-and-technology",
+        "videoUrl": "https://www.youtube.com/watch?v=BWJFmpek8mQ",
         "quiz": [
           {
             "q": "What is the general purpose of a wastewater treatment plant?",
@@ -46818,6 +46820,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Social Studies strand: Expo 86, a world exposition held in Vancouver in 1986 focused on transportation and communication themes, attracted millions of visitors and left behind lasting infrastructure and international attention that helped fuel Vancouvers growth into a major Pacific gateway city for trade and immigration.",
         "resourceLabel": "TVO Learn: Grade 7 Social Studies",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-social-studies",
+        "videoUrl": "https://www.youtube.com/watch?v=zqrlo6AHvOI",
         "quiz": [
           {
             "q": "What event was held in Vancouver in 1986?",

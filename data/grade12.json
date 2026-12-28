@@ -46282,6 +46282,7 @@
         "summary": "Grade 12 English strand: radio drama tells a complete story using only sound, dialogue, music, and sound effects, relying on a listeners imagination to construct setting and action that a visual medium would otherwise show directly, and flourished as a dominant storytelling form in the early decades of broadcasting.",
         "resourceLabel": "TVO Learn: Grade 12 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-12-english",
+        "videoUrl": "https://www.youtube.com/watch?v=oGNhnYqsHdA",
         "quiz": [
           {
             "q": "What elements does radio drama rely on to tell a complete story?",
@@ -46341,6 +46342,7 @@
         "summary": "Students distinguish between average rate of change over an interval (the slope of a secant line) and instantaneous rate of change at a point (the slope of a tangent line), calculating average rates of change for polynomial and other functions.",
         "resourceLabel": "YouTube: Average Rate of Change vs Instantaneous Rate of Change",
         "resourceUrl": "https://www.youtube.com/results?search_query=Average%20Rate%20of%20Change%20vs%20Instantaneous%20Rate%20of%20Change%20grade%2012%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=7FScgt1SUW8",
         "topic": "Rates of Change",
         "quiz": [
           {
@@ -46401,6 +46403,7 @@
         "summary": "Grade 10 Math strand: the Rational Root Theorem provides a method for identifying possible rational roots of a polynomial equation with integer coefficients by comparing the factors of the constant term to the factors of the leading coefficient, narrowing down candidates before testing them directly.",
         "resourceLabel": "YouTube: Algebra: The Rational Root Theorem",
         "resourceUrl": "https://www.youtube.com/results?search_query=Algebra%3A%20The%20Rational%20Root%20Theorem%20grade%2012%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=4XytYH35AP0",
         "quiz": [
           {
             "q": "What does the Rational Root Theorem help identify?",
@@ -46461,6 +46464,7 @@
         "summary": "This lesson covers Paul Dirac's relativistic wave equation for the electron and its startling prediction of antimatter — a particle identical to the electron but with opposite charge. Students learn how Carl Anderson confirmed this prediction in 1932 by identifying positron tracks in a cloud chamber, and explore electron-positron annihilation as a conversion of mass into gamma-ray energy. The story illustrates how mathematical consistency in physics can predict entirely new particles before their discovery.",
         "resourceLabel": "YouTube: Antimatter and the Positron: Dirac's Prediction",
         "resourceUrl": "https://www.youtube.com/results?search_query=Antimatter%20and%20the%20Positron%3A%20Dirac%27s%20Prediction%20grade%2012%20physics%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=w5RYjH0RkhY",
         "quiz": [
           {
             "q": "Paul Dirac's relativistic wave equation for the electron predicted the existence of:",

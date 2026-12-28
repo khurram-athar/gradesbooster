@@ -46663,6 +46663,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Language strand: photojournalism uses images to document and communicate real events, but the specific moment, angle, framing, and caption chosen by an editor can shape how an audience interprets a story, making critical evaluation of image selection an important media literacy skill.",
         "resourceLabel": "TVO Learn: Grade 9 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-english",
+        "videoUrl": "https://www.youtube.com/watch?v=qy2ScUoXWdU",
         "quiz": [
           {
             "q": "What is photojournalism?",
@@ -46723,6 +46724,7 @@ const curriculum: DayContent[] = [
         "summary": "Students use a compass and straightedge to construct the perpendicular bisector of a line segment and the bisector of an angle, and explore the properties these constructions guarantee.",
         "resourceLabel": "YouTube: Geometric Constructions: Bisecting Angles and Line Segments",
         "resourceUrl": "https://www.youtube.com/results?search_query=Geometric%20Constructions%3A%20Bisecting%20Angles%20and%20Line%20Segments%20grade%209%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=3viWgGJmkFo",
         "topic": "2D/3D Geometry & Shapes",
         "quiz": [
           {
@@ -46843,6 +46845,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Social Studies (Geography) strand: a postal code is a geographic identifier assigned to a specific area to organize mail delivery, and beyond their original purpose, postal code systems are widely used in spatial data analysis to map demographic trends, plan services, and study patterns across a region.",
         "resourceLabel": "TVO Learn: Grade 9 Geography",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-geography",
+        "videoUrl": "https://www.youtube.com/watch?v=1K5oDtVAYzk",
         "quiz": [
           {
             "q": "What was the original purpose of a postal code system?",

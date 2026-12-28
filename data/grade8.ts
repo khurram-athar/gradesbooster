@@ -46572,6 +46572,7 @@ const curriculum: DayContent[] = [
         "summary": "Students plot bivariate data as scatter plots and describe the trend shown (positive, negative, or no correlation) based on the pattern of the points.",
         "resourceLabel": "YouTube: Constructing Scatter Plots and Describing Trends",
         "resourceUrl": "https://www.youtube.com/results?search_query=Constructing%20Scatter%20Plots%20and%20Describing%20Trends%20grade%208%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=O4adEiEd36U",
         "topic": "Statistics & Data",
         "quiz": [
           {
@@ -46632,6 +46633,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 8 Science strand: scientists have found evidence of ancient rivers, lake beds, and underground ice on Mars, and searching for water is a key part of exploring whether the planet could have once supported, or might still support, microbial life.",
         "resourceLabel": "TVO Learn: Grade 8 Science and Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-8-science-and-technology",
+        "videoUrl": "https://www.youtube.com/watch?v=XsGsQZxtQ38",
         "quiz": [
           {
             "q": "What kind of evidence have scientists found suggesting water once existed on Mars?",
@@ -46692,6 +46694,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 8 History strand: opened in 1997, the Confederation Bridge spans the Northumberland Strait to connect Prince Edward Island with mainland New Brunswick, fulfilling an 1873 promise of a permanent land link made when the island joined Confederation.",
         "resourceLabel": "TVO Learn: Grade 8 History",
         "resourceUrl": "https://tvolearn.com/pages/grade-8-history",
+        "videoUrl": "https://www.youtube.com/watch?v=mmdq6GJ8wBA",
         "quiz": [
           {
             "q": "In what year did the Confederation Bridge open?",

@@ -46644,6 +46644,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 6 Language strand: an infographic combines images, charts, and brief text to present information visually, and analyzing one critically involves checking the accuracy of its data and considering how its design might influence a viewers interpretation.",
         "resourceLabel": "TVO Learn: Grade 6 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-6-language",
+        "videoUrl": "https://www.youtube.com/watch?v=OiND50qfCek",
         "quiz": [
           {
             "q": "What does an infographic combine to present information?",
@@ -46704,6 +46705,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 4 Math strand: the area of a triangle is found using the formula base multiplied by height, divided by two, since a triangle is half of a parallelogram with the same base and height.",
         "resourceLabel": "YouTube: Geometry: Area of Triangles Using a Formula",
         "resourceUrl": "https://www.youtube.com/results?search_query=Geometry%3A%20Area%20of%20Triangles%20Using%20a%20Formula%20grade%206%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=pvMuDPVOm7Y",
         "quiz": [
           {
             "q": "What is the formula for finding the area of a triangle?",
@@ -46764,6 +46766,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 6 Science strand: the ozone layer is a region high in Earths atmosphere that absorbs most of the suns harmful ultraviolet radiation, protecting living things on the surface below.",
         "resourceLabel": "TVO Learn: Grade 6 Science and Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-6-science-and-technology",
+        "videoUrl": "https://www.youtube.com/watch?v=ckULkfv3Hb0",
         "quiz": [
           {
             "q": "What does the ozone layer absorb?",
@@ -46823,6 +46826,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn how diverse First Nations across what is now Canada had their own sophisticated systems of governance long before European contact, using the Haudenosaunee Confederacy's Great Law of Peace as a key example.",
         "resourceLabel": "YouTube: First Nations Governance Before European Contact",
         "resourceUrl": "https://www.youtube.com/results?search_query=First%20Nations%20Governance%20Before%20European%20Contact%20grade%206%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=kAcAlqsRAN0",
         "topic": "Indigenous Peoples & First Nations",
         "quiz": [
           {

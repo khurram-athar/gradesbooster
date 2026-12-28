@@ -46357,6 +46357,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 English strand: a panel discussion brings together multiple speakers with different perspectives on a topic under the guidance of a moderator, who introduces the subject, manages turn-taking, keeps the conversation focused, and ensures that each panelist has a fair opportunity to contribute.",
         "resourceLabel": "TVO Learn: Grade 10 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-english",
+        "videoUrl": "https://www.youtube.com/watch?v=5v1pl7lbz4A",
         "quiz": [
           {
             "q": "What is a panel discussion?",
@@ -46417,6 +46418,7 @@ const curriculum: DayContent[] = [
         "summary": "Students calculate unit prices to compare products of different sizes and determine the best value, including situations with multiple package sizes and brands.",
         "resourceLabel": "YouTube: Financial Literacy: Unit Pricing and Best-Buy Comparisons",
         "resourceUrl": "https://www.youtube.com/results?search_query=Financial%20Literacy%3A%20Unit%20Pricing%20and%20Best-Buy%20Comparisons%20grade%2010%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=CtVXYRu6MuM",
         "topic": "Financial Literacy",
         "quiz": [
           {
@@ -46477,6 +46479,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 Science strand: friction is a force that resists the relative motion between two surfaces in contact, and traction is the specific application of friction that allows tires, shoes, and other surfaces to grip and prevent slipping, with factors such as surface texture and applied force affecting how much friction is generated.",
         "resourceLabel": "TVO Learn: Grade 10 Science",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-science",
+        "videoUrl": "https://www.youtube.com/watch?v=2JORDYnDOeQ",
         "quiz": [
           {
             "q": "What does friction do between two surfaces in contact?",
