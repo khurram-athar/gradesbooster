@@ -11929,7 +11929,7 @@ const curriculum: DayContent[] = [
         "summary": "Ontario Grade 7 Science Earth and Space Systems strand: space exploration relies on missions and technologies such as rockets, satellites, and space stations to study space and expand human understanding of the universe.",
         "resourceLabel": "TVO Learn: Grade 7 Science & Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-science-and-technology",
-        "videoUrl": "https://www.youtube.com/watch?v=3JuKR7jf46o",
+        "videoUrl": "https://www.youtube.com/watch?v=4wCMhmfdp4s",
         "quiz": [
           {
             "q": "Space missions often rely on technologies such as ___.",
@@ -20272,7 +20272,7 @@ const curriculum: DayContent[] = [
           }
         ],
         "topic": "Reading Comprehension & Strategies",
-        "videoUrl": "https://www.youtube.com/watch?v=DQ3gPeUh34M"
+        "videoUrl": "https://www.youtube.com/watch?v=isBKoIORntI"
       },
       {
         "subject": "Math",
@@ -20723,7 +20723,7 @@ const curriculum: DayContent[] = [
         "summary": "Ontario Grade 5 Writing strand: an argumentative essay presents a clear position on an issue and supports it with logical reasons and evidence, while also acknowledging other viewpoints.",
         "resourceLabel": "YouTube: Writing: Argumentative Essays",
         "resourceUrl": "https://www.youtube.com/results?search_query=Writing%3A%20Argumentative%20Essays%20grade%207%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=41s2xrDH-Pw",
+        "videoUrl": "https://www.youtube.com/watch?v=VZKUeEBryOk",
         "quiz": [
           {
             "q": "An argumentative essay is built around ___.",
@@ -22538,7 +22538,7 @@ const curriculum: DayContent[] = [
             "answer": 0
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=41s2xrDH-Pw"
+        "videoUrl": "https://www.youtube.com/watch?v=VZKUeEBryOk"
       },
       {
         "subject": "Math",
@@ -30546,7 +30546,7 @@ const curriculum: DayContent[] = [
           }
         ],
         "topic": "Matter & Materials",
-        "videoUrl": "https://www.youtube.com/watch?v=MDHlaTHbEgM"
+        "videoUrl": "https://www.youtube.com/watch?v=cHBlDVg9nR8"
       },
       {
         "subject": "SocialStudies",
@@ -37914,7 +37914,7 @@ const curriculum: DayContent[] = [
             "answer": 2
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=3JuKR7jf46o"
+        "videoUrl": "https://www.youtube.com/watch?v=4wCMhmfdp4s"
       },
       {
         "subject": "SocialStudies",
@@ -46886,6 +46886,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Language strand: proper nouns, which name specific people, places, or organizations, are always capitalized, and in titles of books, movies, and articles, the first and last words along with all major words are typically capitalized, while short articles, conjunctions, and prepositions are usually left lowercase unless they begin the title.",
         "resourceLabel": "TVO Learn: Grade 7 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-language",
+        "videoUrl": "https://www.youtube.com/watch?v=vnRPNMFB7wU",
         "quiz": [
           {
             "q": "What is always capitalized in a proper noun?",
@@ -46946,6 +46947,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Math strand: a radar chart, also called a spider chart, displays multiple related variables on axes that radiate outward from a central point, connecting the plotted values with lines to form a shape that makes it easy to compare several categories for one or more subjects at once.",
         "resourceLabel": "TVO Learn: Grade 7 Mathematics",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-mathematics",
+        "videoUrl": "https://www.youtube.com/watch?v=nWMm16ny-uc",
         "quiz": [
           {
             "q": "What is another common name for a radar chart?",
@@ -47006,6 +47008,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Science strand: sunscreen works using chemical compounds that either absorb ultraviolet radiation and convert it into a small amount of heat, or physical mineral compounds that reflect and scatter UV rays away from the skin, both approaches helping to reduce skin damage caused by prolonged sun exposure.",
         "resourceLabel": "TVO Learn: Grade 7 Science and Technology",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-science-and-technology",
+        "videoUrl": "https://www.youtube.com/watch?v=ZSJITdsTze0",
         "quiz": [
           {
             "q": "What is one way that sunscreen can protect skin from ultraviolet radiation?",
@@ -47065,6 +47068,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 7 Social Studies strand: Inuit peoples have lived in the Arctic regions of what is now northern Canada for thousands of years, developing traditional knowledge, often called Inuit Qaujimajatuqangit, about survival, navigation, and sustainable use of Arctic resources that continues to inform environmental science and community life today.",
         "resourceLabel": "TVO Learn: Grade 7 Social Studies",
         "resourceUrl": "https://tvolearn.com/pages/grade-7-social-studies",
+        "videoUrl": "https://www.youtube.com/watch?v=2XeUkz1D3nw",
         "quiz": [
           {
             "q": "For roughly how long have Inuit peoples lived in the Arctic regions of what is now northern Canada?",

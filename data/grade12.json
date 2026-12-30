@@ -13450,7 +13450,7 @@
         "summary": "Grade 12 Physics strand: a neutron star is an extremely dense stellar remnant formed when a massive star’s core collapses after a supernova, packing roughly the mass of the Sun into a sphere only a few kilometres across.",
         "resourceLabel": "TVO Learn: Grade 12 Physics",
         "resourceUrl": "https://tvolearn.com/pages/grade-12-physics",
-        "videoUrl": "https://www.youtube.com/watch?v=4xIQGbYur9Q",
+        "videoUrl": "https://www.youtube.com/watch?v=RrMvUL8HFlM",
         "quiz": [
           {
             "q": "A neutron star is an extremely dense stellar remnant formed when a massive star’s core collapses after a ___.",
@@ -14989,7 +14989,7 @@
           },
           {
             "label": "Neutron Stars",
-            "url": "https://www.youtube.com/watch?v=4xIQGbYur9Q"
+            "url": "https://www.youtube.com/watch?v=RrMvUL8HFlM"
           },
           {
             "label": "The Uncertainty Principle",
@@ -19474,11 +19474,11 @@
           },
           {
             "label": "Vectors",
-            "url": "https://www.youtube.com/watch?v=iXdMpXMuEGI"
+            "url": "https://www.youtube.com/watch?v=zzu2POfYv0Y"
           },
           {
             "label": "Probability",
-            "url": "https://www.youtube.com/watch?v=sqDVrXq_eh0"
+            "url": "https://www.youtube.com/watch?v=ibINrxJLvlM"
           }
         ],
         "quiz": [
@@ -22261,7 +22261,7 @@
             "answer": 3
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=iooJ_8qvv9o"
+        "videoUrl": "https://www.youtube.com/watch?v=aB38s7MBg6Y"
       },
       {
         "subject": "Calculus",
@@ -31833,7 +31833,7 @@
           }
         ],
         "topic": "Vectors: Magnitude & Direction",
-        "videoUrl": "https://www.youtube.com/watch?v=iOYOxfrkSR0"
+        "videoUrl": "https://www.youtube.com/watch?v=I512OJGy5Uc"
       },
       {
         "subject": "Physics",
@@ -46530,6 +46530,7 @@
         "summary": "Grade 12 English strand: a video essay presents a sustained, structured argument or analysis using a combination of narration, edited footage, on-screen text, and sound, adapting the persuasive and analytical structure of a written essay to an audiovisual medium built for online distribution.",
         "resourceLabel": "TVO Learn: Grade 12 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-12-english",
+        "videoUrl": "https://www.youtube.com/watch?v=TfGP15IKseI",
         "quiz": [
           {
             "q": "What combination of elements does a video essay typically use to build its argument?",
@@ -46590,6 +46591,7 @@
         "summary": "Students use the difference quotient [f(x+h)-f(x)]/h to estimate the instantaneous rate of change of a function at a point by evaluating it for progressively smaller values of h.",
         "resourceLabel": "YouTube: The Difference Quotient and Estimating Instantaneous Rate of Change",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20Difference%20Quotient%20and%20Estimating%20Instantaneous%20Rate%20of%20Change%20grade%2012%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=EgtfAVy1PUQ",
         "topic": "Rates of Change",
         "quiz": [
           {
@@ -46650,6 +46652,7 @@
         "summary": "Grade 10 Math strand: the law of large numbers states that as the number of trials in a random experiment increases, the experimental probability of an outcome tends to converge toward its theoretical probability, explaining why large samples tend to produce more reliable estimates than small ones.",
         "resourceLabel": "YouTube: Probability: The Law of Large Numbers",
         "resourceUrl": "https://www.youtube.com/results?search_query=Probability%3A%20The%20Law%20of%20Large%20Numbers%20grade%2012%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=-M7payoAsN4",
         "quiz": [
           {
             "q": "What does the law of large numbers describe?",
@@ -46710,6 +46713,7 @@
         "summary": "Students explore quark confinement, the principle that quarks are never observed as free isolated particles but always bound within hadrons such as protons and neutrons. The lesson explains how the strong force, carried by gluons, behaves oppositely to electromagnetism by increasing with separation distance, leading to hadronization when quarks are pulled apart. Asymptotic freedom at short distances is introduced as a contrasting behavior of the strong force.",
         "resourceLabel": "YouTube: Quark Confinement and the Strong Nuclear Force",
         "resourceUrl": "https://www.youtube.com/results?search_query=Quark%20Confinement%20and%20the%20Strong%20Nuclear%20Force%20grade%2012%20physics%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=OFrzKvNd6is",
         "quiz": [
           {
             "q": "Quark confinement refers to the observation that:",

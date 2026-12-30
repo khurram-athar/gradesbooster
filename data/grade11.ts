@@ -1192,7 +1192,7 @@ const curriculum: DayContent[] = [
         "summary": "Students explore solution chemistry — concentration units (mol/L), solubility rules, and factors affecting solubility and rate of dissolving.",
         "resourceLabel": "YouTube: Solutions Chemistry: Concentration and Solubility",
         "resourceUrl": "https://www.youtube.com/results?search_query=Solutions%20Chemistry%3A%20Concentration%20and%20Solubility%20grade%2011%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=MDHlaTHbEgM",
+        "videoUrl": "https://www.youtube.com/watch?v=ParBc0BRN9U",
         "quiz": [
           {
             "q": "Concentration in mol/L (molarity, M) is calculated as ___.",
@@ -1940,7 +1940,7 @@ const curriculum: DayContent[] = [
         "summary": "Students examine redox reactions, oxidation states, the activity series, galvanic cells, and electrolysis.",
         "resourceLabel": "YouTube: Electrochemistry: Oxidation-Reduction Reactions",
         "resourceUrl": "https://www.youtube.com/results?search_query=Electrochemistry%3A%20Oxidation-Reduction%20Reactions%20grade%2011%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=dF5lB7gRtcA",
+        "videoUrl": "https://www.youtube.com/watch?v=VXvtkwubQQg",
         "quiz": [
           {
             "q": "In a redox reaction, oxidation means ___.",
@@ -4622,7 +4622,7 @@ const curriculum: DayContent[] = [
         "summary": "Students examine how climate change is affecting ecosystems — range shifts, phenological changes, coral bleaching, and extinction risk.",
         "resourceLabel": "YouTube: Ecology: Climate Change and Ecological Response",
         "resourceUrl": "https://www.youtube.com/results?search_query=Ecology%3A%20Climate%20Change%20and%20Ecological%20Response%20grade%2011%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=srpl5YRw-_U",
+        "videoUrl": "https://www.youtube.com/watch?v=wGoGE-0ooTg",
         "quiz": [
           {
             "q": "Phenological changes caused by climate change include ___.",
@@ -10297,7 +10297,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Functions strand: Pascal’s Triangle is a triangular array of numbers where each number is the sum of the two directly above it, and it provides the coefficients used in the Binomial Theorem.",
         "resourceLabel": "TVO Learn: Grade 11 Functions",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-functions",
-        "videoUrl": "https://www.youtube.com/watch?v=l2gEvV41Ws0",
+        "videoUrl": "https://www.youtube.com/watch?v=cBK4imK7wKM",
         "quiz": [
           {
             "q": "In Pascal’s Triangle, each number is found by ___.",
@@ -12301,11 +12301,11 @@ const curriculum: DayContent[] = [
         "summary": "This lesson reviews how Pascal's triangle generates binomial coefficients and number patterns, and how expected value combines probabilities and outcomes to summarize a random situation.",
         "resourceLabel": "YouTube: Review: Pascal's Triangle Patterns and Expected Value",
         "resourceUrl": "https://www.youtube.com/results?search_query=Review%3A%20Pascal%27s%20Triangle%20Patterns%20and%20Expected%20Value%20grade%2011%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=l2gEvV41Ws0",
+        "videoUrl": "https://www.youtube.com/watch?v=cBK4imK7wKM",
         "videoUrls": [
           {
             "label": "Pascal's Triangle",
-            "url": "https://www.youtube.com/watch?v=l2gEvV41Ws0"
+            "url": "https://www.youtube.com/watch?v=cBK4imK7wKM"
           },
           {
             "label": "Expected Value",
@@ -31741,7 +31741,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Chemistry strand: the enthalpy of solution describes the net energy change when an ionic compound dissolves in water, resulting from the balance between the energy required to break the crystal lattice and the energy released as ions become hydrated.",
         "resourceLabel": "TVO Learn: Grade 11 Chemistry",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-chemistry",
-        "videoUrl": "https://www.youtube.com/watch?v=fDglQCYTiqc",
+        "videoUrl": "https://www.youtube.com/watch?v=z7B0Z5Edmx4",
         "quiz": [
           {
             "q": "What does the enthalpy of solution describe?",
@@ -46701,6 +46701,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 English strand: content moderation refers to the policies and processes an online platform uses to review, restrict, or remove user-generated material, raising ongoing ethical tensions between protecting users from harmful content and preserving open expression, especially when moderation decisions are inconsistent or applied without clear explanation.",
         "resourceLabel": "TVO Learn: Grade 11 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-english",
+        "videoUrl": "https://www.youtube.com/watch?v=SblTjhosI5o",
         "quiz": [
           {
             "q": "What does content moderation refer to?",
@@ -46761,6 +46762,7 @@ const curriculum: DayContent[] = [
         "summary": "Radians are an alternative way to measure angles based on the radius of a circle, where 2π radians equals 360 degrees; this lesson practises converting between degrees and radians and reading key features of sine and cosine graphs when the x-axis is in radians.",
         "resourceLabel": "YouTube: Radian Measure and Graphing Trig Functions in Radians",
         "resourceUrl": "https://www.youtube.com/results?search_query=Radian%20Measure%20and%20Graphing%20Trig%20Functions%20in%20Radians%20grade%2011%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=8oEjxGjAeQI",
         "quiz": [
           {
             "q": "What is 180 degrees converted to radians?",
@@ -46820,6 +46822,7 @@ const curriculum: DayContent[] = [
         "summary": "Students examine the structures of a flower involved in sexual reproduction -- sepals, petals, stamen, and carpel -- and learn about double fertilization, the process unique to flowering plants that produces both an embryo and endosperm.",
         "resourceLabel": "YouTube: Plant Biology: Flower Structure and Double Fertilization",
         "resourceUrl": "https://www.youtube.com/results?search_query=Plant%20Biology%3A%20Flower%20Structure%20and%20Double%20Fertilization%20grade%2011%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=QMBGMUgAqCs",
         "topic": "Plants & Photosynthesis",
         "quiz": [
           {
@@ -46880,6 +46883,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 11 Chemistry strand: silica gel is a porous desiccant that removes moisture from the air through adsorption, in which water molecules stick to the vast internal surface area of its microscopic pores, a process distinct from absorption, in which a substance is taken up into the bulk volume of another material.",
         "resourceLabel": "TVO Learn: Grade 11 Chemistry",
         "resourceUrl": "https://tvolearn.com/pages/grade-11-chemistry",
+        "videoUrl": "https://www.youtube.com/watch?v=NK3pT2xiKDk",
         "quiz": [
           {
             "q": "What is silica gel commonly used for?",

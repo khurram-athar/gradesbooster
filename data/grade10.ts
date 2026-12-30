@@ -2564,7 +2564,7 @@ const curriculum: DayContent[] = [
         "summary": "Students examine income types, taxes, budgeting, compound interest, and basic investing principles relevant to their near future.",
         "resourceLabel": "YouTube: Financial Literacy: Earning, Saving, and Investing",
         "resourceUrl": "https://www.youtube.com/results?search_query=Financial%20Literacy%3A%20Earning%2C%20Saving%2C%20and%20Investing%20grade%2010%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=4j2emMn7UaI",
+        "videoUrl": "https://www.youtube.com/watch?v=4ZoC579pHiI",
         "quiz": [
           {
             "q": "Canada's progressive income tax system means ___.",
@@ -13510,7 +13510,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 English strand: propaganda techniques — such as bandwagon appeals, name-calling, glittering generalities, and fear appeals — are persuasive strategies used across advertising, politics, and media to shape opinion, often by appealing to emotion rather than evidence.",
         "resourceLabel": "TVO Learn: Grade 10 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-english",
-        "videoUrl": "https://www.youtube.com/watch?v=Gr4g1dqQL5g",
+        "videoUrl": "https://www.youtube.com/watch?v=7htyClskUQo",
         "quiz": [
           {
             "q": "Propaganda techniques are best described as ___.",
@@ -15173,7 +15173,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 Chemistry strand: a redox (reduction-oxidation) reaction involves the transfer of electrons between substances, with oxidation numbers used to track how each atom’s charge changes during the reaction.",
         "resourceLabel": "TVO Learn: Grade 10 Science",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-science",
-        "videoUrl": "https://www.youtube.com/watch?v=dF5lB7gRtcA",
+        "videoUrl": "https://www.youtube.com/watch?v=VXvtkwubQQg",
         "quiz": [
           {
             "q": "A redox reaction involves the transfer of ___ between substances.",
@@ -16305,7 +16305,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 English strand: historical fiction blends invented characters and plot with real historical settings and events, allowing writers to explore the past while illuminating universal human experiences.",
         "resourceLabel": "TVO Learn: Grade 10 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-english",
-        "videoUrl": "https://www.youtube.com/watch?v=nkFhEfvtam0",
+        "videoUrl": "https://www.youtube.com/watch?v=DI6nih2wz9Q",
         "quiz": [
           {
             "q": "Historical fiction blends invented characters and plot with ___.",
@@ -17333,7 +17333,7 @@ const curriculum: DayContent[] = [
           },
           {
             "label": "Historical Fiction and Its Purpose",
-            "url": "https://www.youtube.com/watch?v=nkFhEfvtam0"
+            "url": "https://www.youtube.com/watch?v=DI6nih2wz9Q"
           },
           {
             "label": "Analyzing Theme Across Multiple Texts",
@@ -17469,11 +17469,11 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 Science strand review: this lesson revisits redox reactions, the endocrine system, electromagnetic induction, the rock cycle, intermolecular forces, the immune system, fluid mechanics, the water cycle, and taxonomy covered across Days 61-69.",
         "resourceLabel": "TVO Learn: Grade 10 Science",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-science",
-        "videoUrl": "https://www.youtube.com/watch?v=dF5lB7gRtcA",
+        "videoUrl": "https://www.youtube.com/watch?v=VXvtkwubQQg",
         "videoUrls": [
           {
             "label": "Redox Reactions and Oxidation Numbers",
-            "url": "https://www.youtube.com/watch?v=dF5lB7gRtcA"
+            "url": "https://www.youtube.com/watch?v=VXvtkwubQQg"
           },
           {
             "label": "The Rock Cycle and Mineral Formation",
@@ -22330,7 +22330,7 @@ const curriculum: DayContent[] = [
           }
         ],
         "topic": "Financial Literacy",
-        "videoUrl": "https://www.youtube.com/watch?v=JRf7_RKF3uA"
+        "videoUrl": "https://www.youtube.com/watch?v=NO050D2o1g8"
       },
       {
         "subject": "Science",
@@ -22588,7 +22588,7 @@ const curriculum: DayContent[] = [
             "answer": 1
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=JRf7_RKF3uA"
+        "videoUrl": "https://www.youtube.com/watch?v=NO050D2o1g8"
       },
       {
         "subject": "Science",
@@ -22596,7 +22596,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn what makes a solution, how solubility changes with temperature, and the difference between saturated and unsaturated solutions.",
         "resourceLabel": "YouTube: Solutions and Solubility",
         "resourceUrl": "https://www.youtube.com/results?search_query=Solutions%20and%20Solubility%20grade%2010%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=MDHlaTHbEgM",
+        "videoUrl": "https://www.youtube.com/watch?v=cHBlDVg9nR8",
         "quiz": [
           {
             "q": "In a salt-water solution, sodium chloride is the ___ and water is the ___.",
@@ -36172,7 +36172,7 @@ const curriculum: DayContent[] = [
             "answer": 1
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=i7idZfS8t8w"
+        "videoUrl": "https://www.youtube.com/watch?v=XrlMFsr73Lk"
       },
       {
         "subject": "Science",
@@ -46606,6 +46606,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 8 Language strand: a bildungsroman is a story that follows a character’s psychological and moral growth from youth to adulthood, often centred on key formative experiences.",
         "resourceLabel": "YouTube: Reading: Analyzing Bildungsroman: Coming-of-Age Stories",
         "resourceUrl": "https://www.youtube.com/results?search_query=Reading%3A%20Analyzing%20Bildungsroman%3A%20Coming-of-Age%20Stories%20grade%2010%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=qb53wPV6LIw",
         "quiz": [
           {
             "q": "What is a bildungsroman?",
@@ -46666,6 +46667,7 @@ const curriculum: DayContent[] = [
         "summary": "Students derive and use the equation x^2 + y^2 = r^2 for a circle centred at the origin, applying the distance formula to verify whether a point lies on, inside, or outside a given circle.",
         "resourceLabel": "YouTube: Analytic Geometry: The Equation of a Circle Centred at the Origin",
         "resourceUrl": "https://www.youtube.com/results?search_query=Analytic%20Geometry%3A%20The%20Equation%20of%20a%20Circle%20Centred%20at%20the%20Origin%20grade%2010%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=bXm2Frp3eYM",
         "quiz": [
           {
             "q": "What is the equation of a circle centred at the origin with radius 5?",
@@ -46725,6 +46727,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 Science strand: rust forms when iron reacts with oxygen and moisture in an electrochemical process, and preventing rust often involves applying a protective coating such as paint, zinc galvanization, or oil to block the metal surface from contact with the oxygen and water that drive the reaction.",
         "resourceLabel": "TVO Learn: Grade 10 Science",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-science",
+        "videoUrl": "https://www.youtube.com/watch?v=TKMgUCq3npg",
         "quiz": [
           {
             "q": "What causes iron to rust?",

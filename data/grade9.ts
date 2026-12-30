@@ -14404,7 +14404,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Social Studies (Geography) strand: Indigenous self-government refers to the authority of Indigenous communities in Canada to govern their own affairs, including decisions related to land use and management within their territories.",
         "resourceLabel": "TVO Learn: Grade 9 Social Studies",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-social-studies",
-        "videoUrl": "https://www.youtube.com/watch?v=Pco_xElw99o",
+        "videoUrl": "https://www.youtube.com/watch?v=Qe3bKvQYn1U",
         "quiz": [
           {
             "q": "Indigenous self-government refers to the authority of Indigenous communities to ___.",
@@ -15187,7 +15187,7 @@ const curriculum: DayContent[] = [
           },
           {
             "label": "Governance",
-            "url": "https://www.youtube.com/watch?v=Pco_xElw99o"
+            "url": "https://www.youtube.com/watch?v=Qe3bKvQYn1U"
           },
           {
             "label": "Refugee Settlement",
@@ -24418,7 +24418,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Language strand: memes spread ideas, humour, or commentary through images, text, or videos that are rapidly shared and remixed online, making them a powerful and fast-evolving form of media communication.",
         "resourceLabel": "TVO Learn: Grade 9 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-english",
-        "videoUrl": "https://www.youtube.com/watch?v=9MLjFNxi9Yo",
+        "videoUrl": "https://www.youtube.com/watch?v=fnqJaFxp7Xk",
         "quiz": [
           {
             "q": "What do memes typically spread through images, text, or video?",
@@ -29166,7 +29166,7 @@ const curriculum: DayContent[] = [
             "answer": 1
           }
         ],
-        "videoUrl": "https://www.youtube.com/watch?v=EAyzRmAKueE"
+        "videoUrl": "https://www.youtube.com/watch?v=yOZ6088bvTY"
       },
       {
         "subject": "SocialStudies",
@@ -35063,7 +35063,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Writing: Writing a Dystopian or Speculative Fiction Scene (World-Building Basics)",
         "resourceUrl": "https://www.youtube.com/results?search_query=Writing%3A%20Writing%20a%20Dystopian%20or%20Speculative%20Fiction%20Scene%20%28World-Building%20Basics%29%20grade%209%20educational",
         "topic": "Writing",
-        "videoUrl": "https://www.youtube.com/watch?v=h2l1VD5ffPc",
+        "videoUrl": "https://www.youtube.com/watch?v=ZQTQSbjecLg",
         "quiz": [
           {
             "q": "What defines a dystopian setting in speculative fiction?",
@@ -37008,7 +37008,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Social Studies (Geography) strand: United Nations peacekeeping missions are deployed to help maintain peace and stability in regions affected by conflict, often establishing a neutral buffer zone that separates opposing forces and helps monitor a ceasefire along a contested border.",
         "resourceLabel": "TVO Learn: Grade 9 Geography",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-geography",
-        "videoUrl": "https://www.youtube.com/watch?v=6pZOnqGFBAc",
+        "videoUrl": "https://www.youtube.com/watch?v=98ccraYiTNc",
         "quiz": [
           {
             "q": "What is the general purpose of a United Nations peacekeeping mission?",
@@ -46973,6 +46973,7 @@ const curriculum: DayContent[] = [
         "summary": "Students derive and apply formulas for the sum of interior angles and the sum of exterior angles of polygons, and use them to find missing angles in regular and irregular polygons.",
         "resourceLabel": "YouTube: Properties of Polygons: Interior and Exterior Angle Sums",
         "resourceUrl": "https://www.youtube.com/results?search_query=Properties%20of%20Polygons%3A%20Interior%20and%20Exterior%20Angle%20Sums%20grade%209%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=bRJEjt2UWRU",
         "topic": "2D/3D Geometry & Shapes",
         "quiz": [
           {
@@ -47033,6 +47034,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn how to identify and apply significant figures so that scientific measurements are reported with an appropriate and honest level of precision.",
         "resourceLabel": "YouTube: Significant Figures and Precision in Measurement",
         "resourceUrl": "https://www.youtube.com/results?search_query=Significant%20Figures%20and%20Precision%20in%20Measurement%20grade%209%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=eCJ76hz7jPM",
         "topic": "Scientific Inquiry & Skills",
         "quiz": [
           {
@@ -47093,6 +47095,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 9 Social Studies (Geography) strand: as available land in dense urban centres becomes scarce and expensive, cities often grow vertically through the construction of skyscrapers, allowing more residential, office, or commercial space to be created within a limited geographic footprint.",
         "resourceLabel": "TVO Learn: Grade 9 Geography",
         "resourceUrl": "https://tvolearn.com/pages/grade-9-geography",
+        "videoUrl": "https://www.youtube.com/watch?v=Pj1vNBdQ2GA",
         "quiz": [
           {
             "q": "Why do cities often grow vertically by constructing skyscrapers?",

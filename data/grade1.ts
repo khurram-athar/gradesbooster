@@ -57713,6 +57713,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Language strand: expanding a sentence means adding more detail, such as describing words or information about where and when, to make a simple sentence more interesting.",
         "resourceLabel": "YouTube: Expanding Sentences: Adding More Detail to Our Writing",
         "resourceUrl": "https://www.youtube.com/results?search_query=Expanding%20Sentences%3A%20Adding%20More%20Detail%20to%20Our%20Writing%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=gBX2nTU0PuM",
         "quiz": [
           {
             "q": "What does expanding a sentence mean?",
@@ -57796,6 +57797,7 @@ const curriculum: DayContent[] = [
         "summary": "Students measure and compare how much two or more containers hold by filling them with a non-standard unit, like scoops of rice or cups of water, and counting how many scoops each container takes.",
         "resourceLabel": "YouTube: Comparing Capacity with Non-Standard Units",
         "resourceUrl": "https://www.youtube.com/results?search_query=Comparing%20Capacity%20with%20Non-Standard%20Units%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=a9YXx1BGltk",
         "topic": "Measurement: Units",
         "quiz": [
           {
@@ -57856,6 +57858,7 @@ const curriculum: DayContent[] = [
         "summary": "Students explore how the primary colours red, yellow, and blue can be mixed to make secondary colours like green, orange, and purple.",
         "resourceLabel": "YouTube: Mixing Colours: Primary and Secondary Colours",
         "resourceUrl": "https://www.youtube.com/results?search_query=Mixing%20Colours%3A%20Primary%20and%20Secondary%20Colours%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=jxtwig-FrbE",
         "topic": "Light & Sound",
         "quiz": [
           {
@@ -57916,6 +57919,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 1 Social Studies strand: a powwow is a gathering where Indigenous peoples celebrate their culture through traditional dancing, drumming, singing, and regalia, welcoming others to learn and take part.",
         "resourceLabel": "YouTube: Powwows: Celebrating Indigenous Culture Through Dance and Music",
         "resourceUrl": "https://www.youtube.com/results?search_query=Powwows%3A%20Celebrating%20Indigenous%20Culture%20Through%20Dance%20and%20Music%20grade%201%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=IePIeLBi6hI",
         "quiz": [
           {
             "q": "What is a powwow?",

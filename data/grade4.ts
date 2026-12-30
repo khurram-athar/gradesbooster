@@ -48408,6 +48408,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn what artificial satellites are and how they orbit Earth to help with tasks such as weather forecasting, communication, and GPS navigation.",
         "resourceLabel": "YouTube: Man-Made Satellites: Eyes and Ears in Space",
         "resourceUrl": "https://www.youtube.com/results?search_query=Man-Made%20Satellites%3A%20Eyes%20and%20Ears%20in%20Space%20grade%204%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=03pZdYVacaM",
         "topic": "Space & Astronomy",
         "quiz": [
           {
@@ -48468,6 +48469,7 @@ const curriculum: DayContent[] = [
         "summary": "Students explore the difference between goods, physical items people buy and sell, and services, tasks people perform for others, and identify examples of each within their own community.",
         "resourceLabel": "YouTube: Social Studies: Goods and Services in Our Community",
         "resourceUrl": "https://www.youtube.com/results?search_query=Social%20Studies%3A%20Goods%20and%20Services%20in%20Our%20Community%20grade%204%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=Jd4kD9TicbA",
         "topic": "Economics & Trade",
         "quiz": [
           {
