@@ -52616,6 +52616,7 @@ const curriculum: DayContent[] = [
         "summary": "Kids explore how some poems repeat the same line or pattern of words, and practice joining in on the repeated part when it is read aloud.",
         "resourceLabel": "YouTube: Poetry: Repeated Lines and Patterns",
         "resourceUrl": "https://www.youtube.com/results?search_query=Poetry%3A%20Repeated%20Lines%20and%20Patterns%20kindergarten%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=Iou5LV9dRP0",
         "topic": "Reading: Poetry",
         "quiz": [
           {

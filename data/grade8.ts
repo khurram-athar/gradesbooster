@@ -43994,6 +43994,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 8 Language strand: many online news organizations use a paywall, which limits free access to articles, to generate subscription revenue that funds professional journalism, raising questions about who can access reliable information.",
         "resourceLabel": "TVO Learn: Grade 8 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-8-language",
+        "videoUrl": "https://www.youtube.com/watch?v=QhrD74aeVjs",
         "quiz": [
           {
             "q": "What is a paywall?",
@@ -47084,6 +47085,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn that the probability of an event and its complement always sum to 1, and use this relationship to solve for unknown probabilities.",
         "resourceLabel": "YouTube: Probability of Complementary Events",
         "resourceUrl": "https://www.youtube.com/results?search_query=Probability%20of%20Complementary%20Events%20grade%208%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=zIFiEoIHe80",
         "topic": "Probability",
         "quiz": [
           {

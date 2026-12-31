@@ -49305,6 +49305,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 2 Social Studies strand: Canadas national motto, A Mari Usque Ad Mare, means from sea to sea and reflects the countrys vast size stretching between oceans.",
         "resourceLabel": "YouTube: From Sea to Sea: Canadas National Motto",
         "resourceUrl": "https://www.youtube.com/results?search_query=From%20Sea%20to%20Sea%3A%20Canadas%20National%20Motto%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=2wNw5eBurAo",
         "quiz": [
           {
             "q": "What does Canadas national motto mean in English?",
@@ -53791,6 +53792,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 2 Language strand review: students revisit limericks, reflexive pronouns, tall tales, onset and rime, kennings, thank-you notes, fables, diamante poems, and the tch/dge trigraphs.",
         "resourceLabel": "YouTube: Language Review: Poetic Forms, Reflexive Pronouns, and Story Genres",
         "resourceUrl": "https://www.youtube.com/results?search_query=Language%20Review%3A%20Poetic%20Forms%2C%20Reflexive%20Pronouns%2C%20and%20Story%20Genres%20grade%202%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=cS3jchx0JJs",
         "quiz": [
           {
             "q": "How many lines does a limerick have?",

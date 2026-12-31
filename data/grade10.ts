@@ -7926,7 +7926,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 History strand: the Meech Lake Accord and Charlottetown Accord were failed attempts in the late 1980s and early 1990s to amend Canada’s constitution and address Quebec’s status within Confederation.",
         "resourceLabel": "TVO Learn: Grade 10 History",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-history",
-        "videoUrl": "https://www.youtube.com/watch?v=CeUzX_fFZw8",
+        "videoUrl": "https://www.youtube.com/watch?v=5pFwn94NKdg",
         "quiz": [
           {
             "q": "The Meech Lake Accord and Charlottetown Accord were attempts to ___.",
@@ -43581,6 +43581,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 English strand: sports broadcasting combines live play-by-play description with colour commentary that adds context, opinion, and analysis, shaping how an audience interprets a game through word choice, tone, and the narratives commentators choose to emphasize.",
         "resourceLabel": "TVO Learn: Grade 10 English",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-english",
+        "videoUrl": "https://www.youtube.com/watch?v=WETlbbhasII",
         "quiz": [
           {
             "q": "What does play-by-play description provide during a sports broadcast?",
@@ -44268,6 +44269,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 10 History strand: the Royal Commission on Bilingualism and Biculturalism was established in 1963 by the Pearson government to examine the state of bilingualism in Canada and recommend measures to better reflect the countrys English and French linguistic duality, laying groundwork for the Official Languages Act.",
         "resourceLabel": "TVO Learn: Grade 10 History",
         "resourceUrl": "https://tvolearn.com/pages/grade-10-history",
+        "videoUrl": "https://www.youtube.com/watch?v=GY1YWgOqbIw",
         "quiz": [
           {
             "q": "When was the Royal Commission on Bilingualism and Biculturalism established?",
@@ -46931,6 +46933,7 @@ const curriculum: DayContent[] = [
         "summary": "Students calculate first and second differences in a table of values to determine whether a relation is linear, quadratic, or neither, without graphing.",
         "resourceLabel": "YouTube: Data Management: First Differences and Types of Relations",
         "resourceUrl": "https://www.youtube.com/results?search_query=Data%20Management%3A%20First%20Differences%20and%20Types%20of%20Relations%20grade%2010%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=YqvOD_KI64M",
         "topic": "Statistics & Data",
         "quiz": [
           {

@@ -47539,6 +47539,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 4 Language strand: a podcast script is written to be spoken aloud, organized into a clear introduction, main segments, and a conclusion, often including natural-sounding language and cues for pacing.",
         "resourceLabel": "TVO Learn: Grade 4 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-4-language",
+        "videoUrl": "https://www.youtube.com/watch?v=O_mLwKf3oTc",
         "quiz": [
           {
             "q": "What is a podcast script written for?",
@@ -48288,6 +48289,7 @@ const curriculum: DayContent[] = [
         "summary": "Grade 4 Language strand: writing a postcard from a historical time period combines factual details about the past with a personal, first-person voice, describing what a writer might have seen, heard, or felt if living then.",
         "resourceLabel": "TVO Learn: Grade 4 Language",
         "resourceUrl": "https://tvolearn.com/pages/grade-4-language",
+        "videoUrl": "https://www.youtube.com/watch?v=mOrtnKK0IrA",
         "quiz": [
           {
             "q": "What does writing a postcard from a historical time period combine?",
