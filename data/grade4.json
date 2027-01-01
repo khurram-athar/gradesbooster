@@ -48346,8 +48346,9 @@
         "subject": "Math",
         "title": "Measurement: Introduction to Imperial Units (Inches, Feet, and Yards)",
         "summary": "Grade 4 Math strand: imperial units, including inches, feet, and yards, are a system of measurement historically used in Canada and still commonly seen today, alongside the metric system, especially for measuring length.",
-        "resourceLabel": "TVO Learn: Grade 4 Mathematics",
-        "resourceUrl": "https://tvolearn.com/pages/grade-4-mathematics",
+        "resourceLabel": "YouTube: Measurement: Introduction to Imperial Units (Inches, Feet, and Yards)",
+        "resourceUrl": "https://www.youtube.com/results?search_query=Measurement%3A%20Introduction%20to%20Imperial%20Units%20%28Inches%2C%20Feet%2C%20and%20Yards%29%20grade%204%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=lDvnid95zLU",
         "quiz": [
           {
             "q": "Which of these is an imperial unit of length?",
@@ -48606,6 +48607,7 @@
         "summary": "Students build their own pictographs using a key where each picture symbol represents more than one item, such as 1 symbol = 5 votes, and practice drawing partial symbols for amounts in between.",
         "resourceLabel": "YouTube: Constructing a Pictograph with a Scaled Key",
         "resourceUrl": "https://www.youtube.com/results?search_query=Constructing%20a%20Pictograph%20with%20a%20Scaled%20Key%20grade%204%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=V4vijfX-3u0",
         "topic": "Statistics & Data",
         "quiz": [
           {
@@ -48725,6 +48727,17 @@
         "summary": "Students learn about French explorers Jacques Cartier and Samuel de Champlain, examining their voyages to what is now Canada and their roles in early European contact and settlement.",
         "resourceLabel": "YouTube: Social Studies: Jacques Cartier and Samuel de Champlain: Early European Explorers",
         "resourceUrl": "https://www.youtube.com/results?search_query=Social%20Studies%3A%20Jacques%20Cartier%20and%20Samuel%20de%20Champlain%3A%20Early%20European%20Explorers%20grade%204%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=odLQV8pQfQ0",
+        "videoUrls": [
+          {
+            "label": "Jacques Cartier",
+            "url": "https://www.youtube.com/watch?v=odLQV8pQfQ0"
+          },
+          {
+            "label": "Samuel de Champlain",
+            "url": "https://www.youtube.com/watch?v=5JbmGhS84WM"
+          }
+        ],
         "topic": "New France & Early Canada",
         "quiz": [
           {

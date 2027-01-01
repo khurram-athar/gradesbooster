@@ -46855,6 +46855,7 @@ const curriculum: DayContent[] = [
         "summary": "Students calculate and interpret average rates of change for exponential and trigonometric functions in applied contexts, and compare how the rate of change itself varies across the domain, unlike in linear functions.",
         "resourceLabel": "YouTube: Rates of Change in Exponential and Trigonometric Models",
         "resourceUrl": "https://www.youtube.com/results?search_query=Rates%20of%20Change%20in%20Exponential%20and%20Trigonometric%20Models%20grade%2012%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=1wuIRJYG-C8",
         "topic": "Rates of Change",
         "quiz": [
           {
