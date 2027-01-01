@@ -48283,8 +48283,9 @@ const curriculum: DayContent[] = [
         "subject": "SocialStudies",
         "title": "Social Studies: The Canadian Snowbirds and Canadas Air Force Aerobatic Team",
         "summary": "Grade 3 Social Studies strand: the Canadian Snowbirds are an aerobatic flying team from the Royal Canadian Air Force that performs precision air shows across the country to celebrate Canadian identity and skill.",
-        "resourceLabel": "TVO Learn: Grade 3 Social Studies",
-        "resourceUrl": "https://tvolearn.com/pages/grade-3-social-studies",
+        "resourceLabel": "YouTube: Social Studies: The Canadian Snowbirds and Canadas Air Force Aerobatic Team",
+        "resourceUrl": "https://www.youtube.com/results?search_query=Social%20Studies%3A%20The%20Canadian%20Snowbirds%20and%20Canadas%20Air%20Force%20Aerobatic%20Team%20grade%203%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=lWwZ0vcLH_U",
         "quiz": [
           {
             "q": "What is the Canadian Snowbirds team known for?",
