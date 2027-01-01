@@ -43681,6 +43681,7 @@ const curriculum: DayContent[] = [
         "resourceLabel": "YouTube: Map Skills: Reading Historical Maps of Confederation-Era Canada",
         "resourceUrl": "https://www.youtube.com/results?search_query=Map%20Skills%3A%20Reading%20Historical%20Maps%20of%20Confederation-Era%20Canada%20grade%208%20educational",
         "topic": "Map & Geography Skills",
+        "videoUrl": "https://www.youtube.com/watch?v=5nnFfSO5MRM",
         "quiz": [
           {
             "q": "In 1867, which four colonies formed the original Dominion of Canada?",

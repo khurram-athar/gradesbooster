@@ -44605,8 +44605,9 @@ const curriculum: DayContent[] = [
         "subject": "SocialStudies",
         "title": "Statistics Canada and the Importance of Reliable Data",
         "summary": "Grade 5 Social Studies strand: Statistics Canada is the federal agency responsible for collecting and publishing data about the countrys population, economy, and society, helping governments and citizens make informed decisions.",
-        "resourceLabel": "TVO Learn: Grade 5 Social Studies",
-        "resourceUrl": "https://tvolearn.com/pages/grade-5-social-studies",
+        "resourceLabel": "YouTube: Statistics Canada and the Importance of Reliable Data",
+        "resourceUrl": "https://www.youtube.com/results?search_query=Statistics%20Canada%20and%20the%20Importance%20of%20Reliable%20Data%20grade%205%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=LpuIcRWQfy0",
         "quiz": [
           {
             "q": "What is Statistics Canada responsible for?",
