@@ -45614,8 +45614,9 @@ const curriculum: DayContent[] = [
         "subject": "English",
         "title": "Writing: The Letter to the Editor",
         "summary": "Grade 10 English strand: a letter to the editor is a piece of persuasive writing submitted to a newspaper or publication in response to a current issue or a previously published article, using a clear argument, supporting evidence, and a respectful but urgent tone to influence public opinion.",
-        "resourceLabel": "TVO Learn: Grade 10 English",
-        "resourceUrl": "https://tvolearn.com/pages/grade-10-english",
+        "resourceLabel": "YouTube: Writing: The Letter to the Editor",
+        "resourceUrl": "https://www.youtube.com/results?search_query=Writing%3A%20The%20Letter%20to%20the%20Editor%20grade%2010%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=UfuzdsTbg3E",
         "quiz": [
           {
             "q": "What is a letter to the editor?",
