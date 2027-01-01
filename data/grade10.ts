@@ -939,7 +939,7 @@ const curriculum: DayContent[] = [
         "summary": "Students examine the ideological conflict between the USA and USSR, Canada's participation in NATO and NORAD, and the Korean War.",
         "resourceLabel": "YouTube: The Cold War: Origins and Canada's Role",
         "resourceUrl": "https://www.youtube.com/results?search_query=The%20Cold%20War%3A%20Origins%20and%20Canada%27s%20Role%20grade%2010%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=I79TpDe3t2g",
+        "videoUrl": "https://www.youtube.com/watch?v=S7i0EsfDNbU",
         "quiz": [
           {
             "q": "The Cold War was primarily ___.",
@@ -42819,7 +42819,7 @@ const curriculum: DayContent[] = [
           },
           {
             "label": "the Early Cold War (Days 161-169)",
-            "url": "https://www.youtube.com/watch?v=I79TpDe3t2g"
+            "url": "https://www.youtube.com/watch?v=S7i0EsfDNbU"
           }
         ]
       }

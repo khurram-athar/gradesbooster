@@ -11106,7 +11106,7 @@ const curriculum: DayContent[] = [
         "summary": "Use the first and second derivatives of a sine or cosine function to find critical points, inflection points, and concavity over a single period, tying calculus to the familiar wave shape.",
         "resourceLabel": "YouTube: Curve Sketching: A Trigonometric Function Over One Period",
         "resourceUrl": "https://www.youtube.com/results?search_query=Curve%20Sketching%3A%20A%20Trigonometric%20Function%20Over%20One%20Period%20grade%2012%20educational",
-        "videoUrl": "https://www.youtube.com/watch?v=8gPXUof5HoY",
+        "videoUrl": "https://www.youtube.com/watch?v=J8Hjs961qqg",
         "quiz": [
           {
             "q": "For f(x) = sin(x) on [0, 2 pi], f'(x) = cos(x). What are the critical numbers in this interval?",
