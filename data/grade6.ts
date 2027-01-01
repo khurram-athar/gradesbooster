@@ -43512,6 +43512,7 @@ const curriculum: DayContent[] = [
         "summary": "Students learn how referendums and plebiscites let citizens vote directly on a specific question rather than through elected representatives, using Canadian examples to explore how and why they are used.",
         "resourceLabel": "YouTube: Referendums and Plebiscites: Direct Democracy",
         "resourceUrl": "https://www.youtube.com/results?search_query=Referendums%20and%20Plebiscites%3A%20Direct%20Democracy%20grade%206%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=lhLwYuCzkcc",
         "topic": "Government & Civics",
         "quiz": [
           {
