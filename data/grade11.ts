@@ -43177,8 +43177,9 @@ const curriculum: DayContent[] = [
         "subject": "English",
         "title": "Literature: The Road Novel — Journey as Narrative Structure",
         "summary": "Grade 11 English strand: a road novel organizes its plot around a physical journey, using the changing landscape and the string of encounters along the way to reveal a characters inner transformation, so that movement through space becomes a structural device for tracking psychological or emotional change.",
-        "resourceLabel": "TVO Learn: Grade 11 English",
-        "resourceUrl": "https://tvolearn.com/pages/grade-11-english",
+        "resourceLabel": "YouTube: Literature: The Road Novel — Journey as Narrative Structure",
+        "resourceUrl": "https://www.youtube.com/results?search_query=Literature%3A%20The%20Road%20Novel%20%E2%80%94%20Journey%20as%20Narrative%20Structure%20grade%2011%20educational",
+        "videoUrl": "https://www.youtube.com/watch?v=zZItwF1dyT4",
         "quiz": [
           {
             "q": "What does a road novel organize its plot around?",
